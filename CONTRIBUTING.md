@@ -34,6 +34,8 @@ Existing migration components use colocated plain CSS loaded through `styles/ind
 
 ## Avoiding overlapping changes
 
+Follow the [README branch workflow](README.md#daily-git-workflow): Brendan works on `brendan`, Jarrett on `jarrett`. Pull and push your own remote branch, merge reviewed updates from `origin/main` into it, and open a pull request back to `main`. Verify the current branch before committing; do not push development work directly to `main`.
+
 Coordinate edits to shared navigation, global styles, content types and generated snapshots before starting. Keep each change focused on its component or feature. Do not combine content reimports with unrelated component changes; extraction replaces generated JSON and CSS. Change the extractor when correcting an import rule, then regenerate and review its output.
 
 Use the checked-in lockfile with `npm ci`. The editor and Prettier settings provide two-space indentation, UTF-8 and consistent line endings across development machines. Generated captures and reference data are excluded from formatting.

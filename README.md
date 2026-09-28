@@ -35,6 +35,28 @@ git config --global user.email "your-email@example.com"
 
 These settings identify commits; they do not sign you in to GitHub. Complete the Git credential manager/browser sign-in when prompted during clone or push.
 
+### Connect your GitHub account
+
+Each developer must use their own GitHub account with access to this repository. For the HTTPS clone workflow below, use Git's credential-manager browser sign-in. If that is unavailable or the saved login has expired, install [GitHub CLI](https://cli.github.com/) and run:
+
+```sh
+gh auth login --hostname github.com --git-protocol https --web
+gh auth setup-git --hostname github.com
+gh auth status
+```
+
+Complete the browser sign-in using the correct account. `setup-git` configures Git to use the CLI's credentials for HTTPS. See the official [login](https://cli.github.com/manual/gh_auth_login) and [Git credential setup](https://cli.github.com/manual/gh_auth_setup-git) instructions. Do not put a token in a remote URL, README or chat.
+
+If your existing checkout uses SSH, HTTPS login does not unlock its SSH key. Either keep the working SSH configuration or deliberately switch that checkout to HTTPS:
+
+```sh
+git remote -v
+# Only when choosing HTTPS for this existing checkout:
+git remote set-url origin https://github.com/victorylutheranjax/victory-website.git
+```
+
+For an existing `github-church` SSH alias, test with `ssh -T git@github-church`; standard GitHub SSH uses `ssh -T git@github.com`. The success message identifies the authenticated account and says GitHub does not provide shell access; exit code 1 is normal for this test. See [GitHub's SSH test guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection). Each developer needs their own registered key; the alias and key filename are machine-specific.
+
 ### Clone and open the repository
 
 In a terminal, navigate to the parent folder where you keep projects, then run:
@@ -50,6 +72,8 @@ code .
 Clone only once. On later visits, open the existing `victory-website` folder in VS Code. If `code .` is unavailable, use **File → Open Folder** instead. On macOS, the Command Palette has **Shell Command: Install 'code' command in PATH**; see the [VS Code setup instructions](https://code.visualstudio.com/docs/setup/mac).
 
 Use the HTTPS clone URL above for a new checkout. The original developer's remote uses the local SSH alias `github-church`, which requires that developer's SSH configuration and is not needed on your computer. The initial download includes local media, so allow time for approximately 464 MB of application assets.
+
+**Before editing or starting development, [switch to your own branch](#switch-to-your-own-branch-before-editing).** The clone steps only prepare the shared baseline on `main`.
 
 ### Set up VS Code and dependencies
 
@@ -81,6 +105,13 @@ No environment variables, database, authentication, admin portal or CMS are requ
 ## Daily Git workflow
 
 Each developer works on their own branch and opens a pull request into `main`. The examples use `brendan`; replace it with your own branch name, such as `jarrett`, throughout. Coordinate edits to shared files even when working on separate branches.
+
+| Developer | Local working branch | Remote tracking branch | Pull from        | Push to          |
+| --------- | -------------------- | ---------------------- | ---------------- | ---------------- |
+| Brendan   | `brendan`            | `origin/brendan`       | `origin brendan` | `origin brendan` |
+| Jarrett   | `jarrett`            | `origin/jarrett`       | `origin jarrett` | `origin jarrett` |
+
+These are the agreed branch names, not a claim that every remote branch already exists. Create or track your branch using the matching case below. Never run the other developer's example unchanged. `git pull origin brendan` integrates into whichever branch is currently checked out; it does **not** switch branches for you.
 
 ### Switch to your own branch before editing
 
@@ -133,6 +164,7 @@ The active branch should be yours, not `main` or the other developer's branch. I
 
 ```sh
 git status
+git switch brendan
 git branch --show-current
 git pull --ff-only origin brendan
 git fetch origin
@@ -171,6 +203,7 @@ git commit -m "Describe the change clearly"
 After committing, with a clean working tree:
 
 ```sh
+git switch brendan
 git branch --show-current
 git pull --ff-only origin brendan
 git push -u origin brendan
@@ -180,6 +213,19 @@ git status
 If pulling changes files, rerun the relevant checks before pushing. After the first upstream push, `git push` is sufficient. Push uploads committed work to GitHub; it does not upload uncommitted edits or itself deploy the website. Do not force-push to resolve a rejected push.
 
 On GitHub, open **Pull requests → New pull request**, choose **base: main** and **compare: brendan** (or your branch), review the diff, describe the change and checks, and request review from the other developer. Merge through the team's review process. Do not push development work directly to `main`. After the pull request is merged, repeat the daily update steps on your branch before starting more work.
+
+For Jarrett, the corresponding update/push commands are below. Run them from a clean working tree, and validate any incoming changes before pushing:
+
+```sh
+git switch jarrett
+git pull --ff-only origin jarrett
+git fetch origin
+git merge origin/main
+# After reviewing, validating and committing your changes:
+git push -u origin jarrett
+```
+
+Check `git branch -vv` after setup: Brendan's branch should track `[origin/brendan]`, and Jarrett's should track `[origin/jarrett]`. Plain `git pull` and `git push` are appropriate only after verifying that upstream. Pulling your own branch and merging `origin/main` are separate operations; merging does not switch you onto `main`.
 
 ### Temporarily save unfinished edits
 
@@ -267,4 +313,4 @@ Those commands overwrite generated content/layout files. Normal development does
 
 With the site running, `npm run check:browser` uses installed Microsoft Edge for read-only Playwright checks. `SITE_URL` can select a different local port. It never submits a form or donation.
 
-This baseline preserves public content; it is not a production deployment. Resolve the documented legacy form fallbacks and podcast feed continuity before switching the live domain. Work was performed on the existing `main` branch; no development branches were created or modified.
+This baseline preserves public content; it is not a production deployment. Resolve the documented legacy form fallbacks and podcast feed continuity before switching the live domain. The baseline was assembled on `main`; ongoing development takes place on each developer's own branch and reaches `main` through reviewed pull requests.

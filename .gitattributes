@@ -1,0 +1,4 @@
+# Keep source checkouts consistent with .editorconfig and Prettier on every OS.
+* text=auto eol=lf
+# Preserve captured media bytes, including text-based SVG assets.
+public/assets/** -text
