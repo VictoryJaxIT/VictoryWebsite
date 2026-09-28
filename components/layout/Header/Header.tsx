@@ -1,6 +1,6 @@
 /**
  * @edit-guide
- * Site-wide announcement, logo, utility links and navigation assembly. Edit announcement copy here; menu items live in config/navigation.ts; appearance lives in Header.css.
+ * Site-wide logo, utility links and navigation assembly. Menu items live in config/navigation.ts; appearance lives in Header.css.
  */
 import { Navigation } from "@/components/navigation/Navigation";
 import { MobileNavigation } from "@/components/navigation/MobileNavigation";
@@ -14,11 +14,6 @@ export function Header() {
       <a href="#content" className="skip-link">
         Skip to content
       </a>
-      {/* EDIT: site-wide announcement text and destination. */}
-      <div className="announcement">
-        Victory’s Trunk or Treat is October 24!{" "}
-        <SiteLink href="/trunk-or-treat-2026/">See Details →</SiteLink>
-      </div>
       <StickyHeader>
         <div className="header-inner">
           <div className="utility-row">

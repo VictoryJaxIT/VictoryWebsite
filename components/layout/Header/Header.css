@@ -13,19 +13,6 @@
 .skip-link:focus {
   top: 12px;
 }
-.announcement {
-  height: 34px;
-  background: var(--gold);
-  color: #111;
-  text-align: center;
-  font-size: 16px;
-  padding: 5px 12px;
-  position: relative;
-  z-index: 12;
-}
-.announcement a {
-  color: inherit;
-}
 .site-header {
   position: absolute;
   left: 0;
@@ -109,13 +96,6 @@
 @media (max-width: 1024px) {
   .brand img {
     width: 300px;
-  }
-}
-@media (max-width: 767px) {
-  .announcement {
-    height: auto;
-    font-size: 12px;
-    padding: 6px 8px;
   }
 }
 @media (max-width: 767px) {

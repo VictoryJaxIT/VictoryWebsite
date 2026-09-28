@@ -1,5 +1,6 @@
 /** @edit-guide Homepage-only slide layout and imagery. Copy/timing: features/home/config/hero.ts. */
 .slideshow {
+  overflow: hidden;
   position: relative;
   background: #142f3f;
   color: white;
@@ -33,6 +34,12 @@
     #0b2439b3 100%
   );
   z-index: -1;
+}
+/* VPK photo: crop the wall-mounted TV out of the header backdrop. */
+.preschoolBackground {
+  object-position: center bottom;
+  transform: scale(1.2);
+  transform-origin: center bottom;
 }
 .content {
   width: min(100%, 1140px);

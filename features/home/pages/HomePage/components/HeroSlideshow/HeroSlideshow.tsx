@@ -109,7 +109,7 @@ export function HeroSlideshow() {
               unoptimized
               sizes="100vw"
               loading="eager"
-              className={styles.background}
+              className={`${styles.background} ${index === 4 ? styles.preschoolBackground : ""}`}
             />
             <div className={styles.shade} />
             <div
