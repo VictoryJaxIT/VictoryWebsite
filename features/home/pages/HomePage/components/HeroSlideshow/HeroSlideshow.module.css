@@ -1,0 +1,157 @@
+/** @edit-guide Homepage-only slide layout and imagery. Copy/timing: features/home/config/hero.ts. */
+.slideshow {
+  position: relative;
+  background: #142f3f;
+  color: white;
+  isolation: isolate;
+}
+.slides {
+  min-height: 675px;
+}
+.slide {
+  min-height: 675px;
+  position: relative;
+  display: grid;
+  align-items: center;
+  padding: 185px 60px 100px;
+}
+.slide[hidden] {
+  display: none;
+}
+.background {
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #0b243940 0%,
+    #0b24394d 35%,
+    #0b2439b3 100%
+  );
+  z-index: -1;
+}
+.content {
+  width: min(100%, 1140px);
+  margin: auto;
+  text-align: center;
+}
+.content h1,
+.content h2 {
+  color: white;
+  font-family: Petrona, Georgia, serif;
+  font-size: clamp(40px, 4.5vw, 64px);
+  line-height: 1.08;
+  text-wrap: balance;
+  margin-bottom: 26px;
+  text-shadow: 0 2px 12px #0005;
+}
+.content p {
+  color: white;
+}
+.welcome {
+  padding-block: 45px;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: var(--gold);
+  color: #172e3f;
+}
+.button:hover {
+  background: #ffd181;
+  color: #172e3f;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font:
+    600 13px Montserrat,
+    sans-serif;
+  margin-bottom: 18px;
+}
+.times {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.service h2 {
+  margin-bottom: 18px;
+}
+.service p:not(.eyebrow):not(.times) {
+  margin-bottom: 16px;
+}
+.location {
+  font-size: 16px;
+}
+.online {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+  text-align: left;
+}
+.onlineCopy p {
+  max-width: 420px;
+  font-size: 19px;
+}
+.onlineCopy .eyebrow {
+  font-size: 13px;
+}
+.textLink {
+  color: white;
+  font-size: 15px;
+  text-underline-offset: 5px;
+}
+.textLink:hover {
+  color: var(--gold);
+}
+@media (max-width: 767px) {
+  .slides,
+  .slide {
+    min-height: 660px;
+  }
+  .slide {
+    padding: 150px 22px 100px;
+  }
+  .online {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    text-align: center;
+  }
+  .onlineCopy p {
+    margin-inline: auto;
+    font-size: 16px;
+  }
+  .onlineCopy h2 {
+    font-size: 38px;
+    margin-bottom: 14px;
+  }
+  .onlineCopy .eyebrow {
+    margin-bottom: 12px;
+  }
+  .content h1 {
+    font-size: 48px;
+  }
+  .content h2 {
+    font-size: 42px;
+  }
+  .service {
+    padding-block: 25px;
+  }
+  .service p {
+    font-size: 16px;
+  }
+  .service .times {
+    font-size: 32px;
+  }
+}

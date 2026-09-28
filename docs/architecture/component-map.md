@@ -29,6 +29,8 @@ The reference uses a 1140px content width, Petrona serif headings, Raleway body/
 
 ## Content organization
 
+The homepage now has a hand-authored five-slide hero under `features/home/pages/HomePage/components/`. `HeroSlideshow`, `SlideshowControls` and `WorshipOnlinePreview` each own their component folder and CSS Module. Edit slide copy, images, service times and provider destinations in `features/home/config/hero.ts`. The rest of the captured homepage remains in its original order. See [streaming setup](../../features/home/streaming.md) for the current playlist fallback and future live/latest integration.
+
 - `content/generated/pages.json`: dated static public routes and typed content trees. `types/content.ts` defines the model. No CMS or database is involved.
 - `content/generated/assets.json`: provenance mapping from source URLs to local assets. Downloads without filename extensions (such as `/jn_sl_1-application/`) are detected by content type and localized as PDFs.
 - `content/generated/site.json`: original giving, social and map destinations.
