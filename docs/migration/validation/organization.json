@@ -1,0 +1,16 @@
+{
+  "pages": 47,
+  "routes": 47,
+  "features": {
+    "home": 1,
+    "calendar-events": 10,
+    "new-here": 1,
+    "next-steps": 1,
+    "worship": 19,
+    "connect-grow": 9,
+    "about": 5,
+    "resources": 1
+  },
+  "commentedCodeFiles": 203,
+  "failures": []
+}

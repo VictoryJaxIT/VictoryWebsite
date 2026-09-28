@@ -1,0 +1,33 @@
+/**
+ * @edit-guide
+ * Colocated presentation for CallToAction. Edit only this component's styles here; source-specific overrides are in styles/baseline.css.
+ */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: #fff;
+  border: 2px solid #98b9f2;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font:
+    500 16px/1.1 Montserrat,
+    Arial,
+    sans-serif;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    color 0.15s,
+    background 0.15s;
+}
+.button:hover {
+  background: white;
+  color: var(--blue);
+}
+@media (max-width: 1024px) {
+  .button {
+    font-size: 12px;
+  }
+}

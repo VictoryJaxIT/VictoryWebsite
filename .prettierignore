@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+mirror/
+public/
+content/generated/
+styles/generated/
+docs/migration/site-inventory.md
+docs/migration/issues.md
+docs/migration/summary.json
+docs/migration/validation/
+package-lock.json
+next-env.d.ts
+AGENTS.md
+CLAUDE.md

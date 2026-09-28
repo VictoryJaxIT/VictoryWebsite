@@ -1,0 +1,9 @@
+/**
+ * @edit-guide
+ * Colocated presentation for ResponsiveImage. Edit only this component's styles here; source-specific overrides are in styles/baseline.css.
+ */
+.responsive-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}

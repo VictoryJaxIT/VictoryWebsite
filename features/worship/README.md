@@ -1,0 +1,27 @@
+# worship
+
+This feature owns the following pages and their composition. Each page has its own component folder.
+
+- [WorshipPage](pages/WorshipPage/WorshipPage.tsx): `/worship/`
+- [SermonsPage](pages/SermonsPage/SermonsPage.tsx): `/sermons/`
+- [UnexpectedTruthsWorshipSeriesPage](pages/UnexpectedTruthsWorshipSeriesPage/UnexpectedTruthsWorshipSeriesPage.tsx): `/unexpected-truths-worship-series/`
+- [WorshipSeriesExactlyWhatINeedPage](pages/WorshipSeriesExactlyWhatINeedPage/WorshipSeriesExactlyWhatINeedPage.tsx): `/worship-series-exactly-what-i-need/`
+- [CommunionQuestionsPage](pages/CommunionQuestionsPage/CommunionQuestionsPage.tsx): `/communion-questions/`
+- [WorshipSeriesLivingFreeInJesusPage](pages/WorshipSeriesLivingFreeInJesusPage/WorshipSeriesLivingFreeInJesusPage.tsx): `/worship-series-living-free-in-jesus/`
+- [HolyWeekWorshipPage](pages/HolyWeekWorshipPage/HolyWeekWorshipPage.tsx): `/holy-week-worship/`
+- [WorshipSeriesWhatMakesChristiansDifferentPage](pages/WorshipSeriesWhatMakesChristiansDifferentPage/WorshipSeriesWhatMakesChristiansDifferentPage.tsx): `/worship-series-what-makes-christians-different/`
+- [PodcastPage](pages/PodcastPage/PodcastPage.tsx): `/podcast/`
+- [PodcastContinueToConfessJesusAsLordSermonPage](pages/PodcastContinueToConfessJesusAsLordSermonPage/PodcastContinueToConfessJesusAsLordSermonPage.tsx): `/podcast/continue-to-confess-jesus-as-lord-sermon/`
+- [PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage](pages/PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage/PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage.tsx): `/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/`
+- [PodcastYourSufferingIsNotForNaughtSermonPage](pages/PodcastYourSufferingIsNotForNaughtSermonPage/PodcastYourSufferingIsNotForNaughtSermonPage.tsx): `/podcast/your-suffering-is-not-for-naught-sermon/`
+- [PodcastLivingFreeInJesusFreeFromSelfWillSermonPage](pages/PodcastLivingFreeInJesusFreeFromSelfWillSermonPage/PodcastLivingFreeInJesusFreeFromSelfWillSermonPage.tsx): `/podcast/living-free-in-jesus-free-from-self-will-sermon/`
+- [PodcastGodBePraisedYouCanSeeSermonPage](pages/PodcastGodBePraisedYouCanSeeSermonPage/PodcastGodBePraisedYouCanSeeSermonPage.tsx): `/podcast/god-be-praised-you-can-see-sermon/`
+- [PodcastLivingFreeInJesusFreeFromLonelinessSermonPage](pages/PodcastLivingFreeInJesusFreeFromLonelinessSermonPage/PodcastLivingFreeInJesusFreeFromLonelinessSermonPage.tsx): `/podcast/living-free-in-jesus-free-from-loneliness-sermon/`
+- [PodcastDontDoubtTheLordIsAmongUsSermonPage](pages/PodcastDontDoubtTheLordIsAmongUsSermonPage/PodcastDontDoubtTheLordIsAmongUsSermonPage.tsx): `/podcast/dont-doubt-the-lord-is-among-us-sermon/`
+- [PodcastLivingFreeInJesusFreeFromFearPage](pages/PodcastLivingFreeInJesusFreeFromFearPage/PodcastLivingFreeInJesusFreeFromFearPage.tsx): `/podcast/living-free-in-jesus-free-from-fear/`
+- [CategoryWorshipSeriesPage](pages/CategoryWorshipSeriesPage/CategoryWorshipSeriesPage.tsx): `/category/worship-series/`
+- [PodcastsVictoryLutheranChurchSermonsPage](pages/PodcastsVictoryLutheranChurchSermonsPage/PodcastsVictoryLutheranChurchSermonsPage.tsx): `/podcasts/victory-lutheran-church-sermons/`
+
+Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Colocate styles and tests with their component.
+
+The current page body uses the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.

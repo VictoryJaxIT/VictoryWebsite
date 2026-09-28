@@ -1,0 +1,3388 @@
+# Victory Lutheran public site inventory
+
+Captured 2026-09-28T12:36:41.886Z. Scope: public HTML linked from the homepage and six sitemap indexes, recursively following same-domain anchors and document-level next/previous pagination. No private/admin endpoint discovery or authentication. Public author archives are visitor pages, not admin endpoints.
+
+48 HTML URL spellings; 47 distinct local paths; 45 distinct final production paths after redirects. The slashless sermons URL is grouped with /sermons/. /podcast/ and /podcasts/victory-lutheran-church-sermons/ are retained as public aliases.
+
+| Status | Local routes |
+|---|---:|
+| MIGRATED | 43 |
+| PARTIAL | 3 |
+| MANUAL REVIEW | 1 |
+
+MIGRATED means the public content and baseline visitor behavior are implemented, not a claim of pixel-perfect parity. PARTIAL routes have the specific gaps below. MANUAL REVIEW preserves an existing unfinished production page. EXTERNAL applies to service destinations in the integration register, not local routes. Content is a dated snapshot; external embeds remain live.
+
+## Route summary
+
+| Path | Page title | Status |
+|---|---|---|
+| / | Home | MIGRATED |
+| /trunk-or-treat-2026/ | Trunk or Treat 2026 | MIGRATED |
+| /start/ | Start Here | MIGRATED |
+| /next/ | Next Steps | MIGRATED |
+| /worship/ | Online Worship | PARTIAL |
+| /starting-point/ | Starting Point | PARTIAL |
+| /connect/ | Groups and Classes | MIGRATED |
+| /study/ | Bible Studies | MIGRATED |
+| /mwm/ | Mornings with Mommy | MIGRATED |
+| /youth/ | Youth Group | MIGRATED |
+| /sermons/ | Sermons | MIGRATED |
+| /calendar/ | Calendar and Events | MIGRATED |
+| /beliefs/ | What We Believe | PARTIAL |
+| /about/ | About Us | MIGRATED |
+| /staff/ | Our Staff | MIGRATED |
+| /contact/ | Contact Us | MIGRATED |
+| /unexpected-truths-worship-series/ | Unexpected Truths | MIGRATED |
+| /worship-series-exactly-what-i-need/ | Exactly What I Need | MIGRATED |
+| /resources/ | Resources | MANUAL REVIEW |
+| /privacy/ | Privacy Policy | MIGRATED |
+| /event-recap-youth-group-game-night/ | Event Recap — Youth Group Game Night | MIGRATED |
+| /teen-bible-study-opportunity/ | Teen Bible Study Opportunity! | MIGRATED |
+| /youth-can-earn-support-for-camp-south-attendance-fees/ | Youth Can Earn Support for Camp South Attendance Fees! | MIGRATED |
+| /communion-questions/ | Questions for Communion Preparation | MIGRATED |
+| /worship-series-living-free-in-jesus/ | Living Free in Jesus | MIGRATED |
+| /2026-easter-festival/ | 2026 Easter Festival | MIGRATED |
+| /holy-week-worship/ | Holy Week Worship | MIGRATED |
+| /victory-golf-tournament-2026/ | Victory Golf Tournament 2026 | MIGRATED |
+| /vbs-2026/ | 2026 Vacation Bible School | MIGRATED |
+| /worship-series-what-makes-christians-different/ | What Makes Christians Different | MIGRATED |
+| /victory-beach-cleanup/ | Victory Beach Cleanup | MIGRATED |
+| /podcast/ | Sermons | MIGRATED |
+| /podcast/continue-to-confess-jesus-as-lord-sermon/ | Continue to Confess Jesus as Lord - Sermon - Philippians 2 | MIGRATED |
+| /podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/ | Living Free in Jesus: Free from the Love of Money | MIGRATED |
+| /podcast/your-suffering-is-not-for-naught-sermon/ | Your Suffering Is Not for Naught | MIGRATED |
+| /podcast/living-free-in-jesus-free-from-self-will-sermon/ | Living Free in Jesus: Free from Self-Will | MIGRATED |
+| /podcast/god-be-praised-you-can-see-sermon/ | God Be Praised You Can See - Sermon | MIGRATED |
+| /podcast/living-free-in-jesus-free-from-loneliness-sermon/ | Living Free in Jesus: Free from Loneliness | MIGRATED |
+| /podcast/dont-doubt-the-lord-is-among-us-sermon/ | Don't Doubt that the Lord Is Among Us - Encouraging Sermon / Victory Lutheran Church | MIGRATED |
+| /podcast/living-free-in-jesus-free-from-fear/ | Living Free in Jesus: Free from Fear - Sermon | MIGRATED |
+| /category/news-and-events/ | News and Events Archives | MIGRATED |
+| /category/uncategorized/ | Uncategorized Archives | MIGRATED |
+| /category/worship-series/ | Worship Series Archives | MIGRATED |
+| /category/youth-group/ | Youth Group Archives | MIGRATED |
+| /podcasts/victory-lutheran-church-sermons/ | Sermons | MIGRATED |
+| /author/admin/ | admin, Author at Victory Lutheran Church | MIGRATED |
+| /author/admin/page/2/ | admin, Author at Victory Lutheran Church - Page 2 of 2 | MIGRATED |
+
+## Home
+
+- URL(s):
+  - https://victorylutheran.org/
+- Page title: Home - Victory Lutheran Church
+- Local route: /
+- Navigation location: Home / logo
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/unexpected-truths-worship-series/
+  - https://victorylutheran.org/worship-series-exactly-what-i-need/
+  - https://victorylutheran.org/#
+  - https://victorylutheran.org/resources/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://docs.google.com/forms/d/e/1FAIpQLSf5QySbiEheJPbYRZdZW3lIYW-LcXbm8jkPdhrgIRxqu1ljdg/viewform
+  - https://www.victorypreschool.org/
+  - https://www.victorypreschool.org/request-a-tour/
+  - mailto:director@victorylutheran.org
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/12/sm-mielke.webp
+  - https://victorylutheran.org/wp-content/uploads/2024/11/297780743_2218018161692521_8479771850967803450_n-1024x768.jpg
+  - https://victorylutheran.org/wp-content/uploads/2026/08/YrA-SAP3-UnexpectedTruths-English-TitleSlide-16x9-1-1024x576.avif
+  - https://victorylutheran.org/wp-content/uploads/2025/08/naassom-azevedo-Q_Sei-TqSlc-unsplash-1024x764.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/sincerely-media-dGxOgeXAXm8-unsplash-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2026/01/DSC_0971-scaled-1-1024x683.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/08/2024-MG_8446-768x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/mornings-with-mommy-marketing-pic.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-sign-outside-day-1024x576.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/09/pexels-cottonbro-6593754-683x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/09/PXL_20260904_194247530-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-sanctuary-inside-e1720804666239.jpeg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, docs.google.com, www.victorypreschool.org, maps.app.goo.gl, www.sharefaith.com, maps.google.com
+- Notes:
+  - Section order, public text, photos, announcement, navigation, CTA destinations and giving preserved. Mobile hero uses cover sizing to avoid the source white-on-white heading defect. Source-hidden prior worship series stays hidden.
+
+## Trunk or Treat 2026
+
+- URL(s):
+  - https://victorylutheran.org/trunk-or-treat-2026/
+- Page title: Trunk or Treat 2026 - Victory Lutheran Church
+- Local route: /trunk-or-treat-2026/
+- Navigation location: Announcement bar; Calendar & Events
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/trunk-or-treat-2026/#content
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/trunk-or-treat-2026/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/09/trunk_or_treat_2026-4_5-scaled.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/09/trunk_or_treat_2026.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Start Here
+
+- URL(s):
+  - https://victorylutheran.org/start/
+- Page title: Start Here - Victory Lutheran Church
+- Local route: /start/
+- Navigation location: Primary: New? Start Here.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/start/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/start/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/start/#whatToExpect
+  - https://victorylutheran.org/start/#planYourVisit
+  - https://victorylutheran.org/start/#nextSteps
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/CQR6HS353nrdkjVc6
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/10/IMG_6152-683x1024.jpg — alt: Victory Lutheran Church pastor greeting a parishoner
+  - https://victorylutheran.org/wp-content/uploads/2024/08/2024-MG_9830-768x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/11/297780743_2218018161692521_8479771850967803450_n-1024x768.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-front-outside-day-1024x576.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/samantha-borges-gXsJ9Ywb5as-unsplash-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/naassom-azevedo-Q_Sei-TqSlc-unsplash-1024x764.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/sincerely-media-dGxOgeXAXm8-unsplash-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2026/01/DSC_0971-scaled-1-1024x683.jpeg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/2024.03-Silverleaf-Egg-Hunt.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=13&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Next Steps
+
+- URL(s):
+  - https://victorylutheran.org/next/
+- Page title: Next Steps - Victory Lutheran Church
+- Local route: /next/
+- Navigation location: Primary: Next Steps
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/next/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/next/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/next/#NSGroupsAndClasses
+  - https://victorylutheran.org/next/#NSServiceAndGiving
+  - https://victorylutheran.org/next/#NSMembership
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://wels.net/wp-content/uploads/sgt/sgdt-1.html
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2023/02/brooke-cagle-g1Kr4Ozfoac-unsplash-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/04/signal-2025-04-29-143010-1024x768.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/2024.03-Silverleaf-Egg-Hunt-768x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/04/signal-2025-04-29-143010.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, wels.net, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Online Worship
+
+- URL(s):
+  - https://victorylutheran.org/worship/
+- Page title: Online Worship - Victory Lutheran Church
+- Local route: /worship/
+- Navigation location: Primary: Worship; Connect & Grow: Online Worship
+- Migration status: **PARTIAL**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/worship/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/worship/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/worship/#worship-on-demand
+  - https://victorylutheran.org/worship/#worshipFolder
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://youtube.com/@victorylutheranjax/streams
+  - https://docs.google.com/forms/d/e/1FAIpQLSf5QySbiEheJPbYRZdZW3lIYW-LcXbm8jkPdhrgIRxqu1ljdg/viewform
+  - https://www.youtube.com/@victorylutheranjax/streams
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/01/DSC_0367-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-sanctuary-inside-e1720804666239.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/wp-content/uploads/2026/09/260927p18.pdf
+- Forms:
+  - POST https://victorylutheran.org/worship/; visible field metadata: []. Server behavior unverified; no submission attempted.
+- Iframes:
+  - https://www.youtube.com/embed/videoseries?list=PLWhbVdxtdjlJ_LuVDNlJVJKvp6P9cWEaH — Victory Lutheran Worship
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/@victorylutheranjax/streams
+  - https://www.youtube.com/@victorylutheranjax/streams
+  - https://www.youtube.com/embed/videoseries?list=PLWhbVdxtdjlJ_LuVDNlJVJKvp6P9cWEaH
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, docs.google.com, www.youtube.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Server-backed form
+  - Public bulletin PDF captured locally and displayed using the browser PDF viewer plus download; legacy PDF.js runtime replaced. Connection form links to the original public page.
+
+## Starting Point
+
+- URL(s):
+  - https://victorylutheran.org/starting-point/
+- Page title: Starting Point - Victory Lutheran Church
+- Local route: /starting-point/
+- Navigation location: Connect & Grow: Starting Point
+- Migration status: **PARTIAL**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/starting-point/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/starting-point/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/10/DSC_0179-683x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/08/sincerely-media-dGxOgeXAXm8-unsplash-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - POST https://victorylutheran.org/starting-point/; visible field metadata: []. Server behavior unverified; no submission attempted.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Server-backed form
+
+## Groups and Classes
+
+- URL(s):
+  - https://victorylutheran.org/connect/
+- Page title: Groups and Classes - Victory Lutheran Church
+- Local route: /connect/
+- Navigation location: Connect & Grow: Groups and Classes
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/connect/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/connect/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/connect/#adultClasses
+  - https://victorylutheran.org/connect/#kidsClasses
+  - https://victorylutheran.org/connect/#adultGroups
+  - https://victorylutheran.org/connect/#kidsGroups
+  - https://victorylutheran.org/connect/#
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://www.victorypreschool.org/
+  - https://www.victorypreschool.org/request-a-tour/
+  - mailto:director@victorylutheran.org
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/07/bible-study-1-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/05/bible-class-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/12/koehler-christian-doctrine.avif
+  - https://victorylutheran.org/wp-content/uploads/2025/12/victory-front-outside-day-2-1024x576.avif
+  - https://victorylutheran.org/wp-content/uploads/2025/08/DSC_0159-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/DSC_0161-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/12/life-group-nov-2025.avif
+  - https://victorylutheran.org/wp-content/uploads/2022/12/placeholder-1024x683.png
+  - https://victorylutheran.org/wp-content/uploads/2022/12/placeholder.png
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130241_002-1024x768.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/08/2024-MG_8446-768x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-front-outside-day.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/12/st-johns-bs-oct-2025-1024x576.avif
+  - https://victorylutheran.org/wp-content/uploads/2025/07/bible-study-2-683x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/07/griefshare.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, www.victorypreschool.org, maps.app.goo.gl, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Bible Studies
+
+- URL(s):
+  - https://victorylutheran.org/study/
+- Page title: Bible Studies - Victory Lutheran Church
+- Local route: /study/
+- Navigation location: Connect & Grow: Bible Studies
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/study/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/study/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/study/#
+  - https://victorylutheran.org/jn_sl_1-application/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://us02web.zoom.us/j/7499035041?pwd=R2FyeWxPdjNaQVZveUR5NkV5Z3VRUT09
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/05/bible-class-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/sincerely-media-dGxOgeXAXm8-unsplash-1024x683.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/12/st-johns-bs-oct-2025-1024x576.avif
+  - https://victorylutheran.org/wp-content/uploads/2025/07/bible-study-2-683x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/08/bible_and_coffee-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/jn_sl_1-application/
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, us02web.zoom.us, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Mornings with Mommy
+
+- URL(s):
+  - https://victorylutheran.org/mwm/
+- Page title: Mornings with Mommy - Victory Lutheran Church
+- Local route: /mwm/
+- Navigation location: Connect & Grow: Mornings with Mommy
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/mwm/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/mwm/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://docs.google.com/forms/d/e/1FAIpQLSdlzfKvHunfgU7MLE1fFNLucoWNvdCcv71IeMfm7duzUZS8lA/viewform
+  - mailto:morningswithmommy@victorylutheran.org
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/08/mornings-with-mommy-marketing-pic.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/10/Cynthia.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/10/IMG_1113-scaled-1-768x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2026/09/9-7-1024x732.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/09/9-21-1024x731.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/09/10-5-1024x732.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/09/10-19-1024x732.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/08/2024-MG_9830-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, docs.google.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Youth Group
+
+- URL(s):
+  - https://victorylutheran.org/youth/
+- Page title: Youth Group - Victory Lutheran Church
+- Local route: /youth/
+- Navigation location: Connect & Grow: Youth Group
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/youth/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/youth/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/youth/#
+  - https://victorylutheran.org/event-recap-youth-group-game-night/
+  - https://victorylutheran.org/teen-bible-study-opportunity/
+  - https://victorylutheran.org/youth-can-earn-support-for-camp-south-attendance-fees/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.apple/p/~ioTQcabGPqhBP
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/09/2025.10-YG-Minute-to-Win-It.png
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130241_002-768x576.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/NationalTeenOnlineBibleStudy-wide-768x317.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/Participate-Document-Earn-768x256.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/01/4851357741262525219.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.apple, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Sermons
+
+- URL(s):
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/sermons
+- Page title: Sermons - Victory Lutheran Church
+- Local route: /sermons/
+- Navigation location: Connect & Grow: Sermons
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/sermons/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/sermons/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+  - https://music.amazon.com/podcasts/60598b02-3304-40d4-9dca-ab8fa8dda5db/victory-lutheran-church-sermons
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/badge.svg
+  - https://victorylutheran.org/wp-content/uploads/2026/03/ListenonYouTubeMusic-black-SVG.svg
+  - https://victorylutheran.org/wp-content/uploads/2026/03/US_ListenOn_AmazonMusic_Button_Charcoal-1024x249.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/Still-2026-02-24-140438_1.13.1_Square.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/Still-2025-12-04-185517_1.2.9.avif
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://embed.podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561?itscg=30200&itsct=podcast_box_player&ls=1&mttnsubad=1884065561&theme=auto — Media player
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, music.youtube.com, music.amazon.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, embed.podcasts.apple.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Calendar and Events
+
+- URL(s):
+  - https://victorylutheran.org/calendar/
+- Page title: Calendar and Events - Victory Lutheran Church
+- Local route: /calendar/
+- Navigation location: Primary: Calendar & Events
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/calendar/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/calendar/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/09/trunk_or_treat_2026-768x403.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/01/DSC_0971-scaled-1.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23f2f2f2&showPrint=0&showCalendars=0&title=Victory%20Lutheran%20Church%20%26%20Preschool%20Calendar&src=Y19iMDU2MTcxMWNkOWMxYWM3YWYzOWFjNjQ4Y2FmOGU3ZmM0ZDVlZTExNmE4Y2RmNjk2ZjJkYTIxMDY0ODU4ZDRiQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y18yMzMyNzZiZjVhNGY3ZGE3ODgyZjI1NTk5Y2Y3YjcwMzIyY2U3YWNiMzIyZmMzMjA0MjdlZmQyYzM1MGFjNjAwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19jNzkwYTkzMWYxMmMwMDY5YTc2MmZhMDUxMzIxYjcyMzhjZWUzNDA4ZWQyMmRkNzk0YzliNjU5ZDQzYjYzMWYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y182NTM3Njc1ZGJlZmYzN2IzZDVmMzdkYzFlYTU3YmIxNDA1MjAxYzc3ZTdlOTJjOWU1ZTYwZjM5N2E5MGI2NTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y184Mjc4YTI1YTZlNDhiNGRhYjQyMTgyZDViMjg2YmNmMWIxZWIzMGM1ZmRlY2Y1NTBhYmYyZTdmNzM4OTAzMzhlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19iYmExYTU2MmU4ZDM2YzM4ZWNiZjkwMDA0MTU0ZjdhMWYzYzg0OWIzNjQ0MWE4ODMzYTE2ZTA5YmJmNmEyNGY3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23795548&color=%23C0CA33&color=%237986CB&color=%233F51B5&color=%237986CB&color=%23AD1457 — No source title
+  - https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23f2f2f2&showPrint=0&showCalendars=0&title=Victory%20Lutheran%20Church%20%26%20Preschool&mode=AGENDA&showDate=0&src=Y19iMDU2MTcxMWNkOWMxYWM3YWYzOWFjNjQ4Y2FmOGU3ZmM0ZDVlZTExNmE4Y2RmNjk2ZjJkYTIxMDY0ODU4ZDRiQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y18yMzMyNzZiZjVhNGY3ZGE3ODgyZjI1NTk5Y2Y3YjcwMzIyY2U3YWNiMzIyZmMzMjA0MjdlZmQyYzM1MGFjNjAwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19jNzkwYTkzMWYxMmMwMDY5YTc2MmZhMDUxMzIxYjcyMzhjZWUzNDA4ZWQyMmRkNzk0YzliNjU5ZDQzYjYzMWYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y182NTM3Njc1ZGJlZmYzN2IzZDVmMzdkYzFlYTU3YmIxNDA1MjAxYzc3ZTdlOTJjOWU1ZTYwZjM5N2E5MGI2NTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y184Mjc4YTI1YTZlNDhiNGRhYjQyMTgyZDViMjg2YmNmMWIxZWIzMGM1ZmRlY2Y1NTBhYmYyZTdmNzM4OTAzMzhlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19iYmExYTU2MmU4ZDM2YzM4ZWNiZjkwMDA0MTU0ZjdhMWYzYzg0OWIzNjQ0MWE4ODMzYTE2ZTA5YmJmNmEyNGY3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23795548&color=%23C0CA33&color=%237986CB&color=%233F51B5&color=%237986CB&color=%23AD1457 — No source title
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Live Google Calendar embed (six source calendars), responsive month/agenda presentation, captured event cards.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, calendar.google.com, maps.google.com
+- Notes:
+  - Google Calendar month/agenda iframes retained. The captured empty-state condition is reimplemented; confirm all six live calendars with church staff.
+
+## What We Believe
+
+- URL(s):
+  - https://victorylutheran.org/beliefs/
+- Page title: What We Believe - Victory Lutheran Church
+- Local route: /beliefs/
+- Navigation location: About: What We Believe
+- Migration status: **PARTIAL**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/beliefs/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/beliefs/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/communion-questions/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://wels.net/
+  - https://wels.net/about-wels/what-we-believe/
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/WELSlogo-Primary-2C-PMS-1024x348.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Sunrise-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Jesus-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Dove-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Bible-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Church-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Crown-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Communion-683x1024.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/WELS_small-683x1024.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Sunrise.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Jesus.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Dove.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Bible.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Church.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Crown.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Communion.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/painted-background.png
+  - https://victorylutheran.org/wp-content/uploads/2025/07/bible-study-1-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, wels.net, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Script-based HTML widget requires manual review
+  - Belief text/images and responsive sections preserved. Scroll-triggered background replacement is not implemented.
+
+## About Us
+
+- URL(s):
+  - https://victorylutheran.org/about/
+- Page title: About Us - Victory Lutheran Church
+- Local route: /about/
+- Navigation location: About: About Us
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/about/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/about/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - mailto:director@victorylutheran.org
+  - https://wels.net/
+  - https://wels.net/about-wels/what-we-believe/
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/10/IMG_6152-scaled.jpg — alt: Victory Lutheran Church pastor greeting a parishoner
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-sunset-outside-palm-tree-2-1024x768.jpeg — alt: Victory Lutheran Church building at sunset
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, wels.net, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Our Staff
+
+- URL(s):
+  - https://victorylutheran.org/staff/
+- Page title: Our Staff - Victory Lutheran Church
+- Local route: /staff/
+- Navigation location: About: Our Staff
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/staff/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/staff/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/08/PXL_20230909_1813358422-683x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/IMG_20231020_154253555_HDR-683x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/08/IMG_1648-683x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-front-outside-day.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Contact Us
+
+- URL(s):
+  - https://victorylutheran.org/contact/
+- Page title: Contact Us - Victory Lutheran Church
+- Local route: /contact/
+- Navigation location: About: Contact Us; footer
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/contact/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/contact/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://maps.app.goo.gl/hbyLUdaFESXHYNri8
+  - https://maps.apple/p/~ioTQcabGPqhBP
+  - https://www.facebook.com/VictoryLutheranChurch/
+  - http://youtube.com/@victorylutheranjax
+  - tel:4145100971
+  - mailto:pastork@victorylutheran.org
+  - tel:9049551926
+  - mailto:director@victorylutheran.org
+  - tel:9417356962
+  - mailto:jmielke@victorylutheran.org
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-sign-outside-day.jpeg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=Victory%20Lutheran%20Church%2C%204651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=12&output=embed&iwloc=near — Victory Lutheran Church, 4651 Kernan Blvd S, Jacksonville, FL 32224
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - http://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, maps.apple, www.facebook.com, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Unexpected Truths
+
+- URL(s):
+  - https://victorylutheran.org/unexpected-truths-worship-series/
+- Page title: Unexpected Truths - Victory Lutheran Church
+- Local route: /unexpected-truths-worship-series/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/unexpected-truths-worship-series/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/unexpected-truths-worship-series/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Exactly What I Need
+
+- URL(s):
+  - https://victorylutheran.org/worship-series-exactly-what-i-need/
+- Page title: Exactly What I Need - Victory Lutheran Church
+- Local route: /worship-series-exactly-what-i-need/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/worship-series-exactly-what-i-need/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/worship-series-exactly-what-i-need/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Resources
+
+- URL(s):
+  - https://victorylutheran.org/resources/
+- Page title: Resources - Victory Lutheran Church
+- Local route: /resources/
+- Navigation location: Homepage: Resources
+- Migration status: **MANUAL REVIEW**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/resources/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/resources/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-front-outside-day.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Production itself says Under construction / Coming Soon. Reproduced without inventing resources; owner review is needed.
+
+## Privacy Policy
+
+- URL(s):
+  - https://victorylutheran.org/privacy/
+- Page title: Privacy Policy - Victory Lutheran Church
+- Local route: /privacy/
+- Navigation location: Footer: Privacy Policy
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/privacy/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/privacy/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - mailto:office@victorylutheran.org
+  - tel:9046428900
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/victory-front-outside-day.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Event Recap — Youth Group Game Night
+
+- URL(s):
+  - https://victorylutheran.org/event-recap-youth-group-game-night/
+- Page title: Event Recap — Youth Group Game Night - Victory Lutheran Church
+- Local route: /event-recap-youth-group-game-night/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/event-recap-youth-group-game-night/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/event-recap-youth-group-game-night/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130244_002-1024x768.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130241_002-1024x768.jpeg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130241_002.jpeg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Teen Bible Study Opportunity!
+
+- URL(s):
+  - https://victorylutheran.org/teen-bible-study-opportunity/
+- Page title: Teen Bible Study Opportunity! - Victory Lutheran Church
+- Local route: /teen-bible-study-opportunity/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/teen-bible-study-opportunity/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/teen-bible-study-opportunity/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://wels.net/serving-you/christian-life/discipleship/national-teen-bible-study/
+  - https://wels.zoom.us/meeting/register/tZ0tf-mtqzsqEtfxetlOW3lTKWtXTg8gIsXJ
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/01/NationalTeenOnlineBibleStudy-wide.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, wels.net, wels.zoom.us, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Youth Can Earn Support for Camp South Attendance Fees!
+
+- URL(s):
+  - https://victorylutheran.org/youth-can-earn-support-for-camp-south-attendance-fees/
+- Page title: Youth Can Earn Support for Camp South Attendance Fees! - Victory Lutheran Church
+- Local route: /youth-can-earn-support-for-camp-south-attendance-fees/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/youth-can-earn-support-for-camp-south-attendance-fees/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/youth-can-earn-support-for-camp-south-attendance-fees/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - mailto:jmielke@victorylutheran.org
+  - https://drive.google.com/file/d/1xageMy6EV8SQ8c104Gf9q1-xD2zMDbUk/view?usp=drive_link
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/01/Participate-Document-Earn-1024x341.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/01/Participate-Document-Earn.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, drive.google.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Questions for Communion Preparation
+
+- URL(s):
+  - https://victorylutheran.org/communion-questions/
+- Page title: Questions for Communion Preparation - Victory Lutheran Church
+- Local route: /communion-questions/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/communion-questions/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/communion-questions/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2024/11/Communion.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/05/bible-class.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Living Free in Jesus
+
+- URL(s):
+  - https://victorylutheran.org/worship-series-living-free-in-jesus/
+- Page title: Living Free in Jesus - Victory Lutheran Church
+- Local route: /worship-series-living-free-in-jesus/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/worship-series-living-free-in-jesus/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/worship-series-living-free-in-jesus/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/02/artwork2.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## 2026 Easter Festival
+
+- URL(s):
+  - https://victorylutheran.org/2026-easter-festival/
+- Page title: 2026 Easter Festival - Victory Lutheran Church
+- Local route: /2026-easter-festival/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/2026-easter-festival/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/2026-easter-festival/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/wp-content/uploads/2026/02/Easter-Festival-Flyer_Final.jpg
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://www.signupgenius.com/go/10C0844ADAA22A4F8CF8-63001906-2026#/
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/02/Easter-Festival-Flyer_Final.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, www.signupgenius.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Holy Week Worship
+
+- URL(s):
+  - https://victorylutheran.org/holy-week-worship/
+- Page title: Holy Week Worship - Victory Lutheran Church
+- Local route: /holy-week-worship/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/holy-week-worship/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/holy-week-worship/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/holy-week-worship/#palm-sunday
+  - https://victorylutheran.org/holy-week-worship/#maundy-thursday
+  - https://victorylutheran.org/holy-week-worship/#good-friday
+  - https://victorylutheran.org/holy-week-worship/#easter-sunday
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/2-scaled.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/03/3-scaled.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/03/4-scaled.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/03/5-scaled.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/1-scaled.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Victory Golf Tournament 2026
+
+- URL(s):
+  - https://victorylutheran.org/victory-golf-tournament-2026/
+- Page title: Victory Golf Tournament 2026 - Victory Lutheran Church
+- Local route: /victory-golf-tournament-2026/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/victory-golf-tournament-2026/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/victory-golf-tournament-2026/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/wp-content/uploads/2026/02/Golf-Registration-Extended_online-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2026/02/Golf-Registration-Extended_form-1-scaled.jpg
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/02/Golf-Registration-Extended_online-819x1024.jpg
+  - https://victorylutheran.org/wp-content/uploads/2026/02/Golf-Registration-Extended_form-1-791x1024.jpg
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/02/queens-harbour_hole-11_020_1920.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - POST https://victorylutheran.org/victory-golf-tournament-2026/; visible field metadata: []. Server behavior unverified; no submission attempted.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Historical registration form exists inside a source-hidden container. Hidden state is preserved; Forminator backend is not migrated.
+
+## 2026 Vacation Bible School
+
+- URL(s):
+  - https://victorylutheran.org/vbs-2026/
+- Page title: 2026 Vacation Bible School - Victory Lutheran Church
+- Local route: /vbs-2026/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/vbs-2026/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/vbs-2026/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://forms.gle/TnFoCvsxFmfCzPAi7
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/05/set-sail-with-the-son.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, forms.gle, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## What Makes Christians Different
+
+- URL(s):
+  - https://victorylutheran.org/worship-series-what-makes-christians-different/
+- Page title: What Makes Christians Different - Victory Lutheran Church
+- Local route: /worship-series-what-makes-christians-different/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/worship-series-what-makes-christians-different/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/worship-series-what-makes-christians-different/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Victory Beach Cleanup
+
+- URL(s):
+  - https://victorylutheran.org/victory-beach-cleanup/
+- Page title: Victory Beach Cleanup - Victory Lutheran Church
+- Local route: /victory-beach-cleanup/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/victory-beach-cleanup/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/victory-beach-cleanup/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - tel:9046428900
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/08/Beach-Clean-up-flyer.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2025/04/signal-2025-04-29-143010.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Sermons
+
+- URL(s):
+  - https://victorylutheran.org/podcast/
+- Page title: Sermons - Victory Lutheran Church
+- Local route: /podcast/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/sermons/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/sermons/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+  - https://music.amazon.com/podcasts/60598b02-3304-40d4-9dca-ab8fa8dda5db/victory-lutheran-church-sermons
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/badge.svg
+  - https://victorylutheran.org/wp-content/uploads/2026/03/ListenonYouTubeMusic-black-SVG.svg
+  - https://victorylutheran.org/wp-content/uploads/2026/03/US_ListenOn_AmazonMusic_Button_Charcoal-1024x249.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/Still-2026-02-24-140438_1.13.1_Square.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/Still-2025-12-04-185517_1.2.9.avif
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://embed.podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561?itscg=30200&itsct=podcast_box_player&ls=1&mttnsubad=1884065561&theme=auto — Media player
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, music.youtube.com, music.amazon.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, embed.podcasts.apple.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+  - Production redirects to https://victorylutheran.org/sermons/; local public path remains accessible.
+
+## Continue to Confess Jesus as Lord - Sermon - Philippians 2
+
+- URL(s):
+  - https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/
+- Page title: Continue to Confess Jesus as Lord - Sermon - Philippians 2 - Victory Lutheran Church
+- Local route: /podcast/continue-to-confess-jesus-as-lord-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/&t=Continue%20to%20Confess%20Jesus%20as%20Lord
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/&url=Continue%20to%20Confess%20Jesus%20as%20Lord
+  - https://victorylutheran.org/podcast-player/8451/continue-to-confess-jesus-as-lord-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8451/continue-to-confess-jesus-as-lord-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8451/continue-to-confess-jesus-as-lord-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/sermons
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/CwpE0JQ62ok
+  - https://youtu.be/1tdnjEcV4sM
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/04/260329_Continue-to-Confess-Jesus-as-Lord-wImage-mp3-image-150x150.jpg — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8451/continue-to-confess-jesus-as-lord-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8451/continue-to-confess-jesus-as-lord-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8451/continue-to-confess-jesus-as-lord-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8451/continue-to-confess-jesus-as-lord-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/CwpE0JQ62ok
+  - https://youtu.be/1tdnjEcV4sM
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## Living Free in Jesus: Free from the Love of Money
+
+- URL(s):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/
+- Page title: Living Free in Jesus: Free from the Love of Money - Victory Lutheran Church
+- Local route: /podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/&t=Living%20Free%20in%20Jesus:%20Free%20from%20the%20Love%20of%20Money
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/&url=Living%20Free%20in%20Jesus:%20Free%20from%20the%20Love%20of%20Money
+  - https://victorylutheran.org/podcast-player/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/sermons
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/iSxYhZykVnY
+  - https://youtu.be/9PvGm32KQG0
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/04/260325_Living-Free-in-Jesus_Free-from-the-Love-of-Money-wImage-mp3-image-150x150.jpg — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8436/living-free-in-jesus-free-from-the-love-of-money-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/iSxYhZykVnY
+  - https://youtu.be/9PvGm32KQG0
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## Your Suffering Is Not for Naught
+
+- URL(s):
+  - https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/
+- Page title: Your Suffering Is Not for Naught - Victory Lutheran Church
+- Local route: /podcast/your-suffering-is-not-for-naught-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/&t=Your%20Suffering%20Is%20Not%20for%20Naught
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/&url=Your%20Suffering%20Is%20Not%20for%20Naught
+  - https://victorylutheran.org/podcast-player/8416/your-suffering-is-not-for-naught-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8416/your-suffering-is-not-for-naught-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8416/your-suffering-is-not-for-naught-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/sermons
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/4FTNtwj9lOY
+  - https://youtu.be/GoiHS9CAtl4
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/260322_Your-Suffering-Is-Not-for-Naught-wImage-mp3-image-150x150.jpg — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8416/your-suffering-is-not-for-naught-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8416/your-suffering-is-not-for-naught-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8416/your-suffering-is-not-for-naught-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8416/your-suffering-is-not-for-naught-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/4FTNtwj9lOY
+  - https://youtu.be/GoiHS9CAtl4
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## Living Free in Jesus: Free from Self-Will
+
+- URL(s):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/
+- Page title: Living Free in Jesus: Free from Self-Will - Victory Lutheran Church
+- Local route: /podcast/living-free-in-jesus-free-from-self-will-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/&t=Living%20Free%20in%20Jesus:%20Free%20from%20Self-Will
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/&url=Living%20Free%20in%20Jesus:%20Free%20from%20Self-Will
+  - https://victorylutheran.org/podcast-player/8400/living-free-in-jesus-free-from-self-will-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8400/living-free-in-jesus-free-from-self-will-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8400/living-free-in-jesus-free-from-self-will-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/260318_Living-Free-in-Jesus_Free-from-Self-Will-wImage-mp3-image-150x150.jpg — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8400/living-free-in-jesus-free-from-self-will-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8400/living-free-in-jesus-free-from-self-will-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8400/living-free-in-jesus-free-from-self-will-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8400/living-free-in-jesus-free-from-self-will-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/n_0jbUR6FlA
+  - https://youtu.be/RbNjOnq203k
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## God Be Praised You Can See - Sermon
+
+- URL(s):
+  - https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/
+- Page title: God Be Praised You Can See - Sermon - Victory Lutheran Church
+- Local route: /podcast/god-be-praised-you-can-see-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/&t=God%20Be%20Praised%20You%20Can%20See
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/&url=God%20Be%20Praised%20You%20Can%20See
+  - https://victorylutheran.org/podcast-player/8321/god-be-praised-you-can-see-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8321/god-be-praised-you-can-see-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8321/god-be-praised-you-can-see-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/fXgZnrNKJkg
+  - https://youtu.be/euPjdgxtjB8
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/260315_God-Be-Praised-You-Can-See-wImage-mp3-image-150x150.jpg — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/20260315yt.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8321/god-be-praised-you-can-see-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8321/god-be-praised-you-can-see-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8321/god-be-praised-you-can-see-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8321/god-be-praised-you-can-see-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/fXgZnrNKJkg
+  - https://youtu.be/euPjdgxtjB8
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## Living Free in Jesus: Free from Loneliness
+
+- URL(s):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/
+- Page title: Living Free in Jesus: Free from Loneliness - Victory Lutheran Church
+- Local route: /podcast/living-free-in-jesus-free-from-loneliness-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/&t=Living%20Free%20in%20Jesus:%20Free%20from%20Loneliness
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/&url=Living%20Free%20in%20Jesus:%20Free%20from%20Loneliness
+  - https://victorylutheran.org/podcast-player/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/DLXfN5V5mj0
+  - https://youtu.be/io1GtTOOGA8
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/260311_Living-Free-in-Jesus_Free-from-Loneliness-wImage-mp3-image-150x150.jpg — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/20260311yt.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8297/living-free-in-jesus-free-from-loneliness-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/DLXfN5V5mj0
+  - https://youtu.be/io1GtTOOGA8
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## Don't Doubt that the Lord Is Among Us - Encouraging Sermon | Victory Lutheran Church
+
+- URL(s):
+  - https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/
+- Page title: Don't Doubt that the Lord Is Among Us - Encouraging Sermon | Victory Lutheran Church
+- Local route: /podcast/dont-doubt-the-lord-is-among-us-sermon/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/&t=Don%27t%20Doubt%20that%20the%20Lord%20Is%20Among%20Us
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/&url=Don%27t%20Doubt%20that%20the%20Lord%20Is%20Among%20Us
+  - https://victorylutheran.org/podcast-player/8251/dont-doubt-the-lord-is-among-us-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8251/dont-doubt-the-lord-is-among-us-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8251/dont-doubt-the-lord-is-among-us-sermon.mp3?ref=new_window
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/X_4MMZgIT74
+  - https://youtu.be/rU07JDdBA-I
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/260308_Dont-Doubt-that-The-Lord-Is-Among-Us-wImage-mp3-image-150x150.png — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/20260308yt.png
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8251/dont-doubt-the-lord-is-among-us-sermon.mp3
+  - https://victorylutheran.org/podcast-download/8251/dont-doubt-the-lord-is-among-us-sermon.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8251/dont-doubt-the-lord-is-among-us-sermon.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8251/dont-doubt-the-lord-is-among-us-sermon.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/X_4MMZgIT74
+  - https://youtu.be/rU07JDdBA-I
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## Living Free in Jesus: Free from Fear - Sermon
+
+- URL(s):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/
+- Page title: Living Free in Jesus: Free from Fear - Sermon - Victory Lutheran Church
+- Local route: /podcast/living-free-in-jesus-free-from-fear/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/&t=Living%20Free%20in%20Jesus:%20Free%20from%20Fear
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/&url=Living%20Free%20in%20Jesus:%20Free%20from%20Fear
+  - https://victorylutheran.org/podcast-player/8196/living-free-in-jesus-free-from-fear.mp3
+  - https://victorylutheran.org/podcast-download/8196/living-free-in-jesus-free-from-fear.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8196/living-free-in-jesus-free-from-fear.mp3?ref=new_window
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://youtube.com/live/cEZ4uHRlNas
+  - https://youtu.be/UssXENLwGSI
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/260304_Living-Free-in-Jesus_Free-from-Fear-wImage-mp3-image-150x150.png — alt: Victory Lutheran Church Sermons
+  - https://victorylutheran.org/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-loader.svg — alt: Loading
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - https://victorylutheran.org/podcast-player/8196/living-free-in-jesus-free-from-fear.mp3
+  - https://victorylutheran.org/podcast-download/8196/living-free-in-jesus-free-from-fear.mp3?ref=download
+  - https://victorylutheran.org/podcast-download/8196/living-free-in-jesus-free-from-fear.mp3?ref=new_window
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - {"tag":"audio","src":"","poster":""}
+  - {"tag":"source","src":"https://victorylutheran.org/podcast-player/8196/living-free-in-jesus-free-from-fear.mp3","poster":""}
+- YouTube links or embeds:
+  - https://youtube.com/live/cEZ4uHRlNas.
+  - https://youtu.be/UssXENLwGSI.
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/live/cEZ4uHRlNas
+  - https://youtu.be/UssXENLwGSI
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, youtu.be, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Native React audio player, local MP3, speed selection, download and copy-link replace Castos runtime. Apple Podcasts and YouTube links retained.
+
+## News and Events Archives
+
+- URL(s):
+  - https://victorylutheran.org/category/news-and-events/
+- Page title: News and Events Archives - Victory Lutheran Church
+- Local route: /category/news-and-events/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/category/news-and-events/#content
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/category/news-and-events/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/victory-beach-cleanup/
+  - https://victorylutheran.org/vbs-2026/
+  - https://victorylutheran.org/victory-golf-tournament-2026/
+  - https://victorylutheran.org/2026-easter-festival/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/09/trunk_or_treat_2026-300x158.png
+  - https://victorylutheran.org/wp-content/uploads/2025/04/signal-2025-04-29-143010-300x225.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2026/05/IMG_6125-300x225.avif — alt: teacher teaching students
+  - https://victorylutheran.org/wp-content/uploads/2026/02/queens-harbour_hole-11_020_1920-300x200.jpg — alt: landscape photo of queen's harbor golf course hole 11
+  - https://victorylutheran.org/wp-content/uploads/2026/02/DSC_0985-300x200.avif — alt: a group of people gathered around a bounce house at a festival
+- Background images / visual assets:
+  - None observed in public HTML.
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Uncategorized Archives
+
+- URL(s):
+  - https://victorylutheran.org/category/uncategorized/
+- Page title: Uncategorized Archives - Victory Lutheran Church
+- Local route: /category/uncategorized/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/category/uncategorized/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/category/uncategorized/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/holy-week-worship/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/1-300x169.png
+- Background images / visual assets:
+  - None observed in public HTML.
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Worship Series Archives
+
+- URL(s):
+  - https://victorylutheran.org/category/worship-series/
+- Page title: Worship Series Archives - Victory Lutheran Church
+- Local route: /category/worship-series/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/category/worship-series/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/category/worship-series/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/unexpected-truths-worship-series/
+  - https://victorylutheran.org/worship-series-what-makes-christians-different/
+  - https://victorylutheran.org/worship-series-exactly-what-i-need/
+  - https://victorylutheran.org/worship-series-living-free-in-jesus/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/08/YrA-SAP3-UnexpectedTruths-English-TitleSlide-16x9-1-300x169.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/07/YrA-SAP2-WhatMakesChristiansDifferent-English-TitleSlide-16x9-1-300x169.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/02/artwork2-300x164.png — alt: a line drawing of three crosses on a hill behind an open empty tomb
+- Background images / visual assets:
+  - None observed in public HTML.
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Youth Group Archives
+
+- URL(s):
+  - https://victorylutheran.org/category/youth-group/
+- Page title: Youth Group Archives - Victory Lutheran Church
+- Local route: /category/youth-group/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/category/youth-group/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/category/youth-group/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/event-recap-youth-group-game-night/
+  - https://victorylutheran.org/teen-bible-study-opportunity/
+  - https://victorylutheran.org/youth-can-earn-support-for-camp-south-attendance-fees/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130241_002-300x225.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/NationalTeenOnlineBibleStudy-wide-300x124.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/Participate-Document-Earn-300x100.png
+- Background images / visual assets:
+  - None observed in public HTML.
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Captured public event text/cards and original registration/contact links; static snapshot.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## Sermons
+
+- URL(s):
+  - https://victorylutheran.org/podcasts/victory-lutheran-church-sermons/
+- Page title: Sermons - Victory Lutheran Church
+- Local route: /podcasts/victory-lutheran-church-sermons/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/sermons/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/sermons/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+  - https://music.amazon.com/podcasts/60598b02-3304-40d4-9dca-ab8fa8dda5db/victory-lutheran-church-sermons
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/badge.svg
+  - https://victorylutheran.org/wp-content/uploads/2026/03/ListenonYouTubeMusic-black-SVG.svg
+  - https://victorylutheran.org/wp-content/uploads/2026/03/US_ListenOn_AmazonMusic_Button_Charcoal-1024x249.png
+  - https://victorylutheran.org/wp-content/uploads/2026/03/Still-2026-02-24-140438_1.13.1_Square.avif
+- Background images / visual assets:
+  - https://victorylutheran.org/wp-content/uploads/2026/03/Still-2025-12-04-185517_1.2.9.avif
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-scaled.jpg
+  - https://victorylutheran.org/wp-content/uploads/2024/07/jacksonville-city-skyline-river-outside-day-1024x346.jpg
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://embed.podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561?itscg=30200&itsct=podcast_box_player&ls=1&mttnsubad=1884065561&theme=auto — Media player
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, podcasts.apple.com, music.youtube.com, music.amazon.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, embed.podcasts.apple.com, maps.google.com
+- Notes:
+  - Production redirects to https://victorylutheran.org/sermons/; local public path remains accessible.
+
+## admin, Author at Victory Lutheran Church
+
+- URL(s):
+  - https://victorylutheran.org/author/admin/
+- Page title: admin, Author at Victory Lutheran Church
+- Local route: /author/admin/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/author/admin/#content
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/author/admin/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/unexpected-truths-worship-series/
+  - https://victorylutheran.org/victory-beach-cleanup/
+  - https://victorylutheran.org/worship-series-what-makes-christians-different/
+  - https://victorylutheran.org/vbs-2026/
+  - https://victorylutheran.org/holy-week-worship/
+  - https://victorylutheran.org/victory-golf-tournament-2026/
+  - https://victorylutheran.org/2026-easter-festival/
+  - https://victorylutheran.org/worship-series-exactly-what-i-need/
+  - https://victorylutheran.org/worship-series-living-free-in-jesus/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2026/09/trunk_or_treat_2026-300x158.png
+  - https://victorylutheran.org/wp-content/uploads/2026/08/YrA-SAP3-UnexpectedTruths-English-TitleSlide-16x9-1-300x169.avif
+  - https://victorylutheran.org/wp-content/uploads/2025/04/signal-2025-04-29-143010-300x225.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2026/07/YrA-SAP2-WhatMakesChristiansDifferent-English-TitleSlide-16x9-1-300x169.avif
+  - https://victorylutheran.org/wp-content/uploads/2026/05/IMG_6125-300x225.avif — alt: teacher teaching students
+  - https://victorylutheran.org/wp-content/uploads/2026/03/1-300x169.png
+  - https://victorylutheran.org/wp-content/uploads/2026/02/queens-harbour_hole-11_020_1920-300x200.jpg — alt: landscape photo of queen's harbor golf course hole 11
+  - https://victorylutheran.org/wp-content/uploads/2026/02/DSC_0985-300x200.avif — alt: a group of people gathered around a bounce house at a festival
+  - https://victorylutheran.org/wp-content/uploads/2026/02/artwork2-300x164.png — alt: a line drawing of three crosses on a hill behind an open empty tomb
+- Background images / visual assets:
+  - None observed in public HTML.
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## admin, Author at Victory Lutheran Church - Page 2 of 2
+
+- URL(s):
+  - https://victorylutheran.org/author/admin/page/2/
+- Page title: admin, Author at Victory Lutheran Church - Page 2 of 2
+- Local route: /author/admin/page/2/
+- Navigation location: Linked content / sitemap / archive; not a primary navigation item.
+- Migration status: **MIGRATED**
+- Internal links (including shared header/footer):
+  - https://victorylutheran.org/author/admin/page/2/#content
+  - https://victorylutheran.org/trunk-or-treat-2026/
+  - https://victorylutheran.org/
+  - https://victorylutheran.org/start/
+  - https://victorylutheran.org/next/
+  - https://victorylutheran.org/worship/
+  - https://victorylutheran.org/starting-point/
+  - https://victorylutheran.org/connect/
+  - https://victorylutheran.org/study/
+  - https://victorylutheran.org/mwm/
+  - https://victorylutheran.org/youth/
+  - https://victorylutheran.org/sermons/
+  - https://victorylutheran.org/calendar/
+  - https://victorylutheran.org/beliefs/
+  - https://victorylutheran.org/about/
+  - https://victorylutheran.org/staff/
+  - https://victorylutheran.org/contact/
+  - https://victorylutheran.org/author/admin/page/2/#elementor-action%3Aaction%3Doff_canvas%3Aopen%26settings%3DeyJpZCI6ImU2NGQ5YjYiLCJkaXNwbGF5TW9kZSI6Im9wZW4ifQ%3D%3D
+  - https://victorylutheran.org/event-recap-youth-group-game-night/
+  - https://victorylutheran.org/teen-bible-study-opportunity/
+  - https://victorylutheran.org/youth-can-earn-support-for-camp-south-attendance-fees/
+  - https://victorylutheran.org/privacy/
+- External links (including mail/telephone):
+  - https://facebook.com/victorylutheranchurch
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://youtube.com/@victorylutheranjax
+  - https://victorypreschool.org/
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - tel:9046428900
+  - mailto:office@victorylutheran.org
+  - https://www.victorypreschool.org/
+  - https://www.sharefaith.com/church-websites/
+- Images (source URLs; successful captures mapped in content/generated/assets.json):
+  - https://victorylutheran.org/wp-content/uploads/2020/04/Victory-Logo-Banner-2.1.6.2-REV-Crop.png
+  - https://victorylutheran.org/wp-content/uploads/2025/01/signal-2025-01-21-130241_002-300x225.jpeg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/NationalTeenOnlineBibleStudy-wide-300x124.jpg
+  - https://victorylutheran.org/wp-content/uploads/2025/01/Participate-Document-Earn-300x100.png
+- Background images / visual assets:
+  - None observed in public HTML.
+- Downloadable files:
+  - None observed in public HTML.
+- Forms:
+  - None observed in public HTML.
+- Iframes:
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near — 4651 Kernan Blvd S, Jacksonville, FL 32224
+- Embedded media:
+  - None observed in public HTML.
+- YouTube links or embeds:
+  - https://youtube.com/@victorylutheranjax
+- Events/calendar functionality: Shared Calendar & Events navigation; no page-specific event engine observed.
+- Giving links:
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+- Important integrations: facebook.com, www.instagram.com, youtube.com, victorypreschool.org, app.sharefaith.com, maps.app.goo.gl, www.victorypreschool.org, www.sharefaith.com, maps.google.com
+- Notes:
+  - Static visitor content migrated. Shared third-party embeds/links remain external and were not mirrored.
+
+## External integration register
+
+All destinations below are **EXTERNAL**. They were discovered from Victory pages, not crawled recursively, and are not included in local route totals.
+
+  - http://youtube.com/@victorylutheranjax
+  - https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218
+  - https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23f2f2f2&showPrint=0&showCalendars=0&title=Victory%20Lutheran%20Church%20%26%20Preschool%20Calendar&src=Y19iMDU2MTcxMWNkOWMxYWM3YWYzOWFjNjQ4Y2FmOGU3ZmM0ZDVlZTExNmE4Y2RmNjk2ZjJkYTIxMDY0ODU4ZDRiQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y18yMzMyNzZiZjVhNGY3ZGE3ODgyZjI1NTk5Y2Y3YjcwMzIyY2U3YWNiMzIyZmMzMjA0MjdlZmQyYzM1MGFjNjAwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19jNzkwYTkzMWYxMmMwMDY5YTc2MmZhMDUxMzIxYjcyMzhjZWUzNDA4ZWQyMmRkNzk0YzliNjU5ZDQzYjYzMWYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y182NTM3Njc1ZGJlZmYzN2IzZDVmMzdkYzFlYTU3YmIxNDA1MjAxYzc3ZTdlOTJjOWU1ZTYwZjM5N2E5MGI2NTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y184Mjc4YTI1YTZlNDhiNGRhYjQyMTgyZDViMjg2YmNmMWIxZWIzMGM1ZmRlY2Y1NTBhYmYyZTdmNzM4OTAzMzhlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19iYmExYTU2MmU4ZDM2YzM4ZWNiZjkwMDA0MTU0ZjdhMWYzYzg0OWIzNjQ0MWE4ODMzYTE2ZTA5YmJmNmEyNGY3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23795548&color=%23C0CA33&color=%237986CB&color=%233F51B5&color=%237986CB&color=%23AD1457
+  - https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23f2f2f2&showPrint=0&showCalendars=0&title=Victory%20Lutheran%20Church%20%26%20Preschool&mode=AGENDA&showDate=0&src=Y19iMDU2MTcxMWNkOWMxYWM3YWYzOWFjNjQ4Y2FmOGU3ZmM0ZDVlZTExNmE4Y2RmNjk2ZjJkYTIxMDY0ODU4ZDRiQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y18yMzMyNzZiZjVhNGY3ZGE3ODgyZjI1NTk5Y2Y3YjcwMzIyY2U3YWNiMzIyZmMzMjA0MjdlZmQyYzM1MGFjNjAwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19jNzkwYTkzMWYxMmMwMDY5YTc2MmZhMDUxMzIxYjcyMzhjZWUzNDA4ZWQyMmRkNzk0YzliNjU5ZDQzYjYzMWYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y182NTM3Njc1ZGJlZmYzN2IzZDVmMzdkYzFlYTU3YmIxNDA1MjAxYzc3ZTdlOTJjOWU1ZTYwZjM5N2E5MGI2NTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y184Mjc4YTI1YTZlNDhiNGRhYjQyMTgyZDViMjg2YmNmMWIxZWIzMGM1ZmRlY2Y1NTBhYmYyZTdmNzM4OTAzMzhlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&src=Y19iYmExYTU2MmU4ZDM2YzM4ZWNiZjkwMDA0MTU0ZjdhMWYzYzg0OWIzNjQ0MWE4ODMzYTE2ZTA5YmJmNmEyNGY3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23795548&color=%23C0CA33&color=%237986CB&color=%233F51B5&color=%237986CB&color=%23AD1457
+  - https://docs.google.com/forms/d/e/1FAIpQLSdlzfKvHunfgU7MLE1fFNLucoWNvdCcv71IeMfm7duzUZS8lA/viewform
+  - https://docs.google.com/forms/d/e/1FAIpQLSf5QySbiEheJPbYRZdZW3lIYW-LcXbm8jkPdhrgIRxqu1ljdg/viewform
+  - https://drive.google.com/file/d/1xageMy6EV8SQ8c104Gf9q1-xD2zMDbUk/view?usp=drive_link
+  - https://embed.podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561?itscg=30200&itsct=podcast_box_player&ls=1&mttnsubad=1884065561&theme=auto
+  - https://facebook.com/victorylutheranchurch
+  - https://forms.gle/TnFoCvsxFmfCzPAi7
+  - https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28
+  - https://maps.app.goo.gl/CQR6HS353nrdkjVc6
+  - https://maps.app.goo.gl/hbyLUdaFESXHYNri8
+  - https://maps.apple/p/~ioTQcabGPqhBP
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=13&output=embed&iwloc=near
+  - https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near
+  - https://maps.google.com/maps?q=Victory%20Lutheran%20Church%2C%204651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=12&output=embed&iwloc=near
+  - https://music.amazon.com/podcasts/60598b02-3304-40d4-9dca-ab8fa8dda5db/victory-lutheran-church-sermons
+  - https://music.youtube.com/playlist?list=PLWhbVdxtdjlKEqt4DCBvtgzZDQII_XCXN
+  - https://podcasts.apple.com/us/podcast/victory-lutheran-church-sermons/id1884065561
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/&url=Continue%20to%20Confess%20Jesus%20as%20Lord
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/&url=Don%27t%20Doubt%20that%20the%20Lord%20Is%20Among%20Us
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/&url=God%20Be%20Praised%20You%20Can%20See
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/&url=Living%20Free%20in%20Jesus:%20Free%20from%20Fear
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/&url=Living%20Free%20in%20Jesus:%20Free%20from%20Loneliness
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/&url=Living%20Free%20in%20Jesus:%20Free%20from%20Self-Will
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/&url=Living%20Free%20in%20Jesus:%20Free%20from%20the%20Love%20of%20Money
+  - https://twitter.com/intent/tweet?text=https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/&url=Your%20Suffering%20Is%20Not%20for%20Naught
+  - https://us02web.zoom.us/j/7499035041?pwd=R2FyeWxPdjNaQVZveUR5NkV5Z3VRUT09
+  - https://victorypreschool.org/
+  - https://wels.net/
+  - https://wels.net/about-wels/what-we-believe/
+  - https://wels.net/serving-you/christian-life/discipleship/national-teen-bible-study/
+  - https://wels.net/wp-content/uploads/sgt/sgdt-1.html
+  - https://wels.zoom.us/meeting/register/tZ0tf-mtqzsqEtfxetlOW3lTKWtXTg8gIsXJ
+  - https://www.facebook.com/VictoryLutheranChurch/
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/&t=Continue%20to%20Confess%20Jesus%20as%20Lord
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/&t=Don%27t%20Doubt%20that%20the%20Lord%20Is%20Among%20Us
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/&t=God%20Be%20Praised%20You%20Can%20See
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/&t=Living%20Free%20in%20Jesus:%20Free%20from%20Fear
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/&t=Living%20Free%20in%20Jesus:%20Free%20from%20Loneliness
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/&t=Living%20Free%20in%20Jesus:%20Free%20from%20Self-Will
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/&t=Living%20Free%20in%20Jesus:%20Free%20from%20the%20Love%20of%20Money
+  - https://www.facebook.com/sharer/sharer.php?u=https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/&t=Your%20Suffering%20Is%20Not%20for%20Naught
+  - https://www.instagram.com/victorylutheranchurchjax/
+  - https://www.sharefaith.com/church-websites/
+  - https://www.signupgenius.com/go/10C0844ADAA22A4F8CF8-63001906-2026
+  - https://www.victorypreschool.org/
+  - https://www.victorypreschool.org/request-a-tour/
+  - https://www.youtube.com/@victorylutheranjax/streams
+  - https://www.youtube.com/embed/videoseries?list=PLWhbVdxtdjlJ_LuVDNlJVJKvp6P9cWEaH
+  - https://youtu.be/1tdnjEcV4sM
+  - https://youtu.be/9PvGm32KQG0
+  - https://youtu.be/GoiHS9CAtl4
+  - https://youtu.be/UssXENLwGSI
+  - https://youtu.be/euPjdgxtjB8
+  - https://youtu.be/io1GtTOOGA8
+  - https://youtu.be/rU07JDdBA-I
+  - https://youtube.com/@victorylutheranjax
+  - https://youtube.com/@victorylutheranjax/streams
+  - https://youtube.com/live/4FTNtwj9lOY
+  - https://youtube.com/live/CwpE0JQ62ok
+  - https://youtube.com/live/DLXfN5V5mj0
+  - https://youtube.com/live/X_4MMZgIT74
+  - https://youtube.com/live/cEZ4uHRlNas
+  - https://youtube.com/live/fXgZnrNKJkg
+  - https://youtube.com/live/iSxYhZykVnY

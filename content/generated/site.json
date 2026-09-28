@@ -1,0 +1,19 @@
+{
+  "giving": "https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218",
+  "social": [
+    {
+      "label": "Facebook",
+      "href": "https://facebook.com/victorylutheranchurch"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/victorylutheranchurchjax/"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://youtube.com/@victorylutheranjax"
+    }
+  ],
+  "map": "https://maps.app.goo.gl/7QbMwQ27Bn5gGMM28",
+  "mapEmbed": "https://maps.google.com/maps?q=4651%20Kernan%20Blvd%20S%2C%20Jacksonville%2C%20FL%2032224&t=m&z=14&output=embed&iwloc=near"
+}

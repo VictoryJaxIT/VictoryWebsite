@@ -1,0 +1,55 @@
+# Migration issues and manual review
+
+Reference capture: 2026-09-28T12:36:41.886Z. See site-inventory.md for every affected URL and external destination.
+
+## Confirmed missing public resources
+
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/2026/02/YrA-Lent-ExactlyWhatINeed-English-TitleSlide-16x9-1.jpg
+  - Referenced by: https://victorylutheran.org/worship-series-exactly-what-i-need/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594131
+  - Referenced by: https://victorylutheran.org/podcast/continue-to-confess-jesus-as-lord-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594133
+  - Referenced by: https://victorylutheran.org/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594135
+  - Referenced by: https://victorylutheran.org/podcast/your-suffering-is-not-for-naught-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594137
+  - Referenced by: https://victorylutheran.org/podcast/living-free-in-jesus-free-from-self-will-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594139
+  - Referenced by: https://victorylutheran.org/podcast/god-be-praised-you-can-see-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594141
+  - Referenced by: https://victorylutheran.org/podcast/living-free-in-jesus-free-from-loneliness-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594143
+  - Referenced by: https://victorylutheran.org/podcast/dont-doubt-the-lord-is-among-us-sermon/
+- HTTP 404: https://victorylutheran.org/wp-content/uploads/ssp/css/ssp-dynamic-style.css?ver=1790594145
+  - Referenced by: https://victorylutheran.org/podcast/living-free-in-jesus-free-from-fear/
+
+These are 9 failed requests for 2 distinct resource paths: eight cache-key variants of a Seriously Simple Podcasting stylesheet and one missing Open Graph image for Exactly What I Need. No discovered HTML page returned an error. A JavaScript template expression was initially mistaken for a URL; the crawler now ignores template expressions, and it is not reported as a production broken link.
+
+## Partial functionality / launch review
+
+- **/starting-point/**: Forminator registration is server-backed. The initial public HTML exposes an empty form shell; backend field definitions, recipients, validation, spam protection and delivery cannot be recovered safely from public HTML. The baseline links to the original public form. This fallback must be replaced before repointing victorylutheran.org, or it will point back to itself. No form was submitted.
+- **/worship/**: Same limitation for the Forminator connection card. Existing external Google Forms connection-card links elsewhere remain usable. The current bulletin PDF is local and downloadable; native PDF rendering replaces custom PDF.js pagination. PDF display depends on the browser; the download is always available.
+- **/calendar/**: MIGRATED. Live Google Calendar retains its six public calendars and responsive month/agenda views. The original empty-event message condition is evaluated from captured event cards, avoiding contradictory content. Verify external provider availability on deployment; event cards are a snapshot.
+- **/beliefs/**: Belief content and photographs are present, but the scroll-driven background transitions need manual visual review. No original script is shipped.
+- **/resources/**: The source page is Under construction / Coming Soon. That state is preserved, and the inventory labels the route MANUAL REVIEW rather than inventing content.
+- **Historical golf registration**: Forminator form 8155 is in a hidden source section; hidden state is preserved. Reopening registration requires backend work outside this task.
+- **Time-sensitive content**: Historical festivals, studies, youth events, the current sermon series, announcement and bulletin remain as captured. Church staff should decide when to update/archive them.
+- **Podcast feed continuity**: Public sermon pages and native audio/downloads work locally. The WordPress RSS feed endpoint and Castos analytics, AJAX controls, share-panel embed-code generation and subscriber backend are not replicated. Plan feed continuity before domain cutover. Apple Podcasts/Amazon/YouTube Music remain external.
+- **External destination health**: URLs are preserved. No unrelated external service was crawled, no donation submitted, no signup sent, and no remote account configuration verified. Availability, embed policies and delivery require owner review.
+- **Source mobile hero defect**: At 390px the production image covers only the top of a tall hero and its white heading falls into white space. The baseline keeps the same image/heading but uses mobile cover sizing for readability.
+- **Visual fidelity**: Original copy, section nesting, photos, colors, typography, responsive breakpoints and visual declaration values are retained in an inert React model. Some iconography, archive cards, media controls and footer spacing differ. Source scroll-entry animations are omitted so content is visible immediately. This is a baseline, not a pixel-perfect certification.
+
+## ShareFaith and legacy systems
+
+- Giving goes to the original ShareFaith form: https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218. Keep this external; payment processing and credentials are out of scope.
+- ShareFaith hosting/branding uses a public footer-logo asset and mu-plugin path containing sfadmin/admin. This is a linked static stylesheet/image, not an admin endpoint. No admin UI or API was visited. Vendor branding/runtime is not included in the application.
+- Elementor supplies layout, navigation, accordion, responsive visibility and animation behavior; these are React/CSS or native details/summary in the baseline. WordPress, Elementor, Forminator, Castos and PDF.js runtime scripts are not copied into the application. Their reference CSS/HTML remains only under ignored mirror/.
+- Google Forms, Google Calendar, Google Maps/Apple Maps, Google Drive, YouTube, Apple Podcasts, Amazon Music, Facebook, Instagram, X share links, Zoom, SignUpGenius, WELS and Victory Preschool are documented external destinations.
+
+## Crawl boundaries and reproducibility
+
+- Seeds: homepage, robots.txt and the sitemap index named by robots.txt; six child indexes. Follow only discovered Victory links, document-level next/previous pagination and literal public asset references (including escaped JSON URLs). No brute force, admin access or credentials.
+- Same-domain redirects are followed with an eight-hop limit. Off-domain redirects are logged and not downloaded. Requests are sequential and delayed at least 350ms by default (250ms minimum). Timeout: 30 seconds.
+- URL deduplication and content-hash deduplication prevent repeated stored assets. Cached reruns reuse successful captures and retry failures. Use --refresh-pages for live discovery with cached media, or --refresh to refetch all resources.
+- Feeds, trackbacks, scripts, unknown query navigation and dynamic calendar expansion are not crawled as visitor pages. JavaScript-generated links that are absent from initial HTML/sitemaps can require manual review.
+- The mirror is raw source/reference material, not a functional offline WordPress installation. Application assets are local under public/assets/victory.

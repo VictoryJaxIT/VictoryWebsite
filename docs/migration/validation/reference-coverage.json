@@ -1,0 +1,5 @@
+{
+  "checkedHtmlPages": 48,
+  "uncaptured": [],
+  "scope": "Literal same-domain asset URLs (including escaped JSON), iframe/data backgrounds and next/prev document links; excludes private/dynamic backend behavior."
+}

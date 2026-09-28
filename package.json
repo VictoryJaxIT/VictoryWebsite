@@ -6,7 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "mirror": "node tools/site-mirror/mirror.mts",
+    "migrate:extract": "node tools/site-mirror/migration/extract.mjs",
+    "migration:docs": "node tools/site-mirror/migration/document.mjs",
+    "check:content": "node tools/site-mirror/validation/content.mjs",
+    "check:organization": "node tools/site-mirror/validation/organization.mjs",
+    "check:browser": "node tools/site-mirror/validation/browser.mjs",
+    "check:pages": "node tools/site-mirror/validation/pages.mjs"
   },
   "dependencies": {
     "next": "16.3.6",
@@ -14,13 +23,20 @@
     "react-dom": "19.2.8"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "cheerio": "^1.2.0",
     "eslint": "^9",
     "eslint-config-next": "16.3.6",
+    "postcss": "^8.5.28",
+    "prettier": "^3.9.9",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=24.0.0"
   }
 }

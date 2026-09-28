@@ -1,0 +1,141 @@
+/**
+ * @edit-guide
+ * Site-wide resets, design tokens, typography and accessibility defaults. Component-specific presentation belongs beside its component.
+ */
+:root {
+  --blue: #0366a5;
+  --gold: #fdbe58;
+  --gray: #f2f2f2;
+  --ink: #232323;
+  --text: #5c5c5c;
+  --radius: 28px;
+  --page-width: 1140px;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: Raleway, Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.4;
+}
+a {
+  color: var(--blue);
+}
+a:hover {
+  color: #a96200;
+}
+button,
+a,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 5px;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button {
+  font: inherit;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: Petrona, Georgia, serif;
+  color: var(--ink);
+  line-height: 1;
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+h1 {
+  font-size: 60px;
+}
+h2 {
+  font-size: 40px;
+}
+h3 {
+  font-size: 30px;
+}
+p {
+  margin: 0 0 24px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+ul,
+ol {
+  padding-left: 1.4em;
+}
+blockquote {
+  border-left: 3px solid var(--gold);
+  margin: 20px 0;
+  padding-left: 24px;
+}
+iframe {
+  border: 0;
+  width: 100%;
+}
+.not-found {
+  padding: 210px 20px 120px;
+  text-align: center;
+}
+@media (min-width: 1025px) {
+  .hide-desktop {
+    display: none !important;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hide-tablet {
+    display: none !important;
+  }
+}
+@media (max-width: 1024px) {
+  body {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+@media (max-width: 1024px) {
+  h2 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 1024px) {
+  h3 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 60px;
+  }
+}
+@media (max-width: 767px) {
+  .hide-mobile {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

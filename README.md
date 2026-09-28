@@ -1,36 +1,270 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Victory Lutheran Church — public baseline
 
-## Getting Started
+Faithful public-site migration from https://victorylutheran.org/ into Next.js App Router / TypeScript. Read [AGENTS.md](AGENTS.md) before editing.
 
-First, run the development server:
+For shared development, follow [CONTRIBUTING.md](CONTRIBUTING.md). Every reusable component owns a folder, and shared formatting commands keep changes consistent across developers.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+**New to the codebase? Start with the [developer index](docs/README.md)** for section ownership, direct page links, and where to make common changes.
+
+Navigation sections own their page components under [features/](features/README.md). See the [route ownership map](docs/architecture/route-map.md) to find the folder for any public page.
+
+## Developer setup: first time
+
+### Install the tools
+
+1. Install [Git](https://git-scm.com/downloads).
+2. Install [Node.js 24 LTS](https://nodejs.org/en/download), which includes npm. The project requires Node.js 24+; use version 24 for consistency with the baseline.
+3. Install [Visual Studio Code](https://code.visualstudio.com/download). On Windows, enable the installer option to add VS Code to PATH, then restart your terminal. See the [Windows setup guide](https://code.visualstudio.com/docs/setup/windows).
+4. Make sure your GitHub account has access to `victorylutheranjax/victory-website`. Accept any repository invitation before cloning.
+
+Open PowerShell or a terminal and verify:
+
+```sh
+git --version
+node --version
+npm --version
+code --version
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Set your commit identity once on your computer. Replace these examples with your name and your GitHub-associated email (or GitHub's private noreply email):
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```sh
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+These settings identify commits; they do not sign you in to GitHub. Complete the Git credential manager/browser sign-in when prompted during clone or push.
 
-## Learn More
+### Clone and open the repository
 
-To learn more about Next.js, take a look at the following resources:
+In a terminal, navigate to the parent folder where you keep projects, then run:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```sh
+git clone https://github.com/victorylutheranjax/victory-website.git
+cd victory-website
+git switch main
+git pull --ff-only origin main
+code .
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Clone only once. On later visits, open the existing `victory-website` folder in VS Code. If `code .` is unavailable, use **File → Open Folder** instead. On macOS, the Command Palette has **Shell Command: Install 'code' command in PATH**; see the [VS Code setup instructions](https://code.visualstudio.com/docs/setup/mac).
 
-## Deploy on Vercel
+Use the HTTPS clone URL above for a new checkout. The original developer's remote uses the local SSH alias `github-church`, which requires that developer's SSH configuration and is not needed on your computer. The initial download includes local media, so allow time for approximately 464 MB of application assets.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Set up VS Code and dependencies
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open **Terminal → New Terminal** in VS Code. Make sure it is in the repository root, where `package.json` is located. Install these optional editor extensions from the Extensions view:
+
+- **ESLint** (`dbaeumer.vscode-eslint`) for code diagnostics.
+- **Prettier - Code formatter** (`esbenp.prettier-vscode`) for the checked-in formatting rules.
+- **EditorConfig for VS Code** (`EditorConfig.EditorConfig`) for shared indentation and line endings.
+
+If using format on save, choose Prettier as the default formatter. The project includes `.editorconfig`, `.prettierrc.json` and `.prettierignore`; keep these shared settings consistent. Read [AGENTS.md](AGENTS.md) and the [developer index](docs/README.md) before editing.
+
+```sh
+npm ci
+npm run dev
+```
+
+`npm ci` installs the exact dependency versions in `package-lock.json`. Use it for initial setup and after pulling dependency changes. A global Next.js or TypeScript installation is not required.
+
+Open http://localhost:3000. Save an edited file to see the development server update the page. Keep that terminal running; use a second terminal for Git and checks. Press **Ctrl+C** to stop the server. For a production preview, stop the development server first, then run:
+
+```sh
+npm run lint
+npm run build
+npm start
+```
+
+No environment variables, database, authentication, admin portal or CMS are required. The application uses checked-in static content, local images/fonts/documents/audio, and original external integration URLs. It does not fetch WordPress during builds or requests.
+
+## Daily Git workflow
+
+Each developer works on their own branch and opens a pull request into `main`. The examples use `brendan`; replace it with your own branch name, such as `jarrett`, throughout. Coordinate edits to shared files even when working on separate branches.
+
+### Switch to your own branch before editing
+
+After cloning, or when returning to the project, check your working tree and discover available branches:
+
+```sh
+git status
+git fetch origin
+git branch --all
+```
+
+Commit unfinished work on its intended branch or stash it before switching. Uncommitted edits can otherwise follow you to another branch. Stop the development server before switching and restart it afterward.
+
+**If your branch already exists locally:**
+
+```sh
+git switch brendan
+git pull --ff-only origin brendan
+```
+
+**If it exists on GitHub as `origin/brendan`, but not locally:**
+
+```sh
+git switch --track origin/brendan
+```
+
+This creates a local copy of the existing remote branch and sets up tracking. Choose only the case that applies.
+
+**If your branch does not exist anywhere yet**, create it from the latest shared baseline with a clean working tree:
+
+```sh
+git switch main
+git pull --ff-only origin main
+git switch -c brendan
+git push -u origin brendan
+```
+
+`-c` creates and switches to the branch. `-u` sets its remote upstream for future pulls and pushes. Jarrett would use `jarrett` instead of `brendan`. Do not create a new branch if your branch already exists.
+
+Before making changes, verify:
+
+```sh
+git branch --show-current
+git status
+```
+
+The active branch should be yours, not `main` or the other developer's branch. In VS Code, you can also click the branch name in the bottom-left status bar to select an existing branch. Confirm the result in the terminal.
+
+### Before starting work: pull the latest code
+
+```sh
+git status
+git branch --show-current
+git pull --ff-only origin brendan
+git fetch origin
+git merge origin/main
+```
+
+Confirm you are on your own branch and the working tree is clean. Pull updates your branch from its remote copy; merging `origin/main` brings in reviewed work without rewriting already-published commits. Resolve conflicts before continuing. If the fast-forward pull reports divergent history, inspect it with the other developer instead of forcing it. After dependency changes, stop the server and run `npm ci` again.
+
+### Review, validate and commit your work
+
+Use VS Code's **Source Control** view to inspect file diffs, or run:
+
+```sh
+git status
+git diff
+npm run format
+npm run format:check
+npm run lint
+npm run build
+```
+
+Run the relevant [content/browser checks](docs/migration/validation.md) when changing pages, navigation or content. Stop the development server before building, since both use `.next/`, then restart it afterward.
+
+Stage only the files intended for this commit. Replace the example paths with the actual files you changed:
+
+```sh
+git add "features/about/pages/StaffPage/StaffPage.tsx" "README.md"
+git diff --cached
+git commit -m "Describe the change clearly"
+```
+
+`git add` selects changes for a commit; `git commit` saves them locally. Review untracked files in `git status` too: they do not appear in ordinary `git diff`. Keep related source, styles and documentation together. Do not stage credentials, `.env` files, `node_modules`, `.next`, or raw `mirror/` captures.
+
+### Pull again and push your commit
+
+After committing, with a clean working tree:
+
+```sh
+git branch --show-current
+git pull --ff-only origin brendan
+git push -u origin brendan
+git status
+```
+
+If pulling changes files, rerun the relevant checks before pushing. After the first upstream push, `git push` is sufficient. Push uploads committed work to GitHub; it does not upload uncommitted edits or itself deploy the website. Do not force-push to resolve a rejected push.
+
+On GitHub, open **Pull requests → New pull request**, choose **base: main** and **compare: brendan** (or your branch), review the diff, describe the change and checks, and request review from the other developer. Merge through the team's review process. Do not push development work directly to `main`. After the pull request is merged, repeat the daily update steps on your branch before starting more work.
+
+### Temporarily save unfinished edits
+
+```sh
+git stash push -u -m "Work in progress before pulling"
+git pull --ff-only origin brendan
+git fetch origin
+git merge origin/main
+git stash pop
+```
+
+Stash saves unfinished tracked and untracked edits locally; `pop` reapplies them. It is not a remote backup. Run each step only after the previous one succeeds. If you stashed to switch branches, return to the original branch before popping that stash. Resolve any reported conflicts before continuing.
+
+### If a merge reports conflicts
+
+Run `git status`, open each conflicted file in VS Code, and use the merge editor or edit the conflict markers manually. Preserve the intended changes from both developers, then stage each resolved file:
+
+```sh
+git add "path/to/resolved-file"
+git merge --continue
+```
+
+Once the merge finishes, validate and push your branch. To stop an in-progress merge and return to its starting state, use `git merge --abort`. Stash conflicts are resolved and staged normally; they do not use `git merge --continue`. Ask the other developer when the intended combined change is unclear.
+
+### Quick command reference
+
+| Command                             | Purpose                                       |
+| ----------------------------------- | --------------------------------------------- |
+| `git status`                        | See branch, changed files and staged changes  |
+| `git diff`                          | Review unstaged tracked changes               |
+| `git diff --cached`                 | Review staged changes                         |
+| `git switch brendan`                | Switch to your existing local branch          |
+| `git switch --track origin/brendan` | Check out your existing remote branch locally |
+| `git switch -c brendan`             | Create your branch from the current commit    |
+| `git branch --show-current`         | Confirm the active branch                     |
+| `git pull --ff-only origin brendan` | Update your branch from its remote copy       |
+| `git add "path/to/file"`            | Stage a specific file                         |
+| `git commit -m "Message"`           | Save a local commit                           |
+| `git fetch origin`                  | Refresh remote branch information             |
+| `git merge origin/main`             | Bring the shared baseline into your branch    |
+| `git push -u origin brendan`        | Publish your branch and set its upstream      |
+| `git log --oneline -5`              | See the five most recent commits              |
+
+VS Code also provides diff review, staging and commits through its [built-in Source Control view](https://code.visualstudio.com/docs/sourcecontrol/overview).
+
+## Setup troubleshooting
+
+- **Repository not found / permission denied:** verify your GitHub account has access and that you cloned the HTTPS URL above. For an existing checkout, inspect its URL with `git remote -v`.
+- **`npm.ps1` cannot run in PowerShell:** use `npm.cmd ci` / `npm.cmd run dev`, or choose Command Prompt from VS Code's terminal dropdown. No machine-wide execution-policy change is needed.
+- **`node`, `git` or `code` is not recognized:** restart VS Code and your terminal after installing the tool, then check its PATH setup.
+- **Port 3000 is busy:** stop the other local server or run `npm run dev -- --port 3001`, then visit http://localhost:3001.
+- **Dependency errors after pulling:** verify `node --version` is 24 or newer, stop the server, and run `npm ci`.
+- **Browser validation cannot launch:** `check:browser` and `check:pages` use installed Microsoft Edge. Start the site first and use `SITE_URL` as shown in the [validation guide](docs/migration/validation.md).
+
+## Migration reference
+
+```sh
+npm run mirror
+# Quick live page/style discovery check, reusing captured media:
+npm run mirror -- --refresh-pages
+# Fetch a fresh snapshot instead of reusing successful captures:
+npm run mirror -- --refresh
+```
+
+Raw reference files are stored in ignored `mirror/`. The mirror is sequential, rate-limited, rerunnable and restricted to the Victory domain. Third-party services are documented rather than mirrored. Read [the utility guide](tools/site-mirror/README.md).
+
+To deliberately replace the generated application snapshot after a completed mirror:
+
+```sh
+npm run migrate:extract
+npm run migration:docs
+npm run check:content
+```
+
+Those commands overwrite generated content/layout files. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
+
+## Review and validation
+
+- [Complete site inventory](docs/migration/site-inventory.md): 48 discovered URL spellings, 47 local routes, 45 distinct production destinations.
+- [Issues and cutover review](docs/migration/issues.md): exact partial features, legacy forms, source failures and external dependencies.
+- [Component model](docs/architecture/component-map.md): reusable components, source design patterns and content structure.
+- [Project structure](docs/architecture/project-structure.md): component folders, file ownership and collaboration conventions.
+- [Validation evidence](docs/migration/validation.md): commands, route checks, navigation and screenshots.
+- [Latest mirror audit](docs/migration/mirror-audit.md): additional archive/assets captured and code organization checks.
+
+With the site running, `npm run check:browser` uses installed Microsoft Edge for read-only Playwright checks. `SITE_URL` can select a different local port. It never submits a form or donation.
+
+This baseline preserves public content; it is not a production deployment. Resolve the documented legacy form fallbacks and podcast feed continuity before switching the live domain. Work was performed on the existing `main` branch; no development branches were created or modified.

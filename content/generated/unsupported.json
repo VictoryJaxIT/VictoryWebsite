@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://victorylutheran.org/worship/",
+    "feature": "Server-backed form",
+    "widget": "shortcode"
+  },
+  {
+    "url": "https://victorylutheran.org/starting-point/",
+    "feature": "Server-backed form",
+    "widget": "shortcode"
+  },
+  {
+    "url": "https://victorylutheran.org/beliefs/",
+    "feature": "Script-based HTML widget requires manual review",
+    "widget": "html"
+  }
+]
