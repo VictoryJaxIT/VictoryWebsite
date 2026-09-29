@@ -24,13 +24,15 @@ Every reusable component gets its own folder, even if it starts small:
 ```text
 components/<domain>/ExampleCard/
   ExampleCard.tsx
-  ExampleCard.module.css   # When the component owns styles
+  ExampleCard.module.css   # Optional: complex or specialized styles
   index.ts                # Named public export
 ```
 
 Import through `@/components/<domain>/ExampleCard`. Keep private helpers in the component folder; promote them to a domain folder under `lib/` only when shared. Place future component tests alongside the component. New nested components also get their own folder. Next.js special files retain their required names and locations.
 
-Existing migration components use colocated plain CSS loaded through `styles/index.css` in a deliberate order. Preserve that order when editing source-fidelity styles. Prefer CSS Modules for new independent components. Keep server components as the default and add client boundaries only for browser interaction.
+Use Tailwind utilities in JSX by default for new or substantially updated components. Keep CSS Modules for complex animations, specialized selectors, or styles that are clearer separately; a CSS file is not required for every component. Follow the [README styling conventions and setup status](README.md#styling-conventions-tailwind-going-forward), including the pending stylesheet/theme integration before using utilities.
+
+Existing migration components use colocated plain CSS loaded through `styles/index.css` in a deliberate order. Preserve that order and existing appearance until intentionally updating those components; do not convert them solely to change syntax. Share design tokens across Tailwind and CSS, and avoid conflicting declarations on the same element. Keep server components as the default and add client boundaries only for browser interaction.
 
 ## Avoiding overlapping changes
 
