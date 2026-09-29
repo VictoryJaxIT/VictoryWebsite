@@ -18,7 +18,7 @@ Keep Tailwind and its PostCSS integration as development dependencies. **Tailwin
 - Reuse the shared colors, fonts and spacing conventions. Existing design tokens live in `styles/globals.css`; connect Tailwind theme values to those shared tokens rather than maintaining a second, conflicting palette.
 - Check affected pages at desktop and mobile sizes when changing styling, especially where utilities meet existing unlayered migration CSS.
 
-**Current setup:** Tailwind and `@tailwindcss/postcss` are installed, and `postcss.config.mjs` registers the plugin. The current stylesheet entry does not yet import Tailwind's styles, so utilities are not ready to use merely by adding class names. The first Tailwind implementation must wire its styles/theme into the build and verify that its reset (Preflight) and cascade layers preserve the existing baseline. This documentation records the agreed direction; it does not change the CSS pipeline.
+**Current setup:** Tailwind is active through `styles/tailwind.css`, imported last by `styles/index.css`. Use prefixed utilities such as `tw:flex`, `tw:md:grid-cols-2`, and `tw:bg-victory-gold`. The theme reuses existing color and width tokens. Preflight is intentionally omitted to preserve the migrated pages. Utilities are unlayered so they can override the existing unlayered base rules through normal specificity; the `tw:` prefix avoids legacy class-name collisions. The homepage body uses Tailwind; the hero retains CSS Modules for its crossfade and specialized layout.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md#where-code-belongs) for folder conventions. PostCSS remains part of the CSS build tooling; it is not an alternative to colocated CSS or Tailwind.
 

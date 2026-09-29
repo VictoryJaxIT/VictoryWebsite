@@ -1,20 +1,28 @@
 /**
  * @edit-guide
- * Page composition for / (feature: home). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ * Homepage section order. Each named section owns its copy and Tailwind layout in components/.
+ * The original migration snapshot remains available as reference; this page no longer renders it.
  */
-import { getPublicPage } from "@/lib/content/pages";
-import { PageContent } from "@/components/content/PageContent";
 import { HeroSlideshow } from "./components/HeroSlideshow";
+import { WelcomeSection } from "./components/WelcomeSection";
+import { WorshipSection } from "./components/WorshipSection";
+import { ConnectSection } from "./components/ConnectSection";
+import { EventsSection } from "./components/EventsSection";
+import { FamiliesSection } from "./components/FamiliesSection";
+import { VisitSection } from "./components/VisitSection";
+import { GivingSection } from "./components/GivingSection";
 
 export function HomePage() {
-  const page = getPublicPage("/")!;
-  // Replace only the imported hero; the rest of the captured homepage remains in order.
-  const body =
-    page.blocks[0]?.type === "hero" ? page.blocks.slice(1) : page.blocks;
   return (
     <main id="content" className="reference-page homepage">
       <HeroSlideshow />
-      <PageContent nodes={body} />
+      <WelcomeSection />
+      <WorshipSection />
+      <ConnectSection />
+      <EventsSection />
+      <FamiliesSection />
+      <VisitSection />
+      <GivingSection />
     </main>
   );
 }
