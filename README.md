@@ -8,6 +8,20 @@ For shared development, follow [CONTRIBUTING.md](CONTRIBUTING.md). Every reusabl
 
 Navigation sections own their page components under [features/](features/README.md). See the [route ownership map](docs/architecture/route-map.md) to find the folder for any public page.
 
+## Styling conventions: Tailwind going forward
+
+Keep Tailwind and its PostCSS integration as development dependencies. **Tailwind utilities in JSX are the default for new or substantially updated components**, including layout, spacing, typography, colors and responsive behavior. This keeps everyday presentation visible alongside the component structure.
+
+- Every component still owns its own folder. Tailwind does not change the project's feature/component organization, and a separate CSS file is optional.
+- Use colocated CSS Modules for complex animations, specialized selectors, or styling that is clearer in CSS. Avoid defining the same property in both utilities and a CSS Module on the same element.
+- Preserve existing migration CSS and its import order until deliberately updating those components. Do not rewrite working components solely to convert their styling syntax, or hand-edit generated reference CSS.
+- Reuse the shared colors, fonts and spacing conventions. Existing design tokens live in `styles/globals.css`; connect Tailwind theme values to those shared tokens rather than maintaining a second, conflicting palette.
+- Check affected pages at desktop and mobile sizes when changing styling, especially where utilities meet existing unlayered migration CSS.
+
+**Current setup:** Tailwind and `@tailwindcss/postcss` are installed, and `postcss.config.mjs` registers the plugin. The current stylesheet entry does not yet import Tailwind's styles, so utilities are not ready to use merely by adding class names. The first Tailwind implementation must wire its styles/theme into the build and verify that its reset (Preflight) and cascade layers preserve the existing baseline. This documentation records the agreed direction; it does not change the CSS pipeline.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md#where-code-belongs) for folder conventions. PostCSS remains part of the CSS build tooling; it is not an alternative to colocated CSS or Tailwind.
+
 ## Developer setup: first time
 
 ### Install the tools
