@@ -56,3 +56,7 @@ See `../migration/issues.md` for the exact partial routes and source failures. N
 ### Homepage styling ownership
 
 Homepage presentation and shared Header, StickyHeader, Navigation, MobileNavigation, ResponsiveImage and Footer use `tw:` utilities in their TSX files. HeroSlideshow retains only its coordinated crossfade in a CSS Module; responsive framing is in TSX. Global fonts, design tokens and accessibility rules remain in CSS.
+
+### Consistent inner-page heroes
+
+`components/content/PageHero` owns the responsive height (440px mobile, 560px desktop minimum), left-aligned title, 1140px content width and image overlay. `config/pageHeroes.ts` preserves captured route titles/images. MigratedPage replaces only the original leading hero block; its body stays unchanged. Start Here uses the same component directly. Pages without a captured hero image use a deep-blue background; the homepage retains its slideshow. Long titles may increase the hero height rather than clip.

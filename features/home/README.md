@@ -41,3 +41,5 @@ Slideshow controls, promotional slide content and the online preview now keep th
 Homepage sections, hero layout/imagery, controls, video preview, shared header, desktop/mobile navigation, responsive images and footer use Tailwind utilities inside their TSX components. Header scroll state is exposed through `data-scrolled`; its children use Tailwind group variants for compact styling. Existing class names remain as browser-test hooks.
 
 Keep global tokens, font declarations, resets and accessibility defaults in CSS. The small `HeroSlideshow.module.css` retains the coordinated incoming/outgoing fade. Generated reference styles and other pages are outside this conversion. Tailwind still generates CSS; this is component-colocated styling, not JavaScript-driven layout.
+
+The HomeSection, HomeSectionHeading, HomeAction, HomeActionGroup, HomePhoto and HomeCard exports now alias shared implementations in `components/content` (SectionFrame, SectionHeading, ActionLink, ActionGroup, SectionPhoto and PhotoCard). Edit shared presentation there so the homepage and Start Here stay consistent.

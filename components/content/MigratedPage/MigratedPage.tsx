@@ -4,7 +4,8 @@
  */
 import type { PublicPage } from "@/types/content";
 import { PageContent } from "@/components/content/PageContent";
-import { PageHeader } from "@/components/content/PageHeader";
+import { PageHero } from "@/components/content/PageHero";
+import { pageHeroes } from "@/config/pageHeroes";
 
 export function MigratedPage({
   page,
@@ -13,15 +14,24 @@ export function MigratedPage({
   page: PublicPage;
   homepage?: boolean;
 }) {
+  const capturedHero =
+    page.blocks[0]?.type === "hero" ? page.blocks[0] : undefined;
+  const hero = pageHeroes[page.route];
   return (
     <main
       id="content"
       className={homepage ? "reference-page homepage" : "reference-page"}
     >
-      {!homepage && page.blocks[0]?.type !== "hero" && (
-        <PageHeader title={page.title} />
+      {!homepage && (
+        <PageHero
+          title={hero?.title || page.title}
+          image={hero?.image}
+          id={capturedHero?.anchor}
+        />
       )}
-      <PageContent nodes={page.blocks} />
+      <PageContent
+        nodes={!homepage && capturedHero ? page.blocks.slice(1) : page.blocks}
+      />
     </main>
   );
 }

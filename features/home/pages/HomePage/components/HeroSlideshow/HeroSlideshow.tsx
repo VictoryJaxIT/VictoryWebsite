@@ -122,7 +122,7 @@ export function HeroSlideshow() {
               loading="eager"
               className={`tw:object-cover tw:object-[center_35%] tw:-z-2 tw:min-[1921px]:max-w-[1920px] tw:min-[1921px]:mx-auto tw:min-[1921px]:[mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] ${index === 4 ? "tw:max-md:object-bottom tw:max-md:scale-120 tw:max-md:origin-bottom" : ""}`}
             />
-            <div className="tw:absolute tw:inset-0 tw:-z-1 tw:bg-[linear-gradient(180deg,#0b243940_0%,#0b24394d_35%,#0b2439b3_100%)]" />
+            <div className="tw:absolute tw:inset-0 tw:-z-1 tw:bg-[linear-gradient(180deg,#00000040,#00000080)]" />
             <div
               className={`tw:w-full tw:max-w-[1140px] tw:m-auto tw:text-center tw:[&_p]:text-white ${index === 2 ? "tw:grid tw:grid-cols-1 tw:gap-6 tw:items-center tw:md:grid-cols-[1fr_1.1fr] tw:md:gap-12 tw:md:text-left" : ""}`}
             >
