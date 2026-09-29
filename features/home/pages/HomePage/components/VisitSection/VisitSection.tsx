@@ -2,12 +2,12 @@
 import { HomeSection } from "../HomeSection";
 import { HomeSectionHeading } from "../HomeSectionHeading";
 import { HomePhoto } from "../HomePhoto";
-import { HomeAction } from "../HomeAction";
+import { HomeActionGroup } from "../HomeActionGroup";
 import { siteLinks } from "@/lib/content/site";
 export function VisitSection() {
   return (
     <HomeSection id="home-visit" tone="mist">
-      <div className="tw:grid tw:items-center tw:gap-10 tw:md:grid-cols-2 tw:md:gap-16">
+      <div className="tw:grid tw:items-center tw:gap-7 tw:md:grid-cols-2 tw:md:gap-16">
         <HomePhoto
           src="/assets/victory/276c2bf14c14-victory-sign-outside-day-1024x576.jpeg"
           alt="Victory Lutheran Church entrance sign"
@@ -21,7 +21,7 @@ export function VisitSection() {
             Have a question, a prayer request, or want to learn more about
             Victory? Get in touch.
           </HomeSectionHeading>
-          <address className="tw:mb-7 tw:grid tw:gap-3 tw:text-base tw:not-italic">
+          <address className="tw:mb-4 tw:grid tw:gap-3 tw:text-base tw:not-italic">
             <span>
               4651 Kernan Blvd S<br />
               Jacksonville, FL 32224
@@ -32,16 +32,13 @@ export function VisitSection() {
             </a>
             <span>Office hours: Monday&ndash;Friday, 9am&ndash;3pm</span>
           </address>
-          <div className="tw:flex tw:flex-wrap tw:gap-2">
-            <HomeAction href="/contact/">Contact Us</HomeAction>
-            <HomeAction href={siteLinks.map} secondary>
-              Get Directions
-            </HomeAction>
-          </div>
-          <p className="tw:mt-6 tw:mb-0 tw:text-sm">
-            <a href="/resources/">Explore resources</a> about Victory, the WELS,
-            and our ministry in Jacksonville.
-          </p>
+          <HomeActionGroup
+            primary={{ href: "/contact/", label: "Contact Us" }}
+            secondary={[{ href: siteLinks.map, label: "Get Directions" }]}
+            supporting={[
+              { href: "/resources/", label: "Explore Church Resources" },
+            ]}
+          />
         </div>
       </div>
     </HomeSection>

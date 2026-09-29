@@ -2,7 +2,6 @@
 import { HomeSection } from "../HomeSection";
 import { HomeSectionHeading } from "../HomeSectionHeading";
 import { HomeCard } from "../HomeCard";
-import { HomeAction } from "../HomeAction";
 import { heroConfig } from "@/features/home/config/hero";
 export function FamiliesSection() {
   return (
@@ -23,6 +22,16 @@ export function FamiliesSection() {
           alt="Story time in a Victory classroom"
           href={heroConfig.preschool.link}
           label="Explore VPK"
+          relatedLinks={[
+            {
+              label: "All Preschool Programs",
+              href: "https://www.victorypreschool.org/",
+            },
+            {
+              label: "Contact Our Director",
+              href: "mailto:director@victorylutheran.org",
+            },
+          ]}
         />
         <HomeCard
           title="Mornings with Mommy"
@@ -32,14 +41,6 @@ export function FamiliesSection() {
           href="/mwm/"
           label="Explore Mornings with Mommy"
         />
-      </div>
-      <div className="tw:mt-6 tw:flex tw:flex-wrap tw:gap-2">
-        <HomeAction href="https://www.victorypreschool.org/" secondary>
-          All Preschool Programs
-        </HomeAction>
-        <HomeAction href="mailto:director@victorylutheran.org" secondary>
-          Contact Our Director
-        </HomeAction>
       </div>
     </HomeSection>
   );

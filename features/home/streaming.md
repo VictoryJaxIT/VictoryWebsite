@@ -15,7 +15,7 @@ This fallback was selected because no YouTube Data API key is available yet. **A
 - `pages/HomePage/components/WorshipOnlinePreview/`: click-to-play poster and playlist iframe.
 - `pages/HomePage/components/SlideshowControls/`: arrows, slide selectors and pause/resume.
 
-Keep every component in its own folder, with its CSS Module and named export. Do not edit the generated migration snapshot for homepage slideshow changes.
+Keep every component in its own folder with a named export. Preview, promotion and control styles now use Tailwind classes in their TSX files; `HeroSlideshow.module.css` retains the overlapping crossfade and specialized hero layout. Do not edit the generated migration snapshot for homepage slideshow changes.
 
 ## Prepare automatic live/latest selection
 

@@ -3,17 +3,11 @@
  * Global stylesheet entry and explicit cascade order: base, components, generated reference, adaptations. Register plain component CSS here; do not move imports casually.
  */
 @import "./globals.css";
-@import "../components/layout/Header/Header.css";
-@import "../components/navigation/Navigation/Navigation.css";
-@import "../components/navigation/MobileNavigation/MobileNavigation.css";
-@import "../components/media/ResponsiveImage/ResponsiveImage.css";
 @import "../components/content/CallToAction/CallToAction.css";
 @import "../components/content/ContentSection/ContentSection.css";
 @import "../components/content/ContentNode/ContentNode.css";
 @import "../components/content/Hero/Hero.css";
 @import "../components/content/PageHeader/PageHeader.css";
-@import "../components/layout/Footer/Footer.css";
-@import "../components/layout/StickyHeader/StickyHeader.css";
 @import "../components/media/MediaPlayer/MediaPlayer.css";
 @import "./generated/fonts.css";
 @import "./generated/reference-layout.css";

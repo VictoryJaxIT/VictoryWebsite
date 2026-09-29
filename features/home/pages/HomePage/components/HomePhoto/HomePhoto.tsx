@@ -1,4 +1,4 @@
-/** @edit-guide Consistent local homepage photos. Use contain for artwork so titles and dates are not cropped. */
+/** @edit-guide Local homepage photos and rounded artwork frames. Contain preserves complete poster text; photos use a shorter mobile crop. */
 import Image from "next/image";
 export function HomePhoto({
   src,
@@ -9,7 +9,7 @@ export function HomePhoto({
   alt: string;
   contain?: boolean;
 }) {
-  return (
+  const image = (
     <Image
       src={src}
       alt={alt}
@@ -18,9 +18,17 @@ export function HomePhoto({
       unoptimized
       sizes="(max-width: 767px) 100vw, 560px"
       className={
-        "tw:block tw:aspect-[4/3] tw:h-auto tw:w-full tw:rounded-[28px] " +
-        (contain ? "tw:object-contain" : "tw:object-cover")
+        contain
+          ? "tw:block tw:h-full tw:w-full tw:rounded-2xl tw:object-contain"
+          : "tw:block tw:aspect-[5/3] tw:h-auto tw:w-full tw:rounded-[28px] tw:object-cover tw:md:aspect-[4/3]"
       }
     />
+  );
+  return contain ? (
+    <div className="tw:aspect-video tw:overflow-hidden tw:rounded-[28px] tw:bg-white tw:p-3 tw:shadow-sm tw:md:p-4">
+      {image}
+    </div>
+  ) : (
+    image
   );
 }

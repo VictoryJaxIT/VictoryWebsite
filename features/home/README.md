@@ -1,5 +1,7 @@
 # home
 
+Wide-screen hero framing lives in `pages/HomePage/components/HeroSlideshow/HeroSlideshow.tsx`: the desktop height grows from 675px to 960px, and displays wider than 1920px use a centered photo with blurred side extensions to avoid excessive cropping. The preschool zoom applies only on mobile. The CSS Module now contains only the crossfade timing and reduced-motion behavior.
+
 This feature owns the following pages and their composition. Each page has its own component folder.
 
 - [HomePage](pages/HomePage/HomePage.tsx): `/`
@@ -27,3 +29,15 @@ Each folder below is under `pages/HomePage/components/` and owns its content and
 - `GivingSection`: invitation and original giving provider link.
 
 `HomeSection`, `HomeSectionHeading`, `HomePhoto`, `HomeAction` and `HomeCard` standardize widths, spacing, typography, photos and actions. They use `tw:` utilities; theme setup is in `styles/tailwind.css`. `HomePage.tsx` controls section order. No standalone quick-links strip or tour-booking action is added.
+
+Mobile sections use tighter padding and shorter photo crops while retaining the desktop spacing. Artwork uses a rounded, uncropped frame. Groups and Bible Studies use locally captured Victory photos. The Get Involved card points to the existing next-steps page for service and membership information.
+
+Slideshow controls, promotional slide content and the online preview now keep their presentation in TSX using Tailwind; the hero crossfade stays in its CSS Module. The shared footer is also styled in `components/layout/Footer/Footer.tsx`. The four superseded component stylesheets have been removed; generated migration CSS remains untouched.
+
+`HomeActionGroup` is the shared action pattern for every body section and ministry card: one gold primary action, compact blue secondary actions, and optional small supporting links. Place it immediately after the associated description; avoid isolated links beneath photos or separate rows outside their owning card. `HomeAction` owns button appearance, and `HomeActionGroup` owns spacing and hierarchy. The approved hero and footer keep their specialized navigation layouts.
+
+## Styling ownership
+
+Homepage sections, hero layout/imagery, controls, video preview, shared header, desktop/mobile navigation, responsive images and footer use Tailwind utilities inside their TSX components. Header scroll state is exposed through `data-scrolled`; its children use Tailwind group variants for compact styling. Existing class names remain as browser-test hooks.
+
+Keep global tokens, font declarations, resets and accessibility defaults in CSS. The small `HeroSlideshow.module.css` retains the coordinated incoming/outgoing fade. Generated reference styles and other pages are outside this conversion. Tailwind still generates CSS; this is component-colocated styling, not JavaScript-driven layout.

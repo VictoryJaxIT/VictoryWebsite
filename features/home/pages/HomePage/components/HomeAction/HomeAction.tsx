@@ -4,14 +4,19 @@ import type { ReactNode } from "react";
 export function HomeAction({
   href,
   secondary = false,
+  compact = false,
   children,
 }: {
   href: string;
   secondary?: boolean;
+  compact?: boolean;
   children: ReactNode;
 }) {
   const className =
-    "tw:inline-flex tw:min-h-12 tw:items-center tw:justify-center tw:gap-3 tw:rounded-full tw:px-6 tw:py-3 tw:text-base tw:font-semibold tw:no-underline " +
+    "tw:inline-flex tw:items-center tw:justify-center tw:gap-3 tw:rounded-full tw:text-base tw:font-semibold tw:no-underline " +
+    (compact
+      ? "tw:min-h-11 tw:px-0 tw:py-2 "
+      : "tw:min-h-12 tw:px-6 tw:py-3 ") +
     (secondary
       ? "tw:text-victory-blue tw:underline-offset-4 tw:hover:underline"
       : "tw:bg-victory-gold tw:text-victory-ink tw:hover:bg-[#ffd181] tw:hover:text-victory-ink");

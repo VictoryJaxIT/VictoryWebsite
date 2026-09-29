@@ -14,7 +14,7 @@ export function HomeSection({
       id={id}
       aria-labelledby={id + "-title"}
       className={
-        "tw:px-6 tw:py-16 tw:md:py-24 " +
+        "tw:px-5 tw:py-10 tw:md:px-6 tw:md:py-24 " +
         (tone === "mist" ? "tw:bg-victory-mist" : "tw:bg-white")
       }
     >

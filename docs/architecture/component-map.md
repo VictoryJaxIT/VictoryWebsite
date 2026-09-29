@@ -29,7 +29,7 @@ The reference uses a 1140px content width, Petrona serif headings, Raleway body/
 
 ## Content organization
 
-The homepage now has a hand-authored five-slide hero under `features/home/pages/HomePage/components/`. `HeroSlideshow`, `SlideshowControls` and `WorshipOnlinePreview` each own their component folder and CSS Module. Edit slide copy, images, service times and provider destinations in `features/home/config/hero.ts`. The homepage body now uses feature-owned Tailwind sections and shared HomeSection/HomeAction/HomeCard primitives; see the home feature README for editing locations. See [streaming setup](../../features/home/streaming.md) for the current playlist fallback and future live/latest integration.
+The homepage now has a hand-authored five-slide hero under `features/home/pages/HomePage/components/`. Each slideshow component owns its folder. `HeroSlideshow` keeps its CSS Module for crossfade and specialized layout; `SlideshowControls`, `PromotionSlideContent` and `WorshipOnlinePreview` use Tailwind directly in TSX. The shared Footer now also uses Tailwind in TSX. Edit slide copy, images, service times and provider destinations in `features/home/config/hero.ts`. The homepage body now uses feature-owned Tailwind sections and shared HomeSection/HomeAction/HomeCard primitives; see the home feature README for editing locations. See [streaming setup](../../features/home/streaming.md) for the current playlist fallback and future live/latest integration.
 
 - `content/generated/pages.json`: dated static public routes and typed content trees. `types/content.ts` defines the model. No CMS or database is involved.
 - `content/generated/assets.json`: provenance mapping from source URLs to local assets. Downloads without filename extensions (such as `/jn_sl_1-application/`) are detected by content type and localized as PDFs.
@@ -41,7 +41,7 @@ The homepage now has a hand-authored five-slide hero under `features/home/pages/
 - `app/page.tsx`: delegates to `features/home/pages/HomePage`, preserving all visible sections in order.
 - `app/(section)/<path>/page.tsx`: explicit route adapters grouped by feature, preserving public URLs. Each delegates to its own component under `features/<section>/pages/`. Unknown paths return 404; public aliases have explicit routes too.
 
-The homepage order is hero ? consolidated welcome/times ? worship/current series ? Connect & Grow ? featured event ? preschool/Mornings with Mommy ? contact/resources ? giving ? footer. Other pages retain their captured content. The homepage uses prefixed Tailwind utilities without Preflight; the hero retains CSS Modules.
+The homepage order is hero, consolidated welcome/times, worship/current series, Connect & Grow, featured event, preschool/Mornings with Mommy, contact/resources, giving, footer. Other pages retain their captured content. The homepage uses prefixed Tailwind utilities without Preflight; the hero retains CSS Modules.
 
 ## Extraction boundary
 
@@ -52,3 +52,7 @@ Run `npm run migrate:extract` only when deliberately importing a new capture: ge
 ## Known baseline limits
 
 See `../migration/issues.md` for the exact partial routes and source failures. No authentication, RBAC, admin portal, CMS, database, OAuth or submission backend was added. External providers remain external; podcast-feed continuity and original form handling must be planned before domain cutover. This is a shared baseline for later branches, not a deployment to production.
+
+### Homepage styling ownership
+
+Homepage presentation and shared Header, StickyHeader, Navigation, MobileNavigation, ResponsiveImage and Footer use `tw:` utilities in their TSX files. HeroSlideshow retains only its coordinated crossfade in a CSS Module; responsive framing is in TSX. Global fonts, design tokens and accessibility rules remain in CSS.
