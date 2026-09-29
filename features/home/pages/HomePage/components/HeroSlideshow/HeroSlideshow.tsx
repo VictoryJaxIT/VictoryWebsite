@@ -86,7 +86,9 @@ export function HeroSlideshow() {
           <div
             key={title}
             id={`home-slide-${index + 1}`}
-            hidden={active !== index}
+            aria-hidden={active !== index}
+            inert={active !== index}
+            data-active={active === index}
             className={styles.slide}
             role="group"
             aria-roledescription="slide"

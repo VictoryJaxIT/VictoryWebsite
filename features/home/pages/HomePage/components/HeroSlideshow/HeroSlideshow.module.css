@@ -7,17 +7,41 @@
   isolation: isolate;
 }
 .slides {
+  display: grid;
   min-height: 675px;
 }
 .slide {
+  grid-area: 1 / 1;
+  isolation: isolate;
   min-height: 675px;
   position: relative;
   display: grid;
   align-items: center;
   padding: 185px 60px 100px;
 }
-.slide[hidden] {
-  display: none;
+/* TRANSITIONS: keep the outgoing slide beneath the incoming one until its fade finishes.
+   Shared grid sizing prevents the hero from jumping between different slide heights. */
+.slide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 0;
+  transition:
+    opacity 0s 1200ms,
+    visibility 0s 1200ms;
+}
+.slide[data-active="true"] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 1;
+  transition: opacity 1200ms ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide,
+  .slide[data-active="true"] {
+    transition: none;
+  }
 }
 .background {
   object-fit: cover;

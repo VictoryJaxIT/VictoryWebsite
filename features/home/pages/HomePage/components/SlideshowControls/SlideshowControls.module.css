@@ -1,5 +1,6 @@
 /** @edit-guide Homepage carousel controls; preserve 44px interaction targets. */
 .controls {
+  z-index: 2;
   position: absolute;
   bottom: 24px;
   left: 50%;
