@@ -20,7 +20,10 @@ export function MigratedPage({
   return (
     <main
       id="content"
-      className={homepage ? "reference-page homepage" : "reference-page"}
+      className={
+        (homepage ? "reference-page homepage " : "reference-page ") +
+        "tw:[&>.content-section:not(.boxed)]:max-w-victory tw:[&>.content-section:not(.boxed)]:m-auto tw:[&>.content-section:not(.boxed)]:py-10 tw:[&>.content-section:not(.boxed)]:px-5 tw:[&>.block-content]:max-w-victory tw:[&>.block-content]:m-auto tw:[&>.block-content]:py-[35px] tw:[&>.block-content]:px-5 tw:max-md:[&>.content-section:not(.hero)]:px-4 tw:max-md:[&_.content-section]:basis-auto"
+      }
     >
       {!homepage && (
         <PageHero

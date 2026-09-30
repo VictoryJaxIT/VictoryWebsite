@@ -32,7 +32,7 @@ Import through `@/components/<domain>/ExampleCard`. Keep private helpers in the 
 
 Use Tailwind utilities in JSX by default for new or substantially updated components. Keep CSS Modules for complex animations, specialized selectors, or styles that are clearer separately; a CSS file is not required for every component. Follow the [README styling conventions and setup status](README.md#styling-conventions-tailwind-going-forward), using the active `tw:`-prefixed utilities and shared theme in `styles/tailwind.css`.
 
-Existing migration components use colocated plain CSS loaded through `styles/index.css` in a deliberate order. Preserve that order and existing appearance until intentionally updating those components; do not convert them solely to change syntax. Share design tokens across Tailwind and CSS, and avoid conflicting declarations on the same element. Keep server components as the default and add client boundaries only for browser interaction.
+Shared migration components now use Tailwind in TSX. `styles/index.css` loads global defaults, Tailwind, then captured reference styles so page-specific declarations retain precedence. Keep the captured selector hooks until each page is deliberately migrated. Share design tokens across Tailwind and CSS, and avoid conflicting declarations on the same element. Keep server components as the default and add client boundaries only for browser interaction.
 
 ## Avoiding overlapping changes
 

@@ -2,6 +2,7 @@
  * @edit-guide
  * Shared renderer for captured content-node types. Edit a node type here only when every page using that type should change; page-only compositions belong in features/.
  */
+import { nodeStyles, nodeOverrides } from "./nodeStyles";
 import { createElement } from "react";
 import type { ContentNode as ContentNodeData } from "@/types/content";
 import { ContentSection } from "@/components/content/ContentSection";
@@ -48,6 +49,8 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
   const className = [
     node.key ? `b-${node.key}` : "",
     `block-${node.type}`,
+    nodeStyles[node.type] || "",
+    nodeOverrides[node.key || ""] || "",
     node.hiddenDesktop ? "hide-desktop" : "",
     node.hiddenTablet ? "hide-tablet" : "",
     node.hiddenMobile ? "hide-mobile" : "",
@@ -71,7 +74,7 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
         <div {...props}>
           {createElement(
             allowedTags.has(node.tag || "") ? node.tag! : "h2",
-            { className: "title" },
+            { className: "title tw:m-0" },
             children,
           )}
         </div>
@@ -103,7 +106,7 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
           {node.items?.map((item, i) => (
             <details key={i}>
               <summary>{item.title}</summary>
-              <div className="accordion-content">
+              <div className="accordion-content tw:py-5">
                 {renderNodes(item.children)}
               </div>
             </details>
@@ -114,9 +117,14 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
     case "embed":
       return node.src ? (
         <div
-          className={`embed ${/calendar/.test(node.src) ? "calendar-embed" : ""}`}
+          className={`embed tw:w-full tw:my-4 ${/calendar/.test(node.src) ? "calendar-embed" : ""}`}
         >
           <iframe
+            className={
+              /calendar/.test(node.src)
+                ? "tw:block tw:min-h-[600px]"
+                : "tw:block tw:min-h-[240px] tw:md:min-h-[350px]"
+            }
             src={node.src}
             title={node.title || "Embedded content"}
             loading="lazy"
@@ -127,7 +135,10 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
               height: node.height ? Number(node.height) || 600 : undefined,
             }}
           />
-          <a className="embed-fallback" href={node.src}>
+          <a
+            className="embed-fallback tw:block tw:text-[14px] tw:mt-2"
+            href={node.src}
+          >
             Open {node.title || "embedded content"} in a new page
           </a>
         </div>
@@ -138,7 +149,7 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
       return (
         <div {...props}>
           <iframe
-            className="document-viewer"
+            className="document-viewer tw:h-[720px] tw:block tw:mb-5"
             src={node.src}
             title={node.title}
             loading="lazy"
@@ -153,7 +164,9 @@ export function ContentNode({ node }: { node: ContentNodeData }) {
             <div
               key={i}
               className={
-                item.title === "Agenda" ? "calendar-mobile" : "calendar-desktop"
+                item.title === "Agenda"
+                  ? "calendar-mobile tw:block tw:md:hidden"
+                  : "calendar-desktop tw:hidden tw:md:block"
               }
             >
               {renderNodes(item.children)}

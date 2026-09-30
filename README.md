@@ -328,3 +328,7 @@ Those commands overwrite generated content/layout files. Normal development does
 With the site running, `npm run check:browser` uses installed Microsoft Edge for read-only Playwright checks. `SITE_URL` can select a different local port. It never submits a form or donation.
 
 This baseline preserves public content; it is not a production deployment. Resolve the documented legacy form fallbacks and podcast feed continuity before switching the live domain. The baseline was assembled on `main`; ongoing development takes place on each developer's own branch and reaches `main` through reviewed pull requests.
+
+### Site-wide Tailwind migration status
+
+Shared buttons, content sections, accordions, tables, embeds, calendars, documents, media controls and fallback headers now use Tailwind in TypeScript components. The old component stylesheets and `styles/baseline.css` were removed. Node styles and migration corrections live in `components/content/ContentNode/nodeStyles.ts`. Captured page-specific layouts remain in generated reference CSS until those pages are individually rebuilt; do not hand-edit that snapshot. Fonts, global resets/accessibility rules and the coordinated slideshow crossfade remain CSS by design. No Node.js or dependency upgrades were part of this styling pass.

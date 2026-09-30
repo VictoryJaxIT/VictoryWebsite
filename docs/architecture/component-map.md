@@ -35,8 +35,8 @@ The homepage now has a hand-authored five-slide hero under `features/home/pages/
 - `content/generated/assets.json`: provenance mapping from source URLs to local assets. Downloads without filename extensions (such as `/jn_sl_1-application/`) are detected by content type and localized as PDFs.
 - `content/generated/site.json`: original giving, social and map destinations.
 - `styles/generated/reference-layout.css`: generated allowlisted visual declarations from page-specific reference styles. Source variables are renamed; wrappers/selectors target our React components. Legacy global/plugin CSS is not loaded. This retains source layout values without shipping a legacy runtime.
-- `styles/globals.css`: shared tokens, base typography and resets. Component rules are colocated in each component folder and collected in styles/index.css.
-- `styles/baseline.css`: small documented adaptations for the React implementation and readable mobile hero.
+- `styles/globals.css`: shared tokens, base typography and resets. Component presentation uses colocated Tailwind in TSX.
+- `components/content/ContentNode/nodeStyles.ts`: typed node styles and narrow-screen page corrections using Tailwind.
 - `styles/generated/fonts.css`: local font-face declarations; no build-time Google Fonts request.
 - `app/page.tsx`: delegates to `features/home/pages/HomePage`, preserving all visible sections in order.
 - `app/(section)/<path>/page.tsx`: explicit route adapters grouped by feature, preserving public URLs. Each delegates to its own component under `features/<section>/pages/`. Unknown paths return 404; public aliases have explicit routes too.

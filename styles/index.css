@@ -1,15 +1,8 @@
 /**
  * @edit-guide
- * Global stylesheet entry and explicit cascade order: base, components, generated reference, adaptations. Register plain component CSS here; do not move imports casually.
+ * Global stylesheet entry and explicit cascade order: base, Tailwind, generated reference. Captured reference rules follow Tailwind to preserve page-specific overrides; new components use no captured selectors.
  */
 @import "./globals.css";
-@import "../components/content/CallToAction/CallToAction.css";
-@import "../components/content/ContentSection/ContentSection.css";
-@import "../components/content/ContentNode/ContentNode.css";
-@import "../components/content/Hero/Hero.css";
-@import "../components/content/PageHeader/PageHeader.css";
-@import "../components/media/MediaPlayer/MediaPlayer.css";
+@import "./tailwind.css";
 @import "./generated/fonts.css";
 @import "./generated/reference-layout.css";
-@import "./baseline.css";
-@import "./tailwind.css";

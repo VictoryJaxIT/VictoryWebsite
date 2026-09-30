@@ -42,7 +42,7 @@ types/content.ts                  Shared TypeScript content contracts
 styles/
   index.css                       Explicit stylesheet import order
   globals.css                     Reset, shared tokens and base typography
-  baseline.css                    Small source-specific migration adaptations
+  tailwind.css                    Prefixed utilities and shared theme
   generated/                      Imported reference layout and font declarations
 public/assets/victory/            Captured local visitor-facing assets
 tools/site-mirror/
@@ -56,9 +56,9 @@ docs/
 mirror/                           Ignored raw reference captures
 ```
 
-Each component directory has `ComponentName.tsx` and `index.ts`, plus colocated CSS when it owns styling. Components do not share implementation files. Imports use the component's folder path. Static configuration is separate from rendering and browser behavior.
+Each component directory has `ComponentName.tsx` and `index.ts`, plus colocated CSS only when it is clearer for specialized behavior. Components do not share implementation files. Imports use the component's folder path. Static configuration is separate from rendering and browser behavior.
 
-The original-site visual values are generated artifacts. Reusable component rules are colocated; only shared base rules live in global CSS. `styles/index.css` preserves the cascade: base → component rules → generated source values → documented baseline adaptations. This explicit order prevents a file move from changing the design.
+The original-site visual values remain generated reference CSS. Shared components use Tailwind in TSX; node-type styles and page corrections live in `components/content/ContentNode/nodeStyles.ts`. The cascade is globals, Tailwind, then captured source values. Global CSS retains tokens, resets and accessibility defaults; the homepage CSS Module retains coordinated fade timing.
 
 The captured content is deliberately static for this baseline. Application code reads it through `lib/content`, keeping routes and shell components independent from the storage layout. No CMS, database or account system is introduced. A future content-layer change can replace these server-only accessors without moving every component.
 
