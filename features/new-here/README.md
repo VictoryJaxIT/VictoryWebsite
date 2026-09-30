@@ -12,4 +12,4 @@ Validation: lint; production build; Edge, Firefox and WebKit at 320, 390, 768, 1
 
 Start Here focuses on first-visit preparation. The welcome is brief, online worship stays a link beside service times, FAQs end with a contact link, and Next Steps is one compact invitation. Groups/classes/events cards and the separate contact section belong on other pages rather than repeating here.
 
-Page flow: Welcome, What to Expect, FAQs, Plan Your Visit, Next Steps. Service times and contact details share one column beside the church photo; the top Plan Your Visit link still jumps directly to this section.
+Page flow: Welcome, What to Expect, FAQs, Plan Your Visit, Next Steps. Service times and contact details share one column beside the church photo; the homepage Plan Your Visit link still jumps directly to this section. The Start Here introduction has no repeated navigation row.

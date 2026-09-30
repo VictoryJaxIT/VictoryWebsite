@@ -3,7 +3,6 @@ import { PageHero } from "@/components/content/PageHero";
 import { pageHeroes } from "@/config/pageHeroes";
 import { SectionFrame } from "@/components/content/SectionFrame";
 import { SectionHeading } from "@/components/content/SectionHeading";
-import { ActionGroup } from "@/components/content/ActionGroup";
 import { startHereContent as copy } from "@/features/new-here/config/startHere";
 export function WelcomeSection() {
   return (
@@ -24,13 +23,6 @@ export function WelcomeSection() {
             <p key={p}>{p}</p>
           ))}
         </div>
-        <ActionGroup
-          primary={{ href: "#planYourVisit", label: "Plan Your Visit" }}
-          secondary={[
-            { href: "#whatToExpect", label: "What to Expect" },
-            { href: "#nextSteps", label: "Next Steps" },
-          ]}
-        />
       </SectionFrame>
     </>
   );
