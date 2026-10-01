@@ -14,7 +14,7 @@ This feature owns the following pages and their composition. Each page has its o
 
 Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Use `tw:` Tailwind utilities directly in TSX for component styling. Colocate tests when needed; add a CSS module only when a behavior cannot be expressed cleanly with utilities.
 
-Pages other than `/connect/`, `/starting-point/` and `/study/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
+Pages other than `/connect/`, `/starting-point/` `/study/` and `/mwm/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
 
 ## Groups and Classes editing guide
 
@@ -41,3 +41,9 @@ Starting Point legacy layout cleanup: the extractor excludes captured page 5289 
 `pages/BibleStudiesPage/config/studies.ts` owns the captured topics, schedules, local PDF and public Zoom link/passcode. Dedicated section folders use shared TSX/Tailwind components. The legacy page 4751 CSS is excluded by the extractor and removed from the reference bundle. Zoom remains external; do not join meetings as part of automated testing.
 
 Confirm topics and times with staff before publishing. St. Johns County has conflicting captured times: `/study/` says first/fourth Wednesdays at 6:30pm while `/connect/` says 7pm and also weekly. The draft uses contact guidance until clarified. All three neighborhood study topics are retained.
+
+## Mornings with Mommy editing guide
+
+`pages/MorningsWithMommyPage/config/program.ts` owns registration/email links, captured FAQs, staff and session themes. Each section is TSX/Tailwind in its own folder. The extractor excludes legacy page 6293 CSS. Google Forms stays external; no submission was made during validation.
+
+Session dates are the captured September/October schedule, displayed as Session Themes rather than dynamically claiming they are upcoming. Confirm dates/year, availability, price and staff before publishing; update this static configuration when the program schedule changes. FAQs preserve all four original answers. Theme artwork remains uncropped.
