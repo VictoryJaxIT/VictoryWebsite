@@ -64,3 +64,7 @@ These are 9 failed requests for 2 distinct resource paths: eight cache-key varia
 ## Starting Point draft registration
 
 `/starting-point/` is visually modernized but remains PARTIAL for registration. Captured Forminator module 5313 depends on WordPress AJAX. The new page retains the existing external production-page link plus Contact Us; no local form or submission backend was invented. Before replacing production on victorylutheran.org, supply an approved standalone form URL to prevent a self-link. Public source text exposes no class schedule; none was added.
+
+## Bible Studies draft review
+
+St. Johns scheduling conflicts across captured pages: `/study/` lists first/fourth Wednesdays at 6:30pm, `/connect/` lists 7pm and weekly in its body. Draft directs visitors to confirm with the church. Study topics, other schedules and public Zoom details are preserved from the capture and need staff confirmation before publication. Zoom meetings were not joined.

@@ -1,11 +1,19 @@
-/**
- * @edit-guide
- * Page composition for /study/ (feature: connect-grow). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /study/ composition. Edit topics and public Zoom details in config/studies.ts; each section owns a component folder. */
+import { PageHero } from "@/components/content/PageHero";
+import { pageHeroes } from "@/config/pageHeroes";
+import { OnlineStudySection } from "./components/OnlineStudySection";
+import { StudySection } from "./components/StudySection";
+import { NeighborhoodStudiesSection } from "./components/NeighborhoodStudiesSection";
+import { studies } from "./config/studies";
 export function BibleStudiesPage() {
-  const page = getPublicPage("/study/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <main id="content">
+      <PageHero title="Bible Studies" image={pageHeroes["/study/"].image} />
+      <OnlineStudySection />
+      <StudySection study={studies[0]} />
+      <StudySection study={studies[1]} reverse />
+      <NeighborhoodStudiesSection />
+      <StudySection study={studies[2]} reverse />
+    </main>
+  );
 }
