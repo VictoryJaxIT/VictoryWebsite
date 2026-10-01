@@ -18,8 +18,7 @@ export const pageHeroes: Record<string, { title: string; image?: string }> = {
   },
   "/starting-point/": {
     title: "Starting Point",
-    image:
-      "/assets/victory/2697206c1ab2-sincerely-media-dGxOgeXAXm8-unsplash-scaled.jpg",
+    image: "/assets/victory/a996e678472b-DSC_0161-1024x683.jpg",
   },
   "/connect/": {
     title: "Groups and Classes",

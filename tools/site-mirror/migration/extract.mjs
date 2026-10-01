@@ -419,10 +419,13 @@ for (const item of inventory) {
   // Older archive and podcast templates are static semantic content as well.
   if (!blocks.length)
     blocks = [{ type: "content", children: rich(root.contents().toArray()) }];
+  // Starting Point now uses hand-authored TSX/Tailwind; do not restore its obsolete captured layout.
   const sheets = $('link[rel="stylesheet"]')
     .map((_, e) => $(e).attr("href"))
     .get()
-    .filter((u) => u.includes(`/post-${pageId}.css`));
+    .filter(
+      (u) => String(pageId) !== "5289" && u.includes(`/post-${pageId}.css`),
+    );
   for (const sheet of sheets) {
     if (!manifest[sheet]?.file) continue;
     const ast = postcss.parse(

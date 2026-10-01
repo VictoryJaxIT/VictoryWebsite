@@ -14,7 +14,7 @@ This feature owns the following pages and their composition. Each page has its o
 
 Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Use `tw:` Tailwind utilities directly in TSX for component styling. Colocate tests when needed; add a CSS module only when a behavior cannot be expressed cleanly with utilities.
 
-Pages other than `/connect/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
+Pages other than `/connect/` and `/starting-point/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
 
 ## Groups and Classes editing guide
 
@@ -27,3 +27,11 @@ Editorial review: the captured St. Johns study heading says first/fourth Wednesd
 Groups and Classes has no page-specific CSS files, CSS imports or inline style objects. Layout, spacing, colors, responsive behavior and image presentation live in `tw:` utility classes in each component's TSX file. Keep this convention when editing the page; reuse the shared content components for consistent presentation.
 
 Tailwind still generates CSS for the browser. Shared styles remain necessary for font loading, design tokens, resets and accessibility defaults. The global captured reference stylesheet supports other pages still using the migration renderer; do not remove it as part of changes to `/connect/`.
+
+## Starting Point editing guide
+
+`pages/StartingPointPage` uses shared PageHero and two dedicated TSX/Tailwind sections: ClassIntroduction and RegistrationSection. The original local portrait is preserved without cropping; the hero uses a local class photo. No page-specific CSS is needed.
+
+Registration remains external at `https://victorylutheran.org/starting-point/`. The captured Forminator module 5313 relies on WordPress AJAX and is not reproduced locally. No submissions were tested. Replace the destination with an approved standalone registration service before deploying to that same domain, otherwise it would point back to this page. Contact Us is the fallback.
+
+Starting Point legacy layout cleanup: the extractor excludes captured page 5289 styles, and its unused `.b-p5289-*` rules have been removed from the global reference bundle. Keep this exclusion while the page uses its hand-authored composition.

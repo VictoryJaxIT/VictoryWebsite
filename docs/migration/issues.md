@@ -60,3 +60,7 @@ These are 9 failed requests for 2 distinct resource paths: eight cache-key varia
 - Ladies of Victory and adult/kids Choir and Handbells descriptions were Lorem ipsum with placeholder images. Draft retains names and contact guidance; program copy and age eligibility need review.
 - Catechism Learn More/Register destinations were `#`. Replaced by an explicitly labeled contact action; no registration workflow invented.
 - Captured class times need staff confirmation before publication. Original anchors remain; tour action omitted as requested.
+
+## Starting Point draft registration
+
+`/starting-point/` is visually modernized but remains PARTIAL for registration. Captured Forminator module 5313 depends on WordPress AJAX. The new page retains the existing external production-page link plus Contact Us; no local form or submission backend was invented. Before replacing production on victorylutheran.org, supply an approved standalone form URL to prevent a self-link. Public source text exposes no class schedule; none was added.
