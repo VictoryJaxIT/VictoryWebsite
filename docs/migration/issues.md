@@ -53,3 +53,10 @@ These are 9 failed requests for 2 distinct resource paths: eight cache-key varia
 - URL deduplication and content-hash deduplication prevent repeated stored assets. Cached reruns reuse successful captures and retry failures. Use --refresh-pages for live discovery with cached media, or --refresh to refetch all resources.
 - Feeds, trackbacks, scripts, unknown query navigation and dynamic calendar expansion are not crawled as visitor pages. JavaScript-generated links that are absent from initial HTML/sitemaps can require manual review.
 - The mirror is raw source/reference material, not a functional offline WordPress installation. Application assets are local under public/assets/victory.
+
+## Groups and Classes draft editorial review
+
+- `/connect/`: St. Johns County Bible Study has conflicting captured schedules (first/fourth Wednesdays at 7pm versus weekly). Draft asks visitors to contact the church for times/location pending confirmation.
+- Ladies of Victory and adult/kids Choir and Handbells descriptions were Lorem ipsum with placeholder images. Draft retains names and contact guidance; program copy and age eligibility need review.
+- Catechism Learn More/Register destinations were `#`. Replaced by an explicitly labeled contact action; no registration workflow invented.
+- Captured class times need staff confirmation before publication. Original anchors remain; tour action omitted as requested.
