@@ -14,7 +14,7 @@ This feature owns the following pages and their composition. Each page has its o
 
 Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Use `tw:` Tailwind utilities directly in TSX for component styling. Colocate tests when needed; add a CSS module only when a behavior cannot be expressed cleanly with utilities.
 
-Pages other than `/connect/`, `/starting-point/` `/study/` and `/mwm/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
+Pages other than `/connect/`, `/starting-point/` `/study/`, `/mwm/` and `/youth/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
 
 ## Groups and Classes editing guide
 
@@ -47,3 +47,7 @@ Confirm topics and times with staff before publishing. St. Johns County has conf
 `pages/MorningsWithMommyPage/config/program.ts` owns registration/email links, captured FAQs, staff and session themes. Each section is TSX/Tailwind in its own folder. The extractor excludes legacy page 6293 CSS. Google Forms stays external; no submission was made during validation.
 
 Session dates are the captured September/October schedule, displayed as Session Themes rather than dynamically claiming they are upcoming. Confirm dates/year, availability, price and staff before publishing; update this static configuration when the program schedule changes. FAQs preserve all four original answers. Theme artwork remains uncropped.
+
+## Youth Group editing guide
+
+`pages/YouthGroupPage` owns the TSX/Tailwind composition; each section has its own folder and `config/youth.ts` holds news cards. The page retains all three captured news destinations, the event poster and map link. October 11, 2025 is an archived event (year from the captured poster asset), not upcoming. The broken `#` signup is replaced with current calendar/contact guidance. Confirm new event details with staff before promoting them. Introductory age range/monthly activities come from the captured `/connect/` page. Legacy page 5340 styles are removed and excluded by the extractor.

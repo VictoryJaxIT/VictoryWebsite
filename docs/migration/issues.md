@@ -68,3 +68,7 @@ These are 9 failed requests for 2 distinct resource paths: eight cache-key varia
 ## Bible Studies draft review
 
 St. Johns scheduling conflicts across captured pages: `/study/` lists first/fourth Wednesdays at 6:30pm, `/connect/` lists 7pm and weekly in its body. Draft directs visitors to confirm with the church. Study topics, other schedules and public Zoom details are preserved from the capture and need staff confirmation before publication. Zoom meetings were not joined.
+
+## Youth Group draft review
+
+The captured page called an October 2025 Minute to Win It event upcoming and linked Sign Up to `#`. The draft labels it an archive and retains the event details/poster, with calendar/contact guidance for current activities. All three 2025 news articles remain linked with dates. No current event or signup destination was invented.
