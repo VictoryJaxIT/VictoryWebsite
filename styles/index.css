@@ -1,8 +1,7 @@
 /**
  * @edit-guide
- * Global stylesheet entry and explicit cascade order: base, Tailwind, generated reference. Captured reference rules follow Tailwind to preserve page-specific overrides; new components use no captured selectors.
+ * Global stylesheet entry and explicit cascade order: base, Tailwind and local fonts. Public pages use TSX/Tailwind; captured reference layout is no longer shipped.
  */
 @import "./globals.css";
 @import "./tailwind.css";
 @import "./generated/fonts.css";
-@import "./generated/reference-layout.css";

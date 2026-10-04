@@ -1,11 +1,13 @@
-/**
- * @edit-guide
- * Page composition for /event-recap-youth-group-game-night/ (feature: connect-grow). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /event-recap-youth-group-game-night/ composition. Page copy lives in config/content.ts; shared TSX/Tailwind presentation lives in components/content/EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function EventRecapYouthGroupGameNightPage() {
-  const page = getPublicPage("/event-recap-youth-group-game-night/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/event-recap-youth-group-game-night/"
+      title="Event Recap \u2014 Youth Group Game Night"
+      sections={sections}
+      contact={false}
+    />
+  );
 }

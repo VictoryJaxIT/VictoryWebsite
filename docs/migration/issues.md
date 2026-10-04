@@ -72,3 +72,9 @@ St. Johns scheduling conflicts across captured pages: `/study/` lists first/four
 ## Youth Group draft review
 
 The captured page called an October 2025 Minute to Win It event upcoming and linked Sign Up to `#`. The draft labels it an archive and retains the event details/poster, with calendar/contact guidance for current activities. All three 2025 news articles remain linked with dates. No current event or signup destination was invented.
+
+## Remaining site modernization review
+
+All remaining public pages now use shared TSX/Tailwind layouts and page-owned semantic copy. This is a presentation migration, not a verification that historical events, staff details, podcast feeds, provider forms or calendar data are current. Existing dated articles remain available as archive content. Source legal and doctrinal text is preserved, including source citations that should be reviewed by church staff (for example Matthew 29:19 in the beliefs capture). No form submissions, donations or live meeting joins were performed.
+
+Original legacy form links still point at production and require a standalone destination before domain cutover. Placeholder `#` actions now lead to Contact Us rather than silently doing nothing. See the existing route-specific notes for incomplete integrations. The Resources page continues to say Coming Soon because no resources were provided in its captured body.

@@ -1,13 +1,13 @@
-/**
- * @edit-guide
- * Page composition for undefined (feature: connect-grow). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /youth-can-earn-support-for-camp-south-attendance-fees/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function YouthCanEarnSupportForCampSouthAttendanceFeesPage() {
-  const page = getPublicPage(
-    "/youth-can-earn-support-for-camp-south-attendance-fees/",
-  )!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/youth-can-earn-support-for-camp-south-attendance-fees/"
+      title="Youth Can Earn Support for Camp South Attendance Fees!"
+      sections={sections}
+      contact={true}
+    />
+  );
 }

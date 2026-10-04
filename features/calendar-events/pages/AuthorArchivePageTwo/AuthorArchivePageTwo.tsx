@@ -1,13 +1,13 @@
-/**
- * @edit-guide
- * Page composition for /author/admin/page/2/. Edit this public archive here;
- * page-only children belong in components/<ComponentName>/ beside this file.
- * Captured content comes through lib/content/pages.ts.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /author/admin/page/2/ composition. Page copy lives in config/content.ts; shared TSX/Tailwind presentation lives in components/content/EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function AuthorArchivePageTwo() {
-  const page = getPublicPage("/author/admin/page/2/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/author/admin/page/2/"
+      title="admin, Author at Victory Lutheran Church - Page 2 of 2"
+      sections={sections}
+      contact={false}
+    />
+  );
 }

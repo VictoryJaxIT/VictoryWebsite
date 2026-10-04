@@ -2,7 +2,7 @@
  * @edit-guide
  * Static snapshot link and local-asset checks. Edit content validation rules here; extraction and feature files own the actual content.
  */
-import { readFile, access, writeFile } from "node:fs/promises";
+import { readFile, access, writeFile, readdir } from "node:fs/promises";
 const pages = JSON.parse(
   await readFile("content/generated/pages.json", "utf8"),
 );
@@ -33,13 +33,20 @@ async function walk(node, route) {
     for (const child of item.children || []) await walk(child, route);
 }
 for (const p of pages) for (const b of p.blocks) await walk(b, p.route);
-const css = await readFile("styles/generated/reference-layout.css", "utf8");
-for (const m of css.matchAll(/url\("(\/[^"?]+)"\)/g)) {
-  resources.add(m[1]);
-  try {
-    await access("public" + m[1]);
-  } catch {
-    failures.push({ url: m[1], reason: "Missing background" });
+// Modern pages own image and document paths in TSX/config rather than generated CSS.
+for (const root of ["components", "features", "config"]) {
+  for (const file of await readdir(root, { recursive: true })) {
+    if (!/\.tsx?$/.test(file)) continue;
+    const source = await readFile(root + "/" + file, "utf8");
+    for (const match of source.matchAll(/["'](\/assets\/[^"']+)["']/g)) {
+      const url = match[1];
+      resources.add(url);
+      try {
+        await access("public" + url);
+      } catch {
+        failures.push({ url, reason: "Missing modern page asset" });
+      }
+    }
   }
 }
 await writeFile(

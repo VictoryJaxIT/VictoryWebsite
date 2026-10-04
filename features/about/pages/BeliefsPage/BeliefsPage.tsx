@@ -1,11 +1,13 @@
-/**
- * @edit-guide
- * Page composition for /beliefs/ (feature: about). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /beliefs/ composition. Page copy lives in config/content.ts; shared TSX/Tailwind presentation lives in components/content/EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function BeliefsPage() {
-  const page = getPublicPage("/beliefs/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/beliefs/"
+      title="What We Believe"
+      sections={sections}
+      contact={true}
+    />
+  );
 }

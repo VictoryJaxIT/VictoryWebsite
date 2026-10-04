@@ -14,7 +14,7 @@ Keep Tailwind and its PostCSS integration as development dependencies. **Tailwin
 
 - Every component still owns its own folder. Tailwind does not change the project's feature/component organization, and a separate CSS file is optional.
 - Use colocated CSS Modules for complex animations, specialized selectors, or styling that is clearer in CSS. Avoid defining the same property in both utilities and a CSS Module on the same element.
-- Preserve existing migration CSS and its import order until deliberately updating those components. Do not rewrite working components solely to convert their styling syntax, or hand-edit generated reference CSS.
+- Keep fonts, global resets and accessibility defaults shared. Captured migration layout CSS is no longer shipped; use the shared TSX/Tailwind components for public layouts.
 - Reuse the shared colors, fonts and spacing conventions. Existing design tokens live in `styles/globals.css`; connect Tailwind theme values to those shared tokens rather than maintaining a second, conflicting palette.
 - Check affected pages at desktop and mobile sizes when changing styling, especially where utilities meet existing unlayered migration CSS.
 
@@ -314,7 +314,7 @@ npm run migration:docs
 npm run check:content
 ```
 
-Those commands overwrite generated content/layout files. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
+Those commands overwrite reference content and font files, not hand-authored page configs or layouts. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
 
 ## Review and validation
 
@@ -331,4 +331,12 @@ This baseline preserves public content; it is not a production deployment. Resol
 
 ### Site-wide Tailwind migration status
 
-Shared buttons, content sections, accordions, tables, embeds, calendars, documents, media controls and fallback headers now use Tailwind in TypeScript components. The old component stylesheets and `styles/baseline.css` were removed. Node styles and migration corrections live in `components/content/ContentNode/nodeStyles.ts`. Captured page-specific layouts remain in generated reference CSS until those pages are individually rebuilt; do not hand-edit that snapshot. Fonts, global resets/accessibility rules and the coordinated slideshow crossfade remain CSS by design. No Node.js or dependency upgrades were part of this styling pass.
+Shared buttons, sections, accordions, tables, embeds, calendars, documents and media controls use Tailwind in TSX. The legacy renderer and generated reference layout CSS have been removed. EditorialPage owns page framing, EditorialContent owns lists, and EditorialNode owns semantic content and integrations. Fonts, global resets/accessibility and the coordinated slideshow crossfade remain CSS by design.
+
+## Modern public-page editing
+
+All public pages now use the shared TSX/Tailwind design. For a dedicated page, edit its named section folders. For an informational page, article or archive, edit `features/<feature>/pages/<PageName>/config/content.ts`; shared layout lives in `components/content/EditorialPage`, and semantic content/integration behavior in `EditorialNode`. Sermon-library aliases share `features/worship/config/sermonLibrary.ts`.
+
+The mirror remains historical reference. `npm run migrate:extract` refreshes reference data/assets/fonts, not hand-authored page content or styling. Captured layout CSS is no longer shipped. Review dated events, staff details and legacy external form destinations before production cutover. See `docs/architecture/component-map.md` for the current ownership map.
+
+Run `npm run check:modernization` against a production preview on port 3001 (or set `SITE_URL`) to check all 47 routes, images, FAQ keyboard behavior, responsive calendar, audio controls and representative Firefox/WebKit layouts. External provider frames are fixtures; no submissions or meetings are triggered.

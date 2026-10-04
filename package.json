@@ -16,7 +16,8 @@
     "check:organization": "node tools/site-mirror/validation/organization.mjs",
     "check:browser": "node tools/site-mirror/validation/browser.mjs",
     "check:pages": "node tools/site-mirror/validation/pages.mjs",
-    "check:hero": "node tools/site-mirror/validation/hero.mjs"
+    "check:hero": "node tools/site-mirror/validation/hero.mjs",
+    "check:modernization": "node tools/site-mirror/validation/modernization.mjs"
   },
   "dependencies": {
     "next": "16.3.6",

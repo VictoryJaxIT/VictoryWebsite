@@ -18,11 +18,11 @@ features/                         Page composition organized by navigation secti
 components/                       Cross-feature reusable UI
   content/
     CallToAction/
-    ContentNode/                  Inert content-node renderer
+    EditorialNode/                Semantic content and integration renderer
     ContentSection/
     Hero/
-    PageContent/
-    MigratedPage/                 Shared baseline page frame
+    EditorialContent/
+    EditorialPage/                Shared modern page frame
     PageHeader/
   layout/
     Footer/
@@ -58,7 +58,7 @@ mirror/                           Ignored raw reference captures
 
 Each component directory has `ComponentName.tsx` and `index.ts`, plus colocated CSS only when it is clearer for specialized behavior. Components do not share implementation files. Imports use the component's folder path. Static configuration is separate from rendering and browser behavior.
 
-The original-site visual values remain generated reference CSS. Shared components use Tailwind in TSX; node-type styles and page corrections live in `components/content/ContentNode/nodeStyles.ts`. The cascade is globals, Tailwind, then captured source values. Global CSS retains tokens, resets and accessibility defaults; the homepage CSS Module retains coordinated fade timing.
+Public layouts use TSX/Tailwind with page-owned config/content.ts for articles and informational pages. Shared EditorialPage, EditorialContent and EditorialNode components replace the legacy renderer. The cascade is globals, Tailwind and local fonts. Captured layout CSS is no longer shipped or regenerated. Global CSS retains tokens, resets and accessibility defaults; the homepage CSS Module retains coordinated fade timing.
 
 The captured content is deliberately static for this baseline. Application code reads it through `lib/content`, keeping routes and shell components independent from the storage layout. No CMS, database or account system is introduced. A future content-layer change can replace these server-only accessors without moving every component.
 

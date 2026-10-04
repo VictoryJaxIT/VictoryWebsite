@@ -14,7 +14,7 @@ This feature owns the following pages and their composition. Each page has its o
 
 Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Use `tw:` Tailwind utilities directly in TSX for component styling. Colocate tests when needed; add a CSS module only when a behavior cannot be expressed cleanly with utilities.
 
-Pages other than `/connect/`, `/starting-point/` `/study/`, `/mwm/` and `/youth/` use the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
+Public pages use hand-authored TSX/Tailwind sections or EditorialPage with page-owned config/content.ts. The original generated snapshot remains a reference; extraction does not overwrite developer page configs.
 
 ## Groups and Classes editing guide
 
@@ -51,3 +51,7 @@ Session dates are the captured September/October schedule, displayed as Session 
 ## Youth Group editing guide
 
 `pages/YouthGroupPage` owns the TSX/Tailwind composition; each section has its own folder and `config/youth.ts` holds news cards. The page retains all three captured news destinations, the event poster and map link. October 11, 2025 is an archived event (year from the captured poster asset), not upcoming. The broken `#` signup is replaced with current calendar/contact guidance. Confirm new event details with staff before promoting them. Introductory age range/monthly activities come from the captured `/connect/` page. Legacy page 5340 styles are removed and excluded by the extractor.
+
+## Site-wide modern layouts
+
+Article, archive and informational pages use `components/content/EditorialPage` and own their copy in `pages/<PageName>/config/content.ts`. Keep page-specific content here and shared presentation in the shared component folders. Use TSX/Tailwind for new styling. The sermon-library aliases share `features/worship/config/sermonLibrary.ts`. Legacy captured CSS is no longer loaded or regenerated.

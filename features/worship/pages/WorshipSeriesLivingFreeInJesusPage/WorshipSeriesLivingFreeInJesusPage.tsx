@@ -1,11 +1,13 @@
-/**
- * @edit-guide
- * Page composition for /worship-series-living-free-in-jesus/ (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /worship-series-living-free-in-jesus/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function WorshipSeriesLivingFreeInJesusPage() {
-  const page = getPublicPage("/worship-series-living-free-in-jesus/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/worship-series-living-free-in-jesus/"
+      title="Living Free in Jesus"
+      sections={sections}
+      contact={true}
+    />
+  );
 }

@@ -1,11 +1,14 @@
-/**
- * @edit-guide
- * Page composition for /contact/ (feature: about). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /contact/ composition. Dedicated contact/map and staff sections own their folders; public staff details live in config/contacts.ts. */
+import { PageHero } from "@/components/content/PageHero";
+import { pageHeroes } from "@/config/pageHeroes";
+import { ContactOverview } from "./components/ContactOverview";
+import { StaffContacts } from "./components/StaffContacts";
 export function ContactPage() {
-  const page = getPublicPage("/contact/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <main id="content">
+      <PageHero title="Contact Us" image={pageHeroes["/contact/"].image} />
+      <ContactOverview />
+      <StaffContacts />
+    </main>
+  );
 }
