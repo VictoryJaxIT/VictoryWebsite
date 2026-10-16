@@ -20,7 +20,7 @@
     "check:modernization": "node tools/site-mirror/validation/modernization.mjs"
   },
   "dependencies": {
-    "next": "16.3.6",
+    "next": "16.4.2",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -32,7 +32,7 @@
     "@types/react-dom": "^19",
     "cheerio": "^1.2.0",
     "eslint": "^9",
-    "eslint-config-next": "16.3.6",
+    "eslint-config-next": "16.4.2",
     "postcss": "^8.5.28",
     "prettier": "^3.9.9",
     "tailwindcss": "^4",

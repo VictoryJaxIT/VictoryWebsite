@@ -8,6 +8,8 @@ For shared development, follow [CONTRIBUTING.md](CONTRIBUTING.md). Every reusabl
 
 Navigation sections own their page components under [features/](features/README.md). See the [route ownership map](docs/architecture/route-map.md) to find the folder for any public page.
 
+Before launch, review the [dependency and integration audit](docs/architecture/dependencies-and-integrations.md) for API requirements, provider ownership, registration/podcast gaps and dependency security findings. The current baseline requires no API keys.
+
 ## Styling conventions: Tailwind going forward
 
 Keep Tailwind and its PostCSS integration as development dependencies. **Tailwind utilities in JSX are the default for new or substantially updated components**, including layout, spacing, typography, colors and responsive behavior. This keeps everyday presentation visible alongside the component structure.
