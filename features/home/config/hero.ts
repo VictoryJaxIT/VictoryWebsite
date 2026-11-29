@@ -1,17 +1,14 @@
 /**
  * @edit-guide
- * Homepage slide copy, local imagery, service times and video destinations.
+ * Local slideshow imagery, fixed service times, video destinations and featured content.
  * Keep times aligned with /start/ and /worship/. Streaming setup: ../streaming.md.
  */
 export const heroConfig = {
-  intervalMs: 8000,
   welcome: {
-    title: "Welcome To Victory",
     image: "/assets/victory/7a60334e3bfb-PXL_20260904_194247530-scaled.jpg",
     link: "/start/#planYourVisit",
   },
   worship: {
-    title: "Worship With us",
     image:
       "/assets/victory/76e4e3178508-297780743_2218018161692521_8479771850967803450_n-1024x768.jpg",
     times: ["8:00am", "10:30am"],
@@ -20,12 +17,9 @@ export const heroConfig = {
     link: "/start/#planYourVisit",
   },
   online: {
-    title: "Worship Online",
     poster: "/assets/victory/f8c2154e3978-DSC_0367-scaled.jpg",
     playlistId: "PLWhbVdxtdjlJ_LuVDNlJVJKvp6P9cWEaH",
     channelUrl: "https://www.youtube.com/@victorylutheranjax/streams",
-    schedule:
-      "Join us live Sundays at 10:30am, or watch a recorded service anytime.",
   },
   // FEATURED EVENT: update this selection when the church promotes another event.
   event: {
@@ -52,11 +46,3 @@ export const heroConfig = {
     linkLabel: "Explore VPK",
   },
 } as const;
-
-export const slideTitles = [
-  heroConfig.welcome.title,
-  heroConfig.worship.title,
-  heroConfig.online.title,
-  heroConfig.event.title,
-  heroConfig.preschool.title,
-];

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "intervalMs": 8000,
+  "slides": [
+    {
+      "id": "welcome",
+      "heading": "Welcome To Victory",
+      "eyebrow": "",
+      "description": "",
+      "image": null,
+      "imageAlt": "",
+      "focal": "default",
+      "buttonLabel": "Plan Your Visit",
+      "buttonHref": "/start/#planYourVisit",
+      "order": 1,
+      "visible": true
+    },
+    {
+      "id": "worship",
+      "heading": "Worship With us",
+      "eyebrow": "Sundays at Victory",
+      "description": "",
+      "image": null,
+      "imageAlt": "",
+      "focal": "default",
+      "buttonLabel": "Plan your visit",
+      "buttonHref": "/start/#planYourVisit",
+      "order": 2,
+      "visible": true
+    },
+    {
+      "id": "online",
+      "heading": "Worship Online",
+      "eyebrow": "Wherever you are",
+      "description": "Join us live Sundays at 10:30am, or watch a recorded service anytime.",
+      "image": null,
+      "imageAlt": "",
+      "focal": "default",
+      "buttonLabel": "Live & recent services on YouTube",
+      "buttonHref": "https://www.youtube.com/@victorylutheranjax/streams",
+      "order": 3,
+      "visible": true
+    },
+    {
+      "id": "event",
+      "heading": "Trunk or Treat",
+      "eyebrow": "Featured event",
+      "description": "Saturday, October 24 · 10am–1pm",
+      "image": null,
+      "imageAlt": "",
+      "focal": "default",
+      "buttonLabel": "Event Details",
+      "buttonHref": "/trunk-or-treat-2026/",
+      "order": 4,
+      "visible": true
+    },
+    {
+      "id": "preschool",
+      "heading": "VPK at Victory Preschool",
+      "eyebrow": "For four-year-olds",
+      "description": "Prepare for kindergarten in a caring Christian classroom.",
+      "image": null,
+      "imageAlt": "",
+      "focal": "default",
+      "buttonLabel": "Explore VPK",
+      "buttonHref": "https://www.victorypreschool.org/4yearoldpreschool/",
+      "order": 5,
+      "visible": true
+    }
+  ]
+}

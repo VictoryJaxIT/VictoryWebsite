@@ -9,7 +9,13 @@ import { useState } from "react";
 import Image from "next/image";
 import { heroConfig } from "@/features/home/config/hero";
 
-export function WorshipOnlinePreview({ onPlay }: { onPlay: () => void }) {
+export function WorshipOnlinePreview({
+  onPlay,
+  poster,
+}: {
+  onPlay: () => void;
+  poster: string;
+}) {
   const [playing, setPlaying] = useState(false);
   const { online } = heroConfig;
   return (
@@ -35,7 +41,7 @@ export function WorshipOnlinePreview({ onPlay }: { onPlay: () => void }) {
         >
           <Image
             className="tw:object-cover tw:brightness-[0.68]"
-            src={online.poster}
+            src={poster}
             alt=""
             fill
             unoptimized

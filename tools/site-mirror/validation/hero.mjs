@@ -8,9 +8,14 @@ import assert from "node:assert/strict";
 import { mkdir } from "node:fs/promises";
 
 const base = process.env.SITE_URL || "http://127.0.0.1:3000";
-const output = "docs/validation/hero";
+const output = process.env.HERO_SCREENSHOT_DIR || "docs/validation/hero";
 await mkdir(output, { recursive: true });
-const browser = await chromium.launch({ channel: "msedge", headless: true });
+const browser = await chromium.launch({
+  ...(process.env.BROWSER_EXECUTABLE
+    ? { executablePath: process.env.BROWSER_EXECUTABLE }
+    : { channel: "msedge" }),
+  headless: true,
+});
 const page = await browser.newPage({
   viewport: { width: 1440, height: 1000 },
   reducedMotion: "reduce",

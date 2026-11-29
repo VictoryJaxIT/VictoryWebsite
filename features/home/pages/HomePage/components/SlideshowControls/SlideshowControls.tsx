@@ -48,7 +48,7 @@ export function SlideshowControls({
         {titles.map((title, index) => (
           <button
             className={controlButton + " tw:w-9 tw:max-[360px]:w-7"}
-            key={title}
+            key={index}
             type="button"
             aria-label={`Show slide ${index + 1}: ${title}`}
             aria-current={active === index ? "true" : undefined}

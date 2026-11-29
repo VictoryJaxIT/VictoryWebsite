@@ -2,6 +2,7 @@
  * @edit-guide
  * Global document shell and shared header/footer. Edit metadata defaults and site-wide composition here; page bodies belong in features/.
  */
+import { PreviewReady } from "@/features/editor/components/PreviewReady";
 import type { Metadata } from "next";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -23,6 +24,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <PreviewReady />
         <Header />
         {children}
         <Footer />

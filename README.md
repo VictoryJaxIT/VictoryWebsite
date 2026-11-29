@@ -342,3 +342,9 @@ All public pages now use the shared TSX/Tailwind design. For a dedicated page, e
 The mirror remains historical reference. `npm run migrate:extract` refreshes reference data/assets/fonts, not hand-authored page content or styling. Captured layout CSS is no longer shipped. Review dated events, staff details and legacy external form destinations before production cutover. See `docs/architecture/component-map.md` for the current ownership map.
 
 Run `npm run check:modernization` against a production preview on port 3001 (or set `SITE_URL`) to check all 47 routes, images, FAQ keyboard behavior, responsive calendar, audio controls and representative Firefox/WebKit layouts. External provider frames are fixtures; no submissions or meetings are triggered.
+
+## Browser-only slideshow editor pilot
+
+See [staff pilot setup and Netlify flag](docs/staff/slideshow-pilot.md). Run `/edit-website` locally; test publications stay in browser storage and never change the public homepage.
+
+The expanded [website editor workspace](docs/staff/page-editor.md) adds page content, photo, link, section and shared header/footer preview controls. It remains a browser-only test editor, not a shared publishing backend.
