@@ -1,0 +1,192 @@
+[
+  {
+    "page": "AboutPage",
+    "file": "features\\about\\pages\\AboutPage\\AboutPage.tsx",
+    "content": "features\\about\\pages\\AboutPage\\config\\content.ts"
+  },
+  {
+    "page": "BeliefsPage",
+    "file": "features\\about\\pages\\BeliefsPage\\BeliefsPage.tsx",
+    "content": "features\\about\\pages\\BeliefsPage\\config\\content.ts"
+  },
+  {
+    "page": "ContactPage",
+    "file": "features\\about\\pages\\ContactPage\\ContactPage.tsx",
+    "content": "features/about/pages/ContactPage/config/contacts.ts"
+  },
+  {
+    "page": "PrivacyPage",
+    "file": "features\\about\\pages\\PrivacyPage\\PrivacyPage.tsx",
+    "content": "features\\about\\pages\\PrivacyPage\\config\\content.ts"
+  },
+  {
+    "page": "StaffPage",
+    "file": "features\\about\\pages\\StaffPage\\StaffPage.tsx",
+    "content": "features\\about\\pages\\StaffPage\\config\\content.ts"
+  },
+  {
+    "page": "AuthorAdminPage",
+    "file": "features\\calendar-events\\pages\\AuthorAdminPage\\AuthorAdminPage.tsx",
+    "content": "features\\calendar-events\\pages\\AuthorAdminPage\\config\\content.ts"
+  },
+  {
+    "page": "AuthorArchivePageTwo",
+    "file": "features\\calendar-events\\pages\\AuthorArchivePageTwo\\AuthorArchivePageTwo.tsx",
+    "content": "features\\calendar-events\\pages\\AuthorArchivePageTwo\\config\\content.ts"
+  },
+  {
+    "page": "CalendarPage",
+    "file": "features\\calendar-events\\pages\\CalendarPage\\CalendarPage.tsx",
+    "content": "features\\calendar-events\\pages\\CalendarPage\\config\\content.ts"
+  },
+  {
+    "page": "CategoryNewsAndEventsPage",
+    "file": "features\\calendar-events\\pages\\CategoryNewsAndEventsPage\\CategoryNewsAndEventsPage.tsx",
+    "content": "features\\calendar-events\\pages\\CategoryNewsAndEventsPage\\config\\content.ts"
+  },
+  {
+    "page": "CategoryUncategorizedPage",
+    "file": "features\\calendar-events\\pages\\CategoryUncategorizedPage\\CategoryUncategorizedPage.tsx",
+    "content": "features\\calendar-events\\pages\\CategoryUncategorizedPage\\config\\content.ts"
+  },
+  {
+    "page": "Event2026EasterFestivalPage",
+    "file": "features\\calendar-events\\pages\\Event2026EasterFestivalPage\\Event2026EasterFestivalPage.tsx",
+    "content": "features\\calendar-events\\pages\\Event2026EasterFestivalPage\\config\\content.ts"
+  },
+  {
+    "page": "TrunkOrTreat2026Page",
+    "file": "features\\calendar-events\\pages\\TrunkOrTreat2026Page\\TrunkOrTreat2026Page.tsx",
+    "content": "features\\calendar-events\\pages\\TrunkOrTreat2026Page\\config\\content.ts"
+  },
+  {
+    "page": "Vbs2026Page",
+    "file": "features\\calendar-events\\pages\\Vbs2026Page\\Vbs2026Page.tsx",
+    "content": "features\\calendar-events\\pages\\Vbs2026Page\\config\\content.ts"
+  },
+  {
+    "page": "VictoryBeachCleanupPage",
+    "file": "features\\calendar-events\\pages\\VictoryBeachCleanupPage\\VictoryBeachCleanupPage.tsx",
+    "content": "features\\calendar-events\\pages\\VictoryBeachCleanupPage\\config\\content.ts"
+  },
+  {
+    "page": "VictoryGolfTournament2026Page",
+    "file": "features\\calendar-events\\pages\\VictoryGolfTournament2026Page\\VictoryGolfTournament2026Page.tsx",
+    "content": "features\\calendar-events\\pages\\VictoryGolfTournament2026Page\\config\\content.ts"
+  },
+  {
+    "page": "CategoryYouthGroupPage",
+    "file": "features\\connect-grow\\pages\\CategoryYouthGroupPage\\CategoryYouthGroupPage.tsx",
+    "content": "features\\connect-grow\\pages\\CategoryYouthGroupPage\\config\\content.ts"
+  },
+  {
+    "page": "EventRecapYouthGroupGameNightPage",
+    "file": "features\\connect-grow\\pages\\EventRecapYouthGroupGameNightPage\\EventRecapYouthGroupGameNightPage.tsx",
+    "content": "features\\connect-grow\\pages\\EventRecapYouthGroupGameNightPage\\config\\content.ts"
+  },
+  {
+    "page": "TeenBibleStudyOpportunityPage",
+    "file": "features\\connect-grow\\pages\\TeenBibleStudyOpportunityPage\\TeenBibleStudyOpportunityPage.tsx",
+    "content": "features\\connect-grow\\pages\\TeenBibleStudyOpportunityPage\\config\\content.ts"
+  },
+  {
+    "page": "YouthCanEarnSupportForCampSouthAttendanceFeesPage",
+    "file": "features\\connect-grow\\pages\\YouthCanEarnSupportForCampSouthAttendanceFeesPage\\YouthCanEarnSupportForCampSouthAttendanceFeesPage.tsx",
+    "content": "features\\connect-grow\\pages\\YouthCanEarnSupportForCampSouthAttendanceFeesPage\\config\\content.ts"
+  },
+  {
+    "page": "ResourcesPage",
+    "file": "features\\resources\\pages\\ResourcesPage\\ResourcesPage.tsx",
+    "content": "features\\resources\\pages\\ResourcesPage\\config\\content.ts"
+  },
+  {
+    "page": "CategoryWorshipSeriesPage",
+    "file": "features\\worship\\pages\\CategoryWorshipSeriesPage\\CategoryWorshipSeriesPage.tsx",
+    "content": "features\\worship\\pages\\CategoryWorshipSeriesPage\\config\\content.ts"
+  },
+  {
+    "page": "CommunionQuestionsPage",
+    "file": "features\\worship\\pages\\CommunionQuestionsPage\\CommunionQuestionsPage.tsx",
+    "content": "features\\worship\\pages\\CommunionQuestionsPage\\config\\content.ts"
+  },
+  {
+    "page": "HolyWeekWorshipPage",
+    "file": "features\\worship\\pages\\HolyWeekWorshipPage\\HolyWeekWorshipPage.tsx",
+    "content": "features\\worship\\pages\\HolyWeekWorshipPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastContinueToConfessJesusAsLordSermonPage",
+    "file": "features\\worship\\pages\\PodcastContinueToConfessJesusAsLordSermonPage\\PodcastContinueToConfessJesusAsLordSermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastContinueToConfessJesusAsLordSermonPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastDontDoubtTheLordIsAmongUsSermonPage",
+    "file": "features\\worship\\pages\\PodcastDontDoubtTheLordIsAmongUsSermonPage\\PodcastDontDoubtTheLordIsAmongUsSermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastDontDoubtTheLordIsAmongUsSermonPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastGodBePraisedYouCanSeeSermonPage",
+    "file": "features\\worship\\pages\\PodcastGodBePraisedYouCanSeeSermonPage\\PodcastGodBePraisedYouCanSeeSermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastGodBePraisedYouCanSeeSermonPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastLivingFreeInJesusFreeFromFearPage",
+    "file": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromFearPage\\PodcastLivingFreeInJesusFreeFromFearPage.tsx",
+    "content": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromFearPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastLivingFreeInJesusFreeFromLonelinessSermonPage",
+    "file": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromLonelinessSermonPage\\PodcastLivingFreeInJesusFreeFromLonelinessSermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromLonelinessSermonPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastLivingFreeInJesusFreeFromSelfWillSermonPage",
+    "file": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromSelfWillSermonPage\\PodcastLivingFreeInJesusFreeFromSelfWillSermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromSelfWillSermonPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage",
+    "file": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage\\PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage\\config\\content.ts"
+  },
+  {
+    "page": "PodcastPage",
+    "file": "features\\worship\\pages\\PodcastPage\\PodcastPage.tsx",
+    "content": "features/worship/config/sermonLibrary.ts"
+  },
+  {
+    "page": "PodcastsVictoryLutheranChurchSermonsPage",
+    "file": "features\\worship\\pages\\PodcastsVictoryLutheranChurchSermonsPage\\PodcastsVictoryLutheranChurchSermonsPage.tsx",
+    "content": "features/worship/config/sermonLibrary.ts"
+  },
+  {
+    "page": "PodcastYourSufferingIsNotForNaughtSermonPage",
+    "file": "features\\worship\\pages\\PodcastYourSufferingIsNotForNaughtSermonPage\\PodcastYourSufferingIsNotForNaughtSermonPage.tsx",
+    "content": "features\\worship\\pages\\PodcastYourSufferingIsNotForNaughtSermonPage\\config\\content.ts"
+  },
+  {
+    "page": "SermonsPage",
+    "file": "features\\worship\\pages\\SermonsPage\\SermonsPage.tsx",
+    "content": "features/worship/config/sermonLibrary.ts"
+  },
+  {
+    "page": "UnexpectedTruthsWorshipSeriesPage",
+    "file": "features\\worship\\pages\\UnexpectedTruthsWorshipSeriesPage\\UnexpectedTruthsWorshipSeriesPage.tsx",
+    "content": "features\\worship\\pages\\UnexpectedTruthsWorshipSeriesPage\\config\\content.ts"
+  },
+  {
+    "page": "WorshipSeriesExactlyWhatINeedPage",
+    "file": "features\\worship\\pages\\WorshipSeriesExactlyWhatINeedPage\\WorshipSeriesExactlyWhatINeedPage.tsx",
+    "content": "features\\worship\\pages\\WorshipSeriesExactlyWhatINeedPage\\config\\content.ts"
+  },
+  {
+    "page": "WorshipSeriesLivingFreeInJesusPage",
+    "file": "features\\worship\\pages\\WorshipSeriesLivingFreeInJesusPage\\WorshipSeriesLivingFreeInJesusPage.tsx",
+    "content": "features\\worship\\pages\\WorshipSeriesLivingFreeInJesusPage\\config\\content.ts"
+  },
+  {
+    "page": "WorshipSeriesWhatMakesChristiansDifferentPage",
+    "file": "features\\worship\\pages\\WorshipSeriesWhatMakesChristiansDifferentPage\\WorshipSeriesWhatMakesChristiansDifferentPage.tsx",
+    "content": "features\\worship\\pages\\WorshipSeriesWhatMakesChristiansDifferentPage\\config\\content.ts"
+  }
+]

@@ -1,0 +1,18 @@
+/** @edit-guide Tailwind for new components. No Preflight: preserve the migrated site's resets.
+ * Utilities use the tw: prefix to avoid legacy selector collisions and are unlayered
+ * so they can override the existing unlayered base rules by normal specificity.
+ */
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" source("../");
+
+@theme inline {
+  --color-victory-blue: var(--blue);
+  --color-victory-gold: var(--gold);
+  --color-victory-ink: var(--ink);
+  --color-victory-text: var(--text);
+  --color-victory-mist: #e8f0fc;
+  --font-heading: Petrona, Georgia, serif;
+  --font-body: Raleway, Arial, sans-serif;
+  --font-label: Montserrat, Arial, sans-serif;
+  --container-victory: var(--page-width);
+}

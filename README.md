@@ -8,17 +8,19 @@ For shared development, follow [CONTRIBUTING.md](CONTRIBUTING.md). Every reusabl
 
 Navigation sections own their page components under [features/](features/README.md). See the [route ownership map](docs/architecture/route-map.md) to find the folder for any public page.
 
+Before launch, review the [dependency and integration audit](docs/architecture/dependencies-and-integrations.md) for API requirements, provider ownership, registration/podcast gaps and dependency security findings. The current baseline requires no API keys.
+
 ## Styling conventions: Tailwind going forward
 
 Keep Tailwind and its PostCSS integration as development dependencies. **Tailwind utilities in JSX are the default for new or substantially updated components**, including layout, spacing, typography, colors and responsive behavior. This keeps everyday presentation visible alongside the component structure.
 
 - Every component still owns its own folder. Tailwind does not change the project's feature/component organization, and a separate CSS file is optional.
 - Use colocated CSS Modules for complex animations, specialized selectors, or styling that is clearer in CSS. Avoid defining the same property in both utilities and a CSS Module on the same element.
-- Preserve existing migration CSS and its import order until deliberately updating those components. Do not rewrite working components solely to convert their styling syntax, or hand-edit generated reference CSS.
+- Keep fonts, global resets and accessibility defaults shared. Captured migration layout CSS is no longer shipped; use the shared TSX/Tailwind components for public layouts.
 - Reuse the shared colors, fonts and spacing conventions. Existing design tokens live in `styles/globals.css`; connect Tailwind theme values to those shared tokens rather than maintaining a second, conflicting palette.
 - Check affected pages at desktop and mobile sizes when changing styling, especially where utilities meet existing unlayered migration CSS.
 
-**Current setup:** Tailwind and `@tailwindcss/postcss` are installed, and `postcss.config.mjs` registers the plugin. The current stylesheet entry does not yet import Tailwind's styles, so utilities are not ready to use merely by adding class names. The first Tailwind implementation must wire its styles/theme into the build and verify that its reset (Preflight) and cascade layers preserve the existing baseline. This documentation records the agreed direction; it does not change the CSS pipeline.
+**Current setup:** Tailwind is active through `styles/tailwind.css`, imported last by `styles/index.css`. Use prefixed utilities such as `tw:flex`, `tw:md:grid-cols-2`, and `tw:bg-victory-gold`. The theme reuses existing color and width tokens. Preflight is intentionally omitted to preserve the migrated pages. Utilities are unlayered so they can override the existing unlayered base rules through normal specificity; the `tw:` prefix avoids legacy class-name collisions. The homepage body uses Tailwind; the hero retains CSS Modules for its crossfade and specialized layout.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md#where-code-belongs) for folder conventions. PostCSS remains part of the CSS build tooling; it is not an alternative to colocated CSS or Tailwind.
 
@@ -314,7 +316,7 @@ npm run migration:docs
 npm run check:content
 ```
 
-Those commands overwrite generated content/layout files. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
+Those commands overwrite reference content and font files, not hand-authored page configs or layouts. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
 
 ## Review and validation
 
@@ -328,3 +330,15 @@ Those commands overwrite generated content/layout files. Normal development does
 With the site running, `npm run check:browser` uses installed Microsoft Edge for read-only Playwright checks. `SITE_URL` can select a different local port. It never submits a form or donation.
 
 This baseline preserves public content; it is not a production deployment. Resolve the documented legacy form fallbacks and podcast feed continuity before switching the live domain. The baseline was assembled on `main`; ongoing development takes place on each developer's own branch and reaches `main` through reviewed pull requests.
+
+### Site-wide Tailwind migration status
+
+Shared buttons, sections, accordions, tables, embeds, calendars, documents and media controls use Tailwind in TSX. The legacy renderer and generated reference layout CSS have been removed. EditorialPage owns page framing, EditorialContent owns lists, and EditorialNode owns semantic content and integrations. Fonts, global resets/accessibility and the coordinated slideshow crossfade remain CSS by design.
+
+## Modern public-page editing
+
+All public pages now use the shared TSX/Tailwind design. For a dedicated page, edit its named section folders. For an informational page, article or archive, edit `features/<feature>/pages/<PageName>/config/content.ts`; shared layout lives in `components/content/EditorialPage`, and semantic content/integration behavior in `EditorialNode`. Sermon-library aliases share `features/worship/config/sermonLibrary.ts`.
+
+The mirror remains historical reference. `npm run migrate:extract` refreshes reference data/assets/fonts, not hand-authored page content or styling. Captured layout CSS is no longer shipped. Review dated events, staff details and legacy external form destinations before production cutover. See `docs/architecture/component-map.md` for the current ownership map.
+
+Run `npm run check:modernization` against a production preview on port 3001 (or set `SITE_URL`) to check all 47 routes, images, FAQ keyboard behavior, responsive calendar, audio controls and representative Firefox/WebKit layouts. External provider frames are fixtures; no submissions or meetings are triggered.

@@ -1,11 +1,16 @@
-/**
- * @edit-guide
- * Page composition for /youth/ (feature: connect-grow). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /youth/ composition. Each section owns its folder; news details live in config/youth.ts. */
+import { PageHero } from "@/components/content/PageHero";
+import { pageHeroes } from "@/config/pageHeroes";
+import { YouthIntroduction } from "./components/YouthIntroduction";
+import { YouthEventHighlight } from "./components/YouthEventHighlight";
+import { YouthNews } from "./components/YouthNews";
 export function YouthGroupPage() {
-  const page = getPublicPage("/youth/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <main id="content">
+      <PageHero title="Youth Group" image={pageHeroes["/youth/"].image} />
+      <YouthIntroduction />
+      <YouthEventHighlight />
+      <YouthNews />
+    </main>
+  );
 }

@@ -1,11 +1,19 @@
-/**
- * @edit-guide
- * Page composition for /connect/ (feature: connect-grow). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /connect/ composition. Section folders own layout; config/classes.ts owns class copy and schedules. */
+import { PageHero } from "@/components/content/PageHero";
+import { pageHeroes } from "@/config/pageHeroes";
+import { ClassesSection } from "./components/ClassesSection";
+import { GroupsSection } from "./components/GroupsSection";
+import { PreschoolSection } from "./components/PreschoolSection";
 export function GroupsAndClassesPage() {
-  const page = getPublicPage("/connect/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <main id="content">
+      <PageHero
+        title="Groups and Classes"
+        image={pageHeroes["/connect/"].image}
+      />
+      <ClassesSection />
+      <GroupsSection />
+      <PreschoolSection />
+    </main>
+  );
 }

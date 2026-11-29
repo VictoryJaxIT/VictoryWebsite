@@ -1,13 +1,13 @@
-/**
- * @edit-guide
- * Page composition for undefined (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /podcast/dont-doubt-the-lord-is-among-us-sermon/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function PodcastDontDoubtTheLordIsAmongUsSermonPage() {
-  const page = getPublicPage(
-    "/podcast/dont-doubt-the-lord-is-among-us-sermon/",
-  )!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/podcast/dont-doubt-the-lord-is-among-us-sermon/"
+      title="Don't Doubt that the Lord Is Among Us - Encouraging Sermon | Victory Lutheran Church"
+      sections={sections}
+      contact={true}
+    />
+  );
 }

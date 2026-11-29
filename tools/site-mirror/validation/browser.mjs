@@ -12,6 +12,33 @@ const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
 const errors = [];
 page.on("pageerror", (e) => errors.push(e.message));
 await page.goto(base, { waitUntil: "networkidle" });
+// HOME FLOW: section order and real utility output protect the new Tailwind composition.
+assert.deepEqual(
+  await page
+    .locator("main > section[id]")
+    .evaluateAll((sections) => sections.map((section) => section.id)),
+  [
+    "welcome",
+    "home-worship",
+    "home-connect",
+    "home-events",
+    "home-families",
+    "home-visit",
+    "home-giving",
+  ],
+);
+assert.equal(
+  await page
+    .locator("#welcome")
+    .evaluate((section) => getComputedStyle(section).paddingTop),
+  "96px",
+);
+assert.equal(
+  await page
+    .locator("#home-worship")
+    .evaluate((section) => getComputedStyle(section).backgroundColor),
+  "rgb(232, 240, 252)",
+);
 for (
   let y = 0;
   y < (await page.locator("body").evaluate((e) => e.scrollHeight));

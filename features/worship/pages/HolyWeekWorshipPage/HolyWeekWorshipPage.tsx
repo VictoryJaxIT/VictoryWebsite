@@ -1,11 +1,13 @@
-/**
- * @edit-guide
- * Page composition for /holy-week-worship/ (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
- */
-import { getPublicPage } from "@/lib/content/pages";
-import { MigratedPage } from "@/components/content/MigratedPage";
-
+/** @edit-guide /holy-week-worship/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
+import { EditorialPage } from "@/components/content/EditorialPage";
+import { sections } from "./config/content";
 export function HolyWeekWorshipPage() {
-  const page = getPublicPage("/holy-week-worship/")!;
-  return <MigratedPage page={page} />;
+  return (
+    <EditorialPage
+      route="/holy-week-worship/"
+      title="Holy Week Worship"
+      sections={sections}
+      contact={true}
+    />
+  );
 }

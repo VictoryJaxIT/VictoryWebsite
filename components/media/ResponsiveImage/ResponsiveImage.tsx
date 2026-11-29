@@ -26,7 +26,7 @@ export function ResponsiveImage({
       sizes="(max-width: 767px) 100vw, (max-width: 1200px) 50vw, 700px"
       loading={priority ? "eager" : "lazy"}
       unoptimized
-      className="responsive-image"
+      className="responsive-image tw:block tw:w-full tw:h-auto"
     />
   );
 }

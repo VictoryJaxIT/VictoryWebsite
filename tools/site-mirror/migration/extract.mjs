@@ -1,6 +1,6 @@
 /**
  * @edit-guide
- * Reference-to-React snapshot compiler. Edit content conversion, local asset mapping and generated visual rules here; outputs are overwritten by migrate:extract.
+ * Reference-to-React snapshot compiler. Edit content conversion, local asset mapping and local font extraction here; outputs are overwritten by migrate:extract.
  */
 // Compile public reference markup into a small, inert React content model.
 // No WordPress/Elementor markup, scripts, forms, event handlers, or runtime is shipped.
@@ -53,47 +53,9 @@ function local(raw, base = "https://victorylutheran.org/") {
     return "";
   }
 }
-// DESIGN TOKENS: translate reference variables without loading the legacy runtime.
-const vars = {};
-const kit = Object.entries(manifest).find(([url]) =>
-  url.includes("/css/post-34.css"),
-);
-if (kit?.[1].file)
-  postcss
-    .parse(await readFile("mirror/" + kit[1].file, "utf8"))
-    .walkDecls((d) => {
-      if (d.prop.startsWith("--e-global-") && !d.parent.parent?.name)
-        vars[d.prop] = d.value;
-    });
-function resolve(value) {
-  return value
-    .replace(
-      /var\(\s*--e-global-([\w-]+)\s*\)/g,
-      (_, v) => `var(--reference-${v})`,
-    )
-    .replace(/url\(["']?([^"')]+)["']?\)/g, (_, u) => `url("${local(u)}")`);
-}
-const cssOut = [];
+// Layout is authored in TSX/Tailwind; preserve content and assets only.
 const pages = [];
 const unsupported = [];
-if (kit?.[1].file)
-  postcss
-    .parse(await readFile("mirror/" + kit[1].file, "utf8"))
-    .walkRules((rule) => {
-      const values = [];
-      rule.walkDecls((d) => {
-        if (d.prop.startsWith("--e-global-"))
-          values.push(
-            `${d.prop.replace("--e-global-", "--reference-")}:${d.value}`,
-          );
-      });
-      if (values.length) {
-        let css = `:root{${values.join(";")}}`;
-        if (rule.parent.name === "media")
-          css = `@media ${rule.parent.params}{${css}}`;
-        cssOut.push(css);
-      }
-    });
 // SHARED SITE DATA: logo, giving, social and map destinations used by the shell.
 const homeRecord = inventory.find((page) => new URL(page.url).pathname === "/");
 if (!homeRecord) throw new Error("The completed mirror has no homepage.");
@@ -419,88 +381,6 @@ for (const item of inventory) {
   // Older archive and podcast templates are static semantic content as well.
   if (!blocks.length)
     blocks = [{ type: "content", children: rich(root.contents().toArray()) }];
-  const sheets = $('link[rel="stylesheet"]')
-    .map((_, e) => $(e).attr("href"))
-    .get()
-    .filter((u) => u.includes(`/post-${pageId}.css`));
-  for (const sheet of sheets) {
-    if (!manifest[sheet]?.file) continue;
-    const ast = postcss.parse(
-      await readFile("mirror/" + manifest[sheet].file, "utf8"),
-    );
-    ast.walkRules((rule) => {
-      const match = rule.selector.match(
-        /\.elementor-element-([a-zA-Z0-9]+)(?![\w-])/,
-      );
-      if (!match || !nodes.has(match[1])) return;
-      if (
-        /:hover|:focus|::|svg|icon-list-icon|button-content-wrapper/.test(
-          rule.selector,
-        )
-      )
-        return;
-      const node = nodes.get(match[1]);
-      const tail =
-        rule.selector
-          .split(`.elementor-element-${match[1]}`)[1]
-          ?.split(",")[0] || "";
-      let target = `.b-${node.key}`;
-      if (tail.includes(" img")) target += " img";
-      else if (tail.includes(".elementor-heading-title")) target += " > .title";
-      else if (tail.includes(".elementor-button")) target += " > .button";
-      else if (/ p$/.test(tail)) target += " p";
-      else if (
-        tail.includes(" .elementor-") &&
-        !tail.includes("widget-container")
-      )
-        return;
-      const rules = [],
-        layout = [];
-      rule.walkDecls((d) => {
-        let prop = d.prop;
-        if (prop.startsWith("--")) {
-          prop = prop.slice(2);
-          if (
-            !/^(?:display|min-height|width|flex-direction|justify-content|align-items|align-self|gap|row-gap|column-gap|flex-wrap|flex-grow|flex-shrink|border-radius|padding-(?:top|bottom|left|right)|margin-(?:top|bottom|left|right)|z-index|overflow)$/.test(
-              prop,
-            )
-          )
-            return;
-        }
-        if (
-          !/^(?:display|width|max-width|min-width|height|min-height|max-height|flex-direction|justify-content|align-items|align-self|gap|row-gap|column-gap|flex-wrap|flex-grow|flex-shrink|border-radius|padding(?:-(?:top|bottom|left|right))?|margin(?:-(?:top|bottom|left|right))?|z-index|overflow|background(?:-color|-image|-size|-position|-repeat)?|color|font-family|font-size|font-weight|line-height|letter-spacing|text-align|text-transform|text-shadow|object-fit|object-position|border(?:-style|-width|-color)?|transform)$/.test(
-            prop,
-          )
-        )
-          return;
-        let value = resolve(d.value);
-        if (
-          /var\(\s*--(?!reference-)/.test(value) ||
-          value.includes("infinity")
-        )
-          return;
-        if (
-          node.boxed &&
-          /^(?:display|flex-direction|justify-content|align-items|gap|row-gap|column-gap|flex-wrap)$/.test(
-            prop,
-          )
-        )
-          layout.push(`${prop}:${value}`);
-        else {
-          rules.push(`${prop}:${value}`);
-          if (prop === "width" && node.type === "section")
-            rules.push(`flex-basis:${value}`, `flex-grow:0`);
-        }
-      });
-      let css =
-        (rules.length ? `${target}{${rules.join(";")}}` : "") +
-        (layout.length ? `${target}>.section-inner{${layout.join(";")}}` : "");
-      for (let p = rule.parent; p && p.type !== "root"; p = p.parent)
-        if (p.type === "atrule" && p.name === "media")
-          css = `@media ${p.params}{${css}}`;
-      if (css) cssOut.push(css);
-    });
-  }
   const title = item.title.replace(/ - Victory Lutheran Church$/, "");
   const first = blocks[0];
   if (
@@ -549,11 +429,7 @@ await writeFile(
   JSON.stringify(unsupported, null, 2),
 );
 const generatedNotice =
-  "/* GENERATED by tools/site-mirror/migration/extract.mjs. Edit extraction rules there; hand-authored visual fixes belong in styles/baseline.css. */\n";
-await writeFile(
-  "styles/generated/reference-layout.css",
-  generatedNotice + cssOut.join("\n"),
-);
+  "/* GENERATED by tools/site-mirror/migration/extract.mjs. Edit extraction rules there; hand-authored visual fixes belong in component TSX/Tailwind. */\n";
 await writeFile(
   "styles/generated/fonts.css",
   generatedNotice + fontCSS.join("\n"),

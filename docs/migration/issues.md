@@ -53,3 +53,28 @@ These are 9 failed requests for 2 distinct resource paths: eight cache-key varia
 - URL deduplication and content-hash deduplication prevent repeated stored assets. Cached reruns reuse successful captures and retry failures. Use --refresh-pages for live discovery with cached media, or --refresh to refetch all resources.
 - Feeds, trackbacks, scripts, unknown query navigation and dynamic calendar expansion are not crawled as visitor pages. JavaScript-generated links that are absent from initial HTML/sitemaps can require manual review.
 - The mirror is raw source/reference material, not a functional offline WordPress installation. Application assets are local under public/assets/victory.
+
+## Groups and Classes draft editorial review
+
+- `/connect/`: St. Johns County Bible Study has conflicting captured schedules (first/fourth Wednesdays at 7pm versus weekly). Draft asks visitors to contact the church for times/location pending confirmation.
+- Ladies of Victory and adult/kids Choir and Handbells descriptions were Lorem ipsum with placeholder images. Draft retains names and contact guidance; program copy and age eligibility need review.
+- Catechism Learn More/Register destinations were `#`. Replaced by an explicitly labeled contact action; no registration workflow invented.
+- Captured class times need staff confirmation before publication. Original anchors remain; tour action omitted as requested.
+
+## Starting Point draft registration
+
+`/starting-point/` is visually modernized but remains PARTIAL for registration. Captured Forminator module 5313 depends on WordPress AJAX. The new page retains the existing external production-page link plus Contact Us; no local form or submission backend was invented. Before replacing production on victorylutheran.org, supply an approved standalone form URL to prevent a self-link. Public source text exposes no class schedule; none was added.
+
+## Bible Studies draft review
+
+St. Johns scheduling conflicts across captured pages: `/study/` lists first/fourth Wednesdays at 6:30pm, `/connect/` lists 7pm and weekly in its body. Draft directs visitors to confirm with the church. Study topics, other schedules and public Zoom details are preserved from the capture and need staff confirmation before publication. Zoom meetings were not joined.
+
+## Youth Group draft review
+
+The captured page called an October 2025 Minute to Win It event upcoming and linked Sign Up to `#`. The draft labels it an archive and retains the event details/poster, with calendar/contact guidance for current activities. All three 2025 news articles remain linked with dates. No current event or signup destination was invented.
+
+## Remaining site modernization review
+
+All remaining public pages now use shared TSX/Tailwind layouts and page-owned semantic copy. This is a presentation migration, not a verification that historical events, staff details, podcast feeds, provider forms or calendar data are current. Existing dated articles remain available as archive content. Source legal and doctrinal text is preserved, including source citations that should be reviewed by church staff (for example Matthew 29:19 in the beliefs capture). No form submissions, donations or live meeting joins were performed.
+
+Original legacy form links still point at production and require a standalone destination before domain cutover. Placeholder `#` actions now lead to Contact Us rather than silently doing nothing. See the existing route-specific notes for incomplete integrations. The Resources page continues to say Coming Soon because no resources were provided in its captured body.
