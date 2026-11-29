@@ -1,13 +1,11 @@
-/** @edit-guide /2026-easter-festival/ composition. Page copy lives in config/content.ts; shared TSX/Tailwind presentation lives in components/content/EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for /2026-easter-festival/ (feature: calendar-events). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function Event2026EasterFestivalPage() {
-  return (
-    <EditorialPage
-      route="/2026-easter-festival/"
-      title="2026 Easter Festival"
-      sections={sections}
-      contact={true}
-    />
-  );
+  const page = getPublicPage("/2026-easter-festival/")!;
+  return <MigratedPage page={page} />;
 }

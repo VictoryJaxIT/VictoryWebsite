@@ -1,0 +1,60 @@
+/**
+ * @edit-guide
+ * Colocated presentation for MobileNavigation. Edit only this component's styles here; source-specific overrides are in styles/baseline.css.
+ */
+.mobile-navigation {
+  display: none;
+}
+.menu-toggle {
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font-size: 32px;
+  padding: 8px;
+}
+@media (max-width: 1024px) {
+  .mobile-navigation {
+    display: block;
+    margin-left: auto;
+  }
+}
+@media (max-width: 1024px) {
+  .mobile-navigation nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 75vh;
+    overflow: auto;
+    background: #fff;
+    color: var(--blue);
+    padding: 15px 25px;
+    box-shadow: 0 10px 15px #0002;
+  }
+}
+@media (max-width: 1024px) {
+  .mobile-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+@media (max-width: 1024px) {
+  .mobile-navigation li a,
+  .mobile-navigation summary {
+    display: block;
+    padding: 12px 10px;
+    text-decoration: none;
+    border-bottom: 1px solid #eee;
+  }
+}
+@media (max-width: 1024px) {
+  .mobile-navigation li ul {
+    padding-left: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .menu-toggle {
+    font-size: 27px;
+  }
+}

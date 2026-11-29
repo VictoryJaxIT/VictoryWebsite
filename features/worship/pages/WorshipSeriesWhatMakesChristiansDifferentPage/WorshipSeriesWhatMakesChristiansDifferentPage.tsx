@@ -1,13 +1,13 @@
-/** @edit-guide /worship-series-what-makes-christians-different/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for undefined (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function WorshipSeriesWhatMakesChristiansDifferentPage() {
-  return (
-    <EditorialPage
-      route="/worship-series-what-makes-christians-different/"
-      title="What Makes Christians Different"
-      sections={sections}
-      contact={true}
-    />
-  );
+  const page = getPublicPage(
+    "/worship-series-what-makes-christians-different/",
+  )!;
+  return <MigratedPage page={page} />;
 }

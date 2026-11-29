@@ -1,0 +1,45 @@
+/**
+ * @edit-guide
+ * Colocated presentation for ContentSection. Edit only this component's styles here; source-specific overrides are in styles/baseline.css.
+ */
+.content-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  min-width: 0;
+  flex: 1;
+}
+.content-section.boxed {
+  width: 100%;
+  flex: none;
+}
+.section-inner {
+  width: min(100%, var(--page-width));
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+@media (max-width: 1200px) {
+  .section-inner {
+    max-width: calc(100% - 40px);
+  }
+}
+@media (max-width: 767px) {
+  .section-inner {
+    max-width: 100%;
+    width: 100%;
+    flex-direction: column;
+  }
+}
+@media (max-width: 767px) {
+  .content-section {
+    flex-direction: column;
+    max-width: 100%;
+    width: 100%;
+    flex-basis: auto;
+    flex-grow: 0;
+  }
+}

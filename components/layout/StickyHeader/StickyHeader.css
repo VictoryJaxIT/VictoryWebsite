@@ -1,0 +1,23 @@
+/**
+ * @edit-guide
+ * Colocated presentation for StickyHeader. Edit only this component's styles here; source-specific overrides are in styles/baseline.css.
+ */
+.site-header.is-scrolled {
+  position: fixed;
+  top: 0;
+  background: #1c1c1c;
+  box-shadow: 0 2px 12px #0003;
+}
+.site-header.is-scrolled .utility-row {
+  display: none;
+}
+.site-header.is-scrolled .header-inner {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.site-header.is-scrolled .brand {
+  flex-basis: 240px;
+}
+.site-header.is-scrolled .brand img {
+  width: 240px;
+}

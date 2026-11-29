@@ -1,13 +1,11 @@
-/** @edit-guide /trunk-or-treat-2026/ composition. Page copy lives in config/content.ts; shared TSX/Tailwind presentation lives in components/content/EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for /trunk-or-treat-2026/ (feature: calendar-events). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function TrunkOrTreat2026Page() {
-  return (
-    <EditorialPage
-      route="/trunk-or-treat-2026/"
-      title="Trunk or Treat 2026"
-      sections={sections}
-      contact={true}
-    />
-  );
+  const page = getPublicPage("/trunk-or-treat-2026/")!;
+  return <MigratedPage page={page} />;
 }

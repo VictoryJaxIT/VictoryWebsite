@@ -1,13 +1,13 @@
-/** @edit-guide /podcast/your-suffering-is-not-for-naught-sermon/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for undefined (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function PodcastYourSufferingIsNotForNaughtSermonPage() {
-  return (
-    <EditorialPage
-      route="/podcast/your-suffering-is-not-for-naught-sermon/"
-      title="Your Suffering Is Not for Naught"
-      sections={sections}
-      contact={true}
-    />
-  );
+  const page = getPublicPage(
+    "/podcast/your-suffering-is-not-for-naught-sermon/",
+  )!;
+  return <MigratedPage page={page} />;
 }

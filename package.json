@@ -15,12 +15,10 @@
     "check:content": "node tools/site-mirror/validation/content.mjs",
     "check:organization": "node tools/site-mirror/validation/organization.mjs",
     "check:browser": "node tools/site-mirror/validation/browser.mjs",
-    "check:pages": "node tools/site-mirror/validation/pages.mjs",
-    "check:hero": "node tools/site-mirror/validation/hero.mjs",
-    "check:modernization": "node tools/site-mirror/validation/modernization.mjs"
+    "check:pages": "node tools/site-mirror/validation/pages.mjs"
   },
   "dependencies": {
-    "next": "16.4.2",
+    "next": "16.3.6",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -32,7 +30,7 @@
     "@types/react-dom": "^19",
     "cheerio": "^1.2.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.3.6",
     "postcss": "^8.5.28",
     "prettier": "^3.9.9",
     "tailwindcss": "^4",

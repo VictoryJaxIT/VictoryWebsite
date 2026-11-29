@@ -24,14 +24,4 @@ This feature owns the following pages and their composition. Each page has its o
 
 Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Colocate styles and tests with their component.
 
-Public pages use hand-authored TSX/Tailwind sections or EditorialPage with page-owned config/content.ts. The original generated snapshot remains a reference; extraction does not overwrite developer page configs.
-
-## Online Worship editing
-
-`pages/WorshipPage/components/` owns three sections: WorshipWatchSection (Sunday schedule, original playlist and YouTube archive), WorshipBulletin (local PDF and expandable preview), and WorshipResponseSection (original Connection Card and giving providers, compact contact link). Every component owns its folder.
-
-Update the bulletin path in WorshipBulletin when a new PDF is available; the current file is the captured September 27, 2026 bulletin, not an automatic weekly feed. The playlist is the existing fallback and does not guarantee live-now/latest-stream selection. No API integration, new form handling or giving submissions were added. Original inbound anchors are retained.
-
-## Site-wide modern layouts
-
-Article, archive and informational pages use `components/content/EditorialPage` and own their copy in `pages/<PageName>/config/content.ts`. Keep page-specific content here and shared presentation in the shared component folders. Use TSX/Tailwind for new styling. The sermon-library aliases share `features/worship/config/sermonLibrary.ts`. Legacy captured CSS is no longer loaded or regenerated.
+The current page body uses the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
