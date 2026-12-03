@@ -2,6 +2,30 @@
 
 Reference capture: 2026-09-28T12:36:41.886Z. See site-inventory.md for every affected URL and external destination.
 
+## Launch blocker register
+
+Status as of 2026-12-03. The church-facing version, with owners and the exact asks, is in [church-handoff.md](church-handoff.md).
+
+| ID | Blocker | Status | Notes |
+| --- | --- | --- | --- |
+| B-1 | DNS is delegated to ShareFaith; church email runs on the same records | 🔴 Blocking | Domain cannot move until registrar/nameserver access exists and mail records are exported |
+| B-2 | `/starting-point/` registration links to the old production page | 🔴 Blocking | Needs a standalone form URL with tested delivery |
+| B-3 | `/worship/` connection card is the legacy Forminator form | 🔴 Blocking | Same as B-2 |
+| B-4 | Podcast RSS feed and Castos backend are not reproduced | 🔴 Blocking | Needs feed URL and provider access; preserve GUIDs and the Apple Podcasts listing |
+| B-5 | Giving is a ShareFaith-hosted form | 🔴 Blocking | Confirm it survives hosting cancellation or supply a replacement |
+| B-6 | Staff editing: Free plan has one Netlify seat and the pilot stores edits in localStorage | 🔴 Blocking (staff editing) | Site launch is unaffected; staff publishing needs a paid seat or a CMS decision |
+| B-7 | Ownership of Google calendars/forms, SignupGenius and MinistryForms is unverified | 🟡 Confirm | Must not depend on a personal account |
+| B-8 | Three live post URLs have no route | 🟡 Confirm | Redirect or retire `/abc-2026/`, `/litter-pickup-nov-2026/`, `/the-beginning-of-the-end-worship-series/` |
+| B-9 | 337 MB of sermon MP3s are served from the site | 🟡 Confirm | Netlify Free includes 100 GB/month; monitor or move audio to the podcast host |
+| B-10 | Preschool facts need director sign-off | 🟡 Confirm | Tuition, hours, contact details, staff, calendar year, tour form owner |
+| B-11 | Preschool imagery includes children | 🟡 Confirm | Release coverage must be confirmed before publication |
+| B-12 | Draft copy with source conflicts | 🟡 Confirm | Listed under the content checklist in the handoff document |
+| B-13 | Contact is mailto/tel only | 🟢 Optional | A real form needs a delivery service and spam handling |
+| B-14 | No analytics or consent tooling installed | 🟢 Optional | Requires a property and a consent decision |
+
+Our-side follow-ups: upgrade Next 16.4.2 to 16.5.0 (security advisory), add `robots.ts`/`sitemap.ts`/`metadataBase`, commit `netlify.toml`, add redirects once B-8 is decided, and run the browser regression suite over the preschool routes.
+
+
 ## Confirmed missing public resources
 
 - HTTP 404: https://victorylutheran.org/wp-content/uploads/2026/02/YrA-Lent-ExactlyWhatINeed-English-TitleSlide-16x9-1.jpg

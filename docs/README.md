@@ -18,8 +18,9 @@ Every public page has a dedicated component folder and an explicit Next.js route
 | Calendar, events and general archives         |           10 | [calendar-events](../features/calendar-events/README.md) |
 | About, beliefs, staff, contact and privacy    |            5 | [about](../features/about/README.md)                     |
 | Resources                                     |            1 | [resources](../features/resources/README.md)             |
+| Victory Preschool                             |           12 | [preschool](../features/preschool/README.md)             |
 
-For an exact URL, use the [route-to-component map](architecture/route-map.md). It links directly to every route file and page implementation. External destinations such as giving and preschool remain links, not local feature pages.
+For an exact URL, use the [route-to-component map](architecture/route-map.md). It links directly to every route file and page implementation. External destinations such as giving remain links, not local feature pages.
 
 ## Find the code for a change
 
@@ -55,6 +56,7 @@ Assets live under `public/assets/victory/`; source URL mappings identify their l
 
 ## Handoff and verification
 
+- [Church launch handoff](migration/church-handoff.md): what Victory must supply, the blocker register and the content sign-off list.
 - [Project structure](architecture/project-structure.md): complete folder layout and dependency rules.
 - [Contribution guide](../CONTRIBUTING.md): formatting, review and collaboration conventions.
 - [Site inventory](migration/site-inventory.md): captured pages and migration status.
