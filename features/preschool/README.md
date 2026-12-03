@@ -27,14 +27,14 @@ This feature owns the Victory Preschool section, rebuilt from victorypreschool.o
 | One page's layout and copy                                | `pages/<PageName>/<PageName>.tsx`                           |
 | Section menu and contact block                            | [components/](components/)                                  |
 
-Shared facts belong in `config/program.ts`; do not copy phone numbers or addresses into individual pages. Source copy and the mapping from the old preschool URLs are recorded in [docs/preschool/source-content.md](../../docs/preschool/source-content.md).
+Shared facts belong in `config/program.ts`; do not copy phone numbers or addresses into individual pages. Source copy and the mapping from the old preschool URLs are recorded in [docs/preschool/source-content.md](../../docs/preschool/source-content.md), and the last validation run is recorded in [docs/validation/preschool/](../../docs/validation/preschool/README.md).
 
 ## Content sources and assets
 
 - Images and PDFs are local under `public/assets/preschool/`. The handbook (8 MB), calendar image, newsletter samples and family-resource PDFs were downloaded from the old site so nothing depends on it after retirement.
 - The tour page embeds the preschool's live MinistryForms endpoint, and the reviews page embeds the `victorypreschoolreviews.com` widget. Both are third-party dependencies; update `tourEmbedUrl` or `reviewsEmbedUrl` if the accounts change.
 - Tuition, hours and staff details were captured in December 2026 and need periodic review with the director.
-- The old site's reviews were an embedded widget, not empty, so `/preschool/reviews/` mirrors the widget and adds three quoted reviews as a fallback.
+- The old site's reviews were an embedded widget, not empty, so `/preschool/reviews/` mirrors the widget and adds three quoted reviews as a fallback. A dated copy of the widget's text is kept in [docs/preschool/reviews-snapshot.md](../../docs/preschool/reviews-snapshot.md) for search indexing and for content that survives if the review provider goes away.
 - Duplicate or placeholder source pages (`/parenting-resources/`, `/newsletter/`, `/explore/`, `/tithe/`, `/pay-fees-online/`, `/mornings-with-mommy/`, `/what-we-believe/`, `/sermons/*`) are intentionally not mirrored. The reasons are listed in [the source-content disposition table](../../docs/preschool/source-content.md#full-source-sitemap-and-mirror-disposition).
 - Contact: the working address is `director@victorypreschool.org` (the old visible text said `director@victorylutheran.org`, but every mailto used the preschool domain). Both are kept in `config/program.ts` as `email` and `churchEmail`.
 

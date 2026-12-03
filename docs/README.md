@@ -18,7 +18,7 @@ Every public page has a dedicated component folder and an explicit Next.js route
 | Calendar, events and general archives         |           10 | [calendar-events](../features/calendar-events/README.md) |
 | About, beliefs, staff, contact and privacy    |            5 | [about](../features/about/README.md)                     |
 | Resources                                     |            1 | [resources](../features/resources/README.md)             |
-| Victory Preschool                             |           12 | [preschool](../features/preschool/README.md)             |
+| Victory Preschool                             |           13 | [preschool](../features/preschool/README.md)             |
 
 For an exact URL, use the [route-to-component map](architecture/route-map.md). It links directly to every route file and page implementation. External destinations such as giving remain links, not local feature pages.
 
