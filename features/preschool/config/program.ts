@@ -16,13 +16,19 @@ export const preschool = {
     "https://www.google.com/maps/search/?api=1&query=4651+Kernan+Blvd+S+Jacksonville+FL+32224",
   phone: "(904) 955-1926",
   phoneHref: "tel:+19049551926",
-  email: "director@victorylutheran.org",
-  emailHref: "mailto:director@victorylutheran.org",
+  email: "director@victorypreschool.org",
+  emailHref: "mailto:director@victorypreschool.org",
+  churchEmail: "director@victorylutheran.org",
   schoolHours: "Preschool day: 9:00 a.m. – 12:15 p.m.",
   extendedCare:
     "Extended care available 7:00 a.m. – 6:00 p.m. for enrolled students.",
   tourEmbedUrl:
     "https://forms.ministryforms.net/embed.aspx?formId=f74a5d84-2c7b-4e85-aa63-65a873538414&set-page-title=false&use-default-theme=true",
+  reviewsEmbedUrl:
+    "https://victorypreschoolreviews.com/Share?d=7DC93CCBDE6546F588F579772B968561",
+  reviewsSiteUrl: "https://victorypreschoolreviews.com/",
+  welsUrl: "https://www.wels.net",
+  vpkStateUrl: "https://familyservices.floridaearlylearning.com/",
   facebook: "https://www.facebook.com/VictoryLutheranPreschool",
   instagram: "https://www.instagram.com/victorylutheranchurchjax/",
   kidsMessages:
@@ -31,16 +37,17 @@ export const preschool = {
 
 export const preschoolRoutes = [
   { label: "Overview", href: "/preschool/" },
-  { label: "2K & 3K", href: "/preschool/3s/" },
+  { label: "2 & 3 Year Olds", href: "/preschool/3s/" },
   { label: "VPK (4s)", href: "/preschool/vpk/" },
   { label: "Curriculum", href: "/preschool/curriculum/" },
   { label: "Tuition", href: "/preschool/tuition/" },
-  { label: "Our Team", href: "/preschool/team/" },
+  { label: "Meet Our Team", href: "/preschool/team/" },
   { label: "Request a Tour", href: "/preschool/tour/" },
   { label: "Calendar", href: "/preschool/calendar/" },
   { label: "Family Resources", href: "/preschool/family-resources/" },
   { label: "Handbook", href: "/preschool/handbook/" },
   { label: "Newsletter", href: "/preschool/newsletter/" },
+  { label: "Reviews", href: "/preschool/reviews/" },
   { label: "Contact", href: "/preschool/contact/" },
 ] as const;
 
@@ -54,7 +61,12 @@ export const images = {
     "/assets/victory/12525435d9aa-2024.03-Silverleaf-Egg-Hunt-1152x1536.jpg",
   mwm: "/assets/victory/790a4eebdc9c-mornings-with-mommy-marketing-pic.jpg",
   science: "/assets/preschool/preschool-science.png",
+  program3s: "/assets/preschool/program-3s.png",
+  programVpk: "/assets/preschool/program-vpk.png",
+  gallery1: "/assets/preschool/gallery-1.png",
+  gallery2: "/assets/preschool/gallery-2.png",
   vpk: "/assets/preschool/vpk-garden.jpeg",
+  vpkClassroom: "/assets/preschool/vpk-classroom.jpg",
   weeLearn: "/assets/preschool/wee-learn.jpg",
   highScope: "/assets/preschool/highscope.jpg",
   calendar: "/assets/preschool/calendar-2025-2026.jpg",

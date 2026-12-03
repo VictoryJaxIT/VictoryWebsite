@@ -2,20 +2,20 @@
 
 Source: <https://www.victorypreschool.org/> (captured December 2026). Route mapping:
 
-| Source | New route |
-| --- | --- |
-| `/` | `/preschool/` |
-| `/3-year-old-preschool/` | `/preschool/3s/` |
-| `/4yearoldpreschool/` | `/preschool/vpk/` |
-| `/wee-learn/` | `/preschool/curriculum/` |
-| `/leadership/` | `/preschool/team/` |
-| `/request-a-tour/` | `/preschool/tour/` |
-| `/teaching/` | `/preschool/tuition/` |
-| `/calendar` | `/preschool/calendar/` |
-| `/family-resources/` | `/preschool/family-resources/` |
-| `/media` | `/preschool/handbook/` |
-| `/parentcorner/newsletter/` | `/preschool/newsletter/` |
-| `/contact-us/` | `/preschool/contact/` |
+| Source                      | New route                      |
+| --------------------------- | ------------------------------ |
+| `/`                         | `/preschool/`                  |
+| `/3-year-old-preschool/`    | `/preschool/3s/`               |
+| `/4yearoldpreschool/`       | `/preschool/vpk/`              |
+| `/wee-learn/`               | `/preschool/curriculum/`       |
+| `/leadership/`              | `/preschool/team/`             |
+| `/request-a-tour/`          | `/preschool/tour/`             |
+| `/teaching/`                | `/preschool/tuition/`          |
+| `/calendar`                 | `/preschool/calendar/`         |
+| `/family-resources/`        | `/preschool/family-resources/` |
+| `/media`                    | `/preschool/handbook/`         |
+| `/parentcorner/newsletter/` | `/preschool/newsletter/`       |
+| `/contact-us/`              | `/preschool/contact/`          |
 
 Shared facts live in `features/preschool/config/program.ts` — import them, do not duplicate.
 
@@ -55,6 +55,7 @@ Children who turn three years old on or before September 1st and are fully toile
 Time with family is precious for little ones. We know that parents are the first and most important teachers in a child’s life! Victory Preschool exists to assist parents in building a foundation for young children using a whole child developmental approach: socially, emotionally, physically, academically, and spiritually. Your child will be cared for by loving teachers who support his/her development with age-appropriate, hands-on activities. Our guided approach to learning allows for both child- and teacher-directed learning through play, as well as a daily routine that develops a child’s focus, self-control, and independence. Finally, your child will learn God’s incredible message of salvation through Jesus, which is the foundation of our entire program.
 
 **Daily schedule** (typical preschool morning):
+
 - 9:00–9:15 Circle Time welcome & book
 - 9:15–9:30 Music & Movement
 - 9:30–10:00 Outdoor Play
@@ -69,10 +70,11 @@ Time with family is precious for little ones. We know that parents are the first
 
 **Costs**
 Costs vary based on flexible scheduling options:
+
 - Full- or part-time with extended care (7:00 a.m.–6:00 p.m.)
 - Full- or part-time with morning OR afternoon care (7:00 a.m.–12:30 p.m. OR 9:00 a.m.–4:00 p.m.)
 - Full- or part-time, preschool morning only (9:00 a.m.–12:30 p.m.)
-See the Tuition Rates page.
+  See the Tuition Rates page.
 
 **Student-teacher ratio**
 Victory will strive for a 1:6 ratio in the 2- and 3-year-old preschool classrooms.
@@ -115,6 +117,7 @@ VPK gives children a head start and prepares them for kindergarten: language, ma
 VPK education is FREE. By Florida law, VPK is provided without tuition or fees. A $20.00 late fee applies if a child is picked up later than 15 minutes after school closing, unless enrolled in extended day.
 
 **What will my child learn?**
+
 - Identify all letters of the alphabet (upper and lower case) and introduce their sounds.
 - Sequence several events in a story and retell simple facts after listening to stories.
 - Read written first name and practice writing name.
@@ -126,9 +129,10 @@ VPK education is FREE. By Florida law, VPK is provided without tuition or fees. 
 - Share and cooperate with classmates.
 - Sit quietly and attentively in group time.
 - Know God’s promises to them in Jesus Christ their Savior.
-Victory uses the WEE Learn curriculum as a plan for teaching children.
+  Victory uses the WEE Learn curriculum as a plan for teaching children.
 
 **Daily schedule** (typical VPK class day):
+
 - 9:00–9:15 Circle Time
 - 9:15–9:45 Outdoor Play
 - 9:45–10:00 Bathroom/Snack
@@ -200,6 +204,7 @@ Hero: "Meet Our Team" (source heading: "2026-2027 Lead Team")
 Use `team` from `features/preschool/config/program.ts` for all six people: name, role, image, bio. Present as portrait cards or two-column bios. Include the director contact line: Preschool Cell (904) 955-1926, director@victorylutheran.org.
 
 Roles:
+
 - Katie Seelman — Director & Lead VPK Teacher
 - Anne Grotefend (Marquardt) — Lead 3K Teacher
 - Sharon Sutherland — Lead VPK Teacher
@@ -227,6 +232,7 @@ Hero: "Contact Victory Preschool"
 
 Copy:
 "Please contact us with any questions or comments using the information below. We look forward to hearing from you!"
+
 - Request a Tour → `/preschool/tour/`
 - Email: director@victorylutheran.org
 - Telephone: (904) 955-1926
@@ -251,6 +257,7 @@ Hero: "Family Resources"
 Intro: "Helpful links for parents, curated by Victory Preschool."
 
 **Spiritual Parenting**
+
 - Forward in Christ Parent Conversations — https://forwardinchrist.net/series/parent-conversations/
 - Weekly Family Devotions — https://wels.net/category/devotions/family-devotions/
 - Heart to Heart Parent Conversations (text) — https://forwardinchrist.net/category/parent-conversations/
@@ -259,15 +266,18 @@ Intro: "Helpful links for parents, curated by Victory Preschool."
 - 5 to Thrive (parent & educator podcast) — https://www.5tothrive.net/podcast
 
 **Local Parenting Resources**
+
 - Parent Pages (Florida Division of Early Learning) — https://www.fldoe.org/schools/early-learning/parents/parent-pages.stml
 
 **Early Childhood FAQs**
+
 - What Your Child Needs to Know to Be Ready for Kindergarten — https://www.victorypreschool.org/hp_wordpress/wp-content/uploads/2022/02/WHATYO_21.pdf
 - A Timeline for a Smooth Transition to Kindergarten — https://www.victorypreschool.org/hp_wordpress/wp-content/uploads/2022/02/How-to-Have-a-Smooth-Transition-to-Kindergarten-ADA-DEL-1.pdf
 - For Children Starting Kindergarten, Transition Matters! — https://www.victorypreschool.org/hp_wordpress/wp-content/uploads/2022/02/9PRACT_2.pdf
 - Florida Early Learning: Developmental Resources for Preschool Families — http://www.floridaearlylearning.com/parents/family-resources
 
 **Recent Blog Posts from NAEYC**
+
 - Families, Lay Your Burdens Down: Supporting Your Children — https://www.naeyc.org/resources/blog/families-lay-your-burdens-down
 - Why Making Mistakes Now May Benefit Us Later — https://www.naeyc.org/resources/blog/mistakes-now-benefits-later
 - Playing, Exploring, and Discovering with Chores at Home — https://www.naeyc.org/resources/blog/playing-exploring-and-discovering-chores-home
@@ -295,3 +305,81 @@ Hero: "Newsletter"
 Copy: "A sample of our monthly preschool newsletter. Families receive the current edition by email each month."
 Show `/assets/preschool/newsletter-sample-1.png` and `/assets/preschool/newsletter-sample-2.png` as two large, readable pages in rounded cards (stacked on mobile, two columns on desktop), each linking to the full-size file.
 Note: "Want the current newsletter? Contact the director at director@victorylutheran.org."
+
+---
+
+## Full source sitemap and mirror disposition
+
+Enumerated from the site's `wp-sitemap.xml` and internal navigation. Disposition recorded December 2026.
+
+| Source URL                  | Disposition  | New route or reason                                                                       |
+| --------------------------- | ------------ | ----------------------------------------------------------------------------------------- |
+| `/`                         | Mirrored     | `/preschool/`                                                                             |
+| `/3-year-old-preschool/`    | Mirrored     | `/preschool/3s/`                                                                          |
+| `/4yearoldpreschool/`       | Mirrored     | `/preschool/vpk/`                                                                         |
+| `/wee-learn/`               | Mirrored     | `/preschool/curriculum/`                                                                  |
+| `/leadership/`              | Mirrored     | `/preschool/team/`                                                                        |
+| `/request-a-tour/`          | Mirrored     | `/preschool/tour/`                                                                        |
+| `/teaching/`                | Mirrored     | `/preschool/tuition/`                                                                     |
+| `/calendar`                 | Mirrored     | `/preschool/calendar/`                                                                    |
+| `/family-resources/`        | Mirrored     | `/preschool/family-resources/`                                                            |
+| `/media/`                   | Mirrored     | `/preschool/handbook/` (page contains only the handbook PDF)                              |
+| `/parentcorner/newsletter/` | Mirrored     | `/preschool/newsletter/`                                                                  |
+| `/testimonials/`            | Mirrored     | `/preschool/reviews/` (iframe widget from victorypreschoolreviews.com)                    |
+| `/contact-us/`              | Mirrored     | `/preschool/contact/`                                                                     |
+| `/parenting-resources/`     | Not mirrored | Duplicate subset of `/family-resources/`; point old URL at `/preschool/family-resources/` |
+| `/newsletter/`              | Not mirrored | Duplicate of `/parentcorner/newsletter/`                                                  |
+| `/explore/`                 | Not mirrored | Source page is only "Under Construction"                                                  |
+| `/tithe/`                   | Not mirrored | ShareFaith boilerplate giving copy, no real form; giving stays on the church site         |
+| `/pay-fees-online/`         | Not mirrored | Source page is blank apart from navigation                                                |
+| `/mornings-with-mommy/`     | Not mirrored | Source page is a bare URL pointing at victorylutheran.org; links go to `/mwm/`            |
+| `/what-we-believe/`         | Not mirrored | Source page is a bare URL pointing at victorylutheran.org; links go to `/beliefs/`        |
+| `/calendar-2020-2021/`      | Not mirrored | Stale calendar superseded by `/calendar/`                                                 |
+| `/footer-example/`          | Not mirrored | ShareFaith template sample                                                                |
+| `/sermons/*` (8 pages)      | Not mirrored | 2014 "Sermons by C. H. Spurgeon" demo content, unrelated to Victory's sermons             |
+
+## Corrections found in the second pass
+
+- **Email**: the visible contact text says `director@victorylutheran.org`, but every `mailto:` link and the footer icon use `director@victorypreschool.org`. The preschool domain has Google Workspace MX records, so the working address is `director@victorypreschool.org`. `program.ts` now uses it and keeps the church address as `churchEmail`.
+- **Reviews are not empty**: `/testimonials/` embeds `https://victorypreschoolreviews.com/Share?d=7DC93CCBDE6546F588F579772B968561`. The widget returns real, current reviews (through September 2026) for both the church and preschool, and allows framing.
+- **VPK program link**: the homepage VPK card points to `https://familyservices.floridaearlylearning.com/`, the state VPK/ELC portal.
+- **Homepage composition**: two wide gallery images (`2026/01/1.png`, `2026/01/2-1.png`), the address line, the five developmental domains, two program cards, reviews heading, and a WELS ministry paragraph with a link to wels.net.
+
+## Cutover redirect map for victorypreschool.org
+
+When the old domain points at the new section, these 301s keep old links and search results working. Paths are relative to the preschool domain unless noted.
+
+| Old path                    | Redirect to                                                                |
+| --------------------------- | -------------------------------------------------------------------------- |
+| `/`                         | `/preschool/`                                                              |
+| `/3-year-old-preschool/`    | `/preschool/3s/`                                                           |
+| `/4yearoldpreschool/`       | `/preschool/vpk/`                                                          |
+| `/wee-learn/`               | `/preschool/curriculum/`                                                   |
+| `/leadership/`              | `/preschool/team/`                                                         |
+| `/request-a-tour/`          | `/preschool/tour/`                                                         |
+| `/teaching/`                | `/preschool/tuition/`                                                      |
+| `/calendar`                 | `/preschool/calendar/`                                                     |
+| `/calendar-2020-2021/`      | `/preschool/calendar/`                                                     |
+| `/family-resources/`        | `/preschool/family-resources/`                                             |
+| `/parenting-resources/`     | `/preschool/family-resources/`                                             |
+| `/media/`                   | `/preschool/handbook/`                                                     |
+| `/parentcorner/newsletter/` | `/preschool/newsletter/`                                                   |
+| `/newsletter/`              | `/preschool/newsletter/`                                                   |
+| `/testimonials/`            | `/preschool/reviews/`                                                      |
+| `/contact-us/`              | `/preschool/contact/`                                                      |
+| `/mornings-with-mommy/`     | `/mwm/`                                                                    |
+| `/what-we-believe/`         | `/beliefs/`                                                                |
+| `/pay-fees-online/`         | `/preschool/tuition/`                                                      |
+| `/explore/`                 | `/preschool/`                                                              |
+| `/tithe/`                   | `https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218` |
+| `/footer-example/`          | `/preschool/`                                                              |
+| `/sermons/*`                | `/sermons/`                                                                |
+
+Do not create these redirects in the church app until the preschool domain is actually attached; on the church domain they would shadow nothing.
+
+## Additional local assets (second pass)
+
+- `/assets/preschool/program-3s.png` — homepage 2/3-year-old card image, 940x788
+- `/assets/preschool/program-vpk.png` — homepage VPK card image, 940x788
+- `/assets/preschool/gallery-1.png`, `gallery-2.png` — wide homepage gallery images, 950x323
+- `/assets/preschool/vpk-classroom.jpg` — VPK classroom photo, 300x225

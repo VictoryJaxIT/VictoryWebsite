@@ -89,7 +89,8 @@ export const pageHeroes: Record<string, { title: string; image?: string }> = {
   },
   "/preschool/vpk/": {
     title: "VPK for 4-Year-Olds",
-    image: "/assets/victory/12525435d9aa-2024.03-Silverleaf-Egg-Hunt-1152x1536.jpg",
+    image:
+      "/assets/victory/12525435d9aa-2024.03-Silverleaf-Egg-Hunt-1152x1536.jpg",
   },
   "/preschool/curriculum/": {
     title: "Curriculum",
@@ -122,6 +123,10 @@ export const pageHeroes: Record<string, { title: string; image?: string }> = {
   "/preschool/newsletter/": {
     title: "Newsletter",
     image: "/assets/victory/8c1b626ab251-2024-MG_9830-scaled.jpg",
+  },
+  "/preschool/reviews/": {
+    title: "Parent Reviews",
+    image: "/assets/victory/ec293dd4e41f-victory-sign-outside-day.jpeg",
   },
   "/preschool/contact/": {
     title: "Contact Victory Preschool",
