@@ -12,7 +12,7 @@ export const navigation = [
       { label: "Starting Point", href: "/starting-point/" },
       { label: "Groups and Classes", href: "/connect/" },
       { label: "Bible Studies", href: "/study/" },
-      { label: "Victory Preschool", href: "https://victorypreschool.org/" },
+      { label: "Victory Preschool", href: "/preschool/" },
       { label: "Mornings with Mommy", href: "/mwm/" },
       { label: "Youth Group", href: "/youth/" },
       { label: "Online Worship", href: "/worship/" },
