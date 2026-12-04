@@ -37,6 +37,17 @@
   min-height: 675px;
   background-color: transparent;
 }
+/* Single-post heroes receive their image from a per-request inline source rule;
+   scope that image per route instead of the shared single-post template key. */
+.route-abc-2026 > .b-p7226-0fc2517 {
+  background-image: url("/assets/victory/b3c6e515ec07-WM-ABC-QuestionsOfChristmas-711x400-1.avif");
+}
+.route-litter-pickup-nov-2026 > .b-p7226-0fc2517 {
+  background-image: url("/assets/victory/b9bbc0ec8613-signal-2025-04-29-143010.jpeg");
+}
+.route-the-beginning-of-the-end-worship-series > .b-p7226-0fc2517 {
+  background-image: url("/assets/victory/1e0292ceb236-YrA-SAP4-BeginningOfTheEnd-English-TitleSlide-16x9-1.avif");
+}
 @media (max-width: 767px) {
   /* Allow the worship actions and preschool contact card to fit narrow screens. */
   .b-p5766-4739efa {

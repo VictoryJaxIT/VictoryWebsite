@@ -36268,5 +36268,1660 @@
       }
     ],
     "status": "MIGRATED"
+  },
+  {
+    "url": "https://victorylutheran.org/abc-2026/",
+    "route": "/abc-2026/",
+    "title": "Questions of Christmas: Advent by Candlelight 2026",
+    "description": "In a chaotic, noisy world, how can we find our way to the Savior? Praise be to God that he shows us the way to join him in a relationship, full of grace and love—through Jesus.",
+    "blocks": [
+      {
+        "key": "p7226-0fc2517",
+        "anchor": "hero",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-07cf0db",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "section",
+            "boxed": false,
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "p7226-2d6caa7",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-7106333",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "content",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t\t"
+              },
+              {
+                "type": "rich",
+                "tag": "div",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "\n\t\t\t\t"
+                  },
+                  {
+                    "type": "rich",
+                    "tag": "div",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "\n\t\t\t\t\t"
+                      },
+                      {
+                        "type": "rich",
+                        "tag": "div",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "\n\t\t"
+                          },
+                          {
+                            "type": "rich",
+                            "tag": "div",
+                            "children": [
+                              {
+                                "type": "text",
+                                "text": "\n\t\t"
+                              },
+                              {
+                                "type": "rich",
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "h2",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "Questions of Christmas: Advent by Candlelight 2026"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "p",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "This Advent season, join Victory for an opportunity to meditate on the things of God. As Mary wonders how she could possibly become pregnant, we wonder, “How can it be?” that God would actually send his Son to purchase our salvation? We wonder, “What is Jesus’ family ancestry?” This tiny but essential thread of Jesus’ bloodline reminds us that we are now part of his family because of who he is and what he did. Like the shepherds and wisemen, we wonder “Where will we find him?” In a chaotic, noisy world, how can we find our way to the Savior? Praise be to God that he shows us the way to join him in a relationship, full of grace and love—through Jesus."
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\t\t\t\t\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "ul",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t\t"
+                                              },
+                                              {
+                                                "type": "rich",
+                                                "tag": "li",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\n\t\t\t\t\t\t\t"
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\t\t\t\t\t\t"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "time",
+                                                        "children": [
+                                                          {
+                                                            "type": "text",
+                                                            "text": "Sunday, December 6"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t\t\t"
+                                              },
+                                              {
+                                                "type": "rich",
+                                                "tag": "li",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\n\t\t\t\t\t\t\t"
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\t\t\t\t\t\t"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "time",
+                                                        "children": [
+                                                          {
+                                                            "type": "text",
+                                                            "text": "3:00"
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "–"
+                                                      },
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "time",
+                                                        "children": [
+                                                          {
+                                                            "type": "text",
+                                                            "text": "5:00 PM"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t\t\t"
+                                              },
+                                              {
+                                                "type": "rich",
+                                                "tag": "li",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\n\t\t\t\t\t\t\t"
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\t\t\t\t\t\t"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "This event is led by and intended for women and girls of all ages."
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "p",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "Come for food, fellowship, and a refreshing reminder of who Jesus is and why he came that first Christmas morning!"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\t\t\t\t\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "\n\t\t\t\t\t"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n\t\t\t\t"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n\t\t\t\t"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "p7226-627ae1b3",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-45e19605",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "heading",
+            "tag": "h2",
+            "children": [
+              {
+                "type": "text",
+                "text": "Contact Us"
+              }
+            ]
+          },
+          {
+            "key": "p7226-76f4470",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "button",
+            "href": "/contact/",
+            "text": "Contact Us"
+          },
+          {
+            "key": "p7226-4e28c5aa",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "content",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t\t\t\t"
+              },
+              {
+                "type": "rich",
+                "tag": "p",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Please don’t hesitate to reach out to us through our contact page to learn more about us and how we can serve you!​"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "\t\t\t\t\t\t\t\t"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "MIGRATED"
+  },
+  {
+    "url": "https://victorylutheran.org/litter-pickup-nov-2026/",
+    "route": "/litter-pickup-nov-2026/",
+    "title": "St. Johns County Litter Pickup—November 2026",
+    "description": "Victory Lutheran Church invites you, your family, and your friends to join us for our St. Johns Adopt-a-Road litter pickup!",
+    "blocks": [
+      {
+        "key": "p7226-0fc2517",
+        "anchor": "hero",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-07cf0db",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "section",
+            "boxed": false,
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "p7226-2d6caa7",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-7106333",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "content",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t\t"
+              },
+              {
+                "type": "rich",
+                "tag": "div",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "\n\t\t\t\t"
+                  },
+                  {
+                    "type": "rich",
+                    "tag": "div",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "\n\t\t\t\t\t"
+                      },
+                      {
+                        "type": "rich",
+                        "tag": "div",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "\n\t\t"
+                          },
+                          {
+                            "type": "rich",
+                            "tag": "div",
+                            "children": [
+                              {
+                                "type": "text",
+                                "text": "\n\t\t"
+                              },
+                              {
+                                "type": "rich",
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "h2",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "St. Johns County Litter Pickup—November 2026"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "p",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "Victory Lutheran Church is sponsoring a St. Johns Adopt-a-Road litter pickup, and we’d love for you to join us! Bring your family, friends, and neighbors as we work together to help keep our community beautiful and honor the spirit of service."
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\t\t\t\t\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "ul",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t\t"
+                                              },
+                                              {
+                                                "type": "rich",
+                                                "tag": "li",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\n\t\t\t\t\t\t\t"
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\t\t\t\t\t\t"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "time",
+                                                        "children": [
+                                                          {
+                                                            "type": "text",
+                                                            "text": "Saturday, November 7"
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "br",
+                                                        "children": []
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "Rain date: "
+                                                      },
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "time",
+                                                        "children": [
+                                                          {
+                                                            "type": "text",
+                                                            "text": "Sunday, November 8"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t\t\t"
+                                              },
+                                              {
+                                                "type": "rich",
+                                                "tag": "li",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\n\t\t\t\t\t\t\t"
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\t\t\t\t\t\t"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "time",
+                                                        "children": [
+                                                          {
+                                                            "type": "text",
+                                                            "text": "2:00 PM"
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t\t\t"
+                                              },
+                                              {
+                                                "type": "rich",
+                                                "tag": "li",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\n\t\t\t\t\t\t\t"
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "\t\t\t\t\t\t"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t\t"
+                                                  },
+                                                  {
+                                                    "type": "rich",
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "type": "text",
+                                                        "text": "Silverleaf Commons Mall parking lot"
+                                                      },
+                                                      {
+                                                        "type": "rich",
+                                                        "tag": "br",
+                                                        "children": []
+                                                      },
+                                                      {
+                                                        "type": "text",
+                                                        "text": "70 Silver Forest Drive, St. Augustine"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "text",
+                                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "text",
+                                                "text": "\n\t\t\t\t\t\t"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "\n\t\t\t\t\t\t\t\t\t"
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "p",
+                                            "children": [
+                                              {
+                                                "type": "rich",
+                                                "tag": "span",
+                                                "children": [
+                                                  {
+                                                    "type": "text",
+                                                    "text": "Volunteers ages 8 and up are welcome! Wear a vibrant, patriotic T-shirt and come ready to make a difference. Community service-hours letters will be available for volunteers."
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "p",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "Let’s show our community what the Victory family is all about—serving, caring, and working together!"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "\t\t\t\t\t\t\t\t"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              },
+                              {
+                                "type": "rich",
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+                                      },
+                                      {
+                                        "type": "image",
+                                        "src": "/assets/victory/d1aaa942d1e2-261107-litter_pickup-poster.avif",
+                                        "alt": "",
+                                        "width": 900,
+                                        "height": 1600
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t"
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "\n\t\t\t\t\t"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n\t\t\t\t"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n\t\t\t\t"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "p7226-627ae1b3",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-45e19605",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "heading",
+            "tag": "h2",
+            "children": [
+              {
+                "type": "text",
+                "text": "Contact Us"
+              }
+            ]
+          },
+          {
+            "key": "p7226-76f4470",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "button",
+            "href": "/contact/",
+            "text": "Contact Us"
+          },
+          {
+            "key": "p7226-4e28c5aa",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "content",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t\t\t\t"
+              },
+              {
+                "type": "rich",
+                "tag": "p",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Please don’t hesitate to reach out to us through our contact page to learn more about us and how we can serve you!​"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "\t\t\t\t\t\t\t\t"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "MIGRATED"
+  },
+  {
+    "url": "https://victorylutheran.org/the-beginning-of-the-end-worship-series/",
+    "route": "/the-beginning-of-the-end-worship-series/",
+    "title": "The Beginning of the End",
+    "description": "Biblical truth is revealed by God rather than discovered by reason alone. While some truths may seem obvious to human judgment, the truths of the Bible are often unexpected.",
+    "blocks": [
+      {
+        "key": "p7226-0fc2517",
+        "anchor": "hero",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-07cf0db",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "section",
+            "boxed": false,
+            "children": []
+          }
+        ]
+      },
+      {
+        "key": "p7226-2d6caa7",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-7106333",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "content",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t\t"
+              },
+              {
+                "type": "rich",
+                "tag": "div",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "\n\t\t\t\t"
+                  },
+                  {
+                    "type": "rich",
+                    "tag": "div",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "\n\t\t\t\t\t"
+                      },
+                      {
+                        "type": "rich",
+                        "tag": "div",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "\n\t\t\t\t"
+                          },
+                          {
+                            "type": "rich",
+                            "tag": "div",
+                            "children": [
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              },
+                              {
+                                "type": "rich",
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "h2",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "The Beginning of the End"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\t\t\t\t"
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "\n\t\t\t\t"
+                          },
+                          {
+                            "type": "rich",
+                            "tag": "div",
+                            "children": [
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              },
+                              {
+                                "type": "rich",
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "type": "text",
+                                    "text": "\n\t\t\t\t\t\t\t\t\t"
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "p",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "The cartoon character holds a sign saying, “The End Is Near.” For Christians, this is not a message of fear. "
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Instead, it is a message of watchful hope. Scripture teaches that the End Times began with Christ’s first "
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "coming, especially his death and resurrection. Christ will come again on judgment day. Now we live in "
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "that in-between time, when salvation has been won, but full glory is still to come. It’s the beginning of "
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "the end."
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "p",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "Jesus himself makes clear that no one knows the day or hour of his return. This uncertainty is not meant "
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "to trouble us, but to keep us spiritually awake. Each day becomes an opportunity to live in repentance "
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "and faith, turning from sin and trusting fully in Christ’s finished work for us."
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "p",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "Our preparation for the end is not about trying to predict signs or earn God’s favor. Instead, it is about "
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "remaining rooted in Jesus: hearing the Word, receiving the sacraments, and trusting the promises of "
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "forgiveness. These are God’s ways of keeping us ready."
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "p",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "“The Beginning of the End” reminds us that history is moving toward our own death and toward Christ’s "
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "return. For believers, that end is truly a beginning."
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "p",
+                                    "children": [
+                                      {
+                                        "type": "text",
+                                        "text": "Our worship follows this pattern:"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "rich",
+                                    "tag": "ul",
+                                    "children": [
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Nineteenth Sunday after Pentecost (Oct. 4) – It’s Time to Speak Truth to Power"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "Twentieth Sunday after Pentecost (Oct. 11) – "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Invite the Unworthy"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Twenty-First Sunday after Pentecost (Oct. 18) – "
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Give to God What Is God’s"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Twenty-Second Sunday after Pentecost (Oct. 25) – "
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Stay Steadfast"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Twenty-Third Sunday after Pentecost (Nov. 1) – "
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Focus on the Future"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Twenty-Fourth Sunday after Pentecost (Nov. 8) – "
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Watch for the Final Events"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Twenty-Fifth Sunday after Pentecost (Nov. 15) – "
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Put Your Affairs in Order"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "rich",
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "text": "Last Sunday of the Church Year (Nov. 22) – "
+                                          },
+                                          {
+                                            "type": "rich",
+                                            "tag": "span",
+                                            "children": [
+                                              {
+                                                "type": "text",
+                                                "text": "It’s Time to "
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "text",
+                                            "text": "Hope for the Best"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "\t\t\t\t\t\t\t\t"
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "text",
+                                "text": "\n\t\t\t\t"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "\n\t\t\t\t\t"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n\t\t\t\t"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n\t\t\t\t"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "p7226-627ae1b3",
+        "hiddenDesktop": false,
+        "hiddenTablet": false,
+        "hiddenMobile": false,
+        "type": "section",
+        "boxed": true,
+        "children": [
+          {
+            "key": "p7226-45e19605",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "heading",
+            "tag": "h2",
+            "children": [
+              {
+                "type": "text",
+                "text": "Contact Us"
+              }
+            ]
+          },
+          {
+            "key": "p7226-76f4470",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "button",
+            "href": "/contact/",
+            "text": "Contact Us"
+          },
+          {
+            "key": "p7226-4e28c5aa",
+            "hiddenDesktop": false,
+            "hiddenTablet": false,
+            "hiddenMobile": false,
+            "type": "content",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n\t\t\t\t\t\t\t\t\t"
+              },
+              {
+                "type": "rich",
+                "tag": "p",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Please don’t hesitate to reach out to us through our contact page to learn more about us and how we can serve you!​"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "\t\t\t\t\t\t\t\t"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "MIGRATED"
   }
 ]

@@ -1,11 +1,12 @@
 {
-  "discoveredUrls": 48,
-  "routes": 47,
-  "canonicalPages": 45,
-  "migrated": 43,
+  "discoveredUrls": 51,
+  "routes": 50,
+  "canonicalPages": 48,
+  "migrated": 46,
   "partial": 3,
   "manualReview": 1,
   "failedRequests": 9,
   "uniqueMissingResources": 2,
-  "capturedAt": "2026-09-28T12:36:41.886Z"
+  "capturedAt": "2026-09-28T12:36:41.886Z",
+  "supplementalCapturedAt": "2026-12-03T00:00:00.000Z"
 }

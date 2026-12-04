@@ -2,6 +2,8 @@
 
 Captured 2026-09-28T12:36:41.886Z. Scope: public HTML linked from the homepage and six sitemap indexes, recursively following same-domain anchors and document-level next/previous pagination. No private/admin endpoint discovery or authentication. Public author archives are visitor pages, not admin endpoints.
 
+Three posts published after this crawl were appended on 2026-12-03: `/abc-2026/`, `/litter-pickup-nov-2026/` and `/the-beginning-of-the-end-worship-series/`. The counts below describe the original snapshot; the committed route count is now 50.
+
 48 HTML URL spellings; 47 distinct local paths; 45 distinct final production paths after redirects. The slashless sermons URL is grouped with /sermons/. /podcast/ and /podcasts/victory-lutheran-church-sermons/ are retained as public aliases.
 
 | Status | Local routes |
