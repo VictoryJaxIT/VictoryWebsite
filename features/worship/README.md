@@ -10,6 +10,8 @@ This feature owns the following pages and their composition. Each page has its o
 - [WorshipSeriesLivingFreeInJesusPage](pages/WorshipSeriesLivingFreeInJesusPage/WorshipSeriesLivingFreeInJesusPage.tsx): `/worship-series-living-free-in-jesus/`
 - [HolyWeekWorshipPage](pages/HolyWeekWorshipPage/HolyWeekWorshipPage.tsx): `/holy-week-worship/`
 - [WorshipSeriesWhatMakesChristiansDifferentPage](pages/WorshipSeriesWhatMakesChristiansDifferentPage/WorshipSeriesWhatMakesChristiansDifferentPage.tsx): `/worship-series-what-makes-christians-different/`
+- [Abc2026Page](pages/Abc2026Page/Abc2026Page.tsx): `/abc-2026/`
+- [TheBeginningOfTheEndWorshipSeriesPage](pages/TheBeginningOfTheEndWorshipSeriesPage/TheBeginningOfTheEndWorshipSeriesPage.tsx): `/the-beginning-of-the-end-worship-series/`
 - [PodcastPage](pages/PodcastPage/PodcastPage.tsx): `/podcast/`
 - [PodcastContinueToConfessJesusAsLordSermonPage](pages/PodcastContinueToConfessJesusAsLordSermonPage/PodcastContinueToConfessJesusAsLordSermonPage.tsx): `/podcast/continue-to-confess-jesus-as-lord-sermon/`
 - [PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage](pages/PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage/PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage.tsx): `/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/`

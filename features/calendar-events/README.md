@@ -8,6 +8,7 @@ This feature owns the following pages and their composition. Each page has its o
 - [VictoryGolfTournament2026Page](pages/VictoryGolfTournament2026Page/VictoryGolfTournament2026Page.tsx): `/victory-golf-tournament-2026/`
 - [Vbs2026Page](pages/Vbs2026Page/Vbs2026Page.tsx): `/vbs-2026/`
 - [VictoryBeachCleanupPage](pages/VictoryBeachCleanupPage/VictoryBeachCleanupPage.tsx): `/victory-beach-cleanup/`
+- [LitterPickupNov2026Page](pages/LitterPickupNov2026Page/LitterPickupNov2026Page.tsx): `/litter-pickup-nov-2026/`
 - [CategoryNewsAndEventsPage](pages/CategoryNewsAndEventsPage/CategoryNewsAndEventsPage.tsx): `/category/news-and-events/`
 - [CategoryUncategorizedPage](pages/CategoryUncategorizedPage/CategoryUncategorizedPage.tsx): `/category/uncategorized/`
 - [AuthorAdminPage](pages/AuthorAdminPage/AuthorAdminPage.tsx): `/author/admin/`

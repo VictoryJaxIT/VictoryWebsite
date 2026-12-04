@@ -15,7 +15,7 @@ Status as of 2026-12-03. The church-facing version, with owners and the exact as
 | B-5 | Giving is a ShareFaith-hosted form | 🔴 Blocking | Confirm it survives hosting cancellation or supply a replacement |
 | B-6 | Staff editing: Free plan has one Netlify seat and the pilot stores edits in localStorage | 🔴 Blocking (staff editing) | Site launch is unaffected; staff publishing needs a paid seat or a CMS decision |
 | B-7 | Ownership of Google calendars/forms, SignupGenius and MinistryForms is unverified | 🟡 Confirm | Must not depend on a personal account |
-| B-8 | Three live post URLs have no route | 🟡 Confirm | Redirect or retire `/abc-2026/`, `/litter-pickup-nov-2026/`, `/the-beginning-of-the-end-worship-series/` |
+| B-8 | Three live post URLs had no route | 🟢 Resolved | Captured and routed on 2026-12-03: `/abc-2026/`, `/litter-pickup-nov-2026/`, `/the-beginning-of-the-end-worship-series/` |
 | B-9 | 337 MB of sermon MP3s are served from the site | 🟡 Confirm | Netlify Free includes 100 GB/month; monitor or move audio to the podcast host |
 | B-10 | Preschool facts need director sign-off | 🟡 Confirm | Tuition, hours, contact details, staff, calendar year, tour form owner |
 | B-11 | Preschool imagery includes children | 🟡 Confirm | Release coverage must be confirmed before publication |
@@ -23,7 +23,7 @@ Status as of 2026-12-03. The church-facing version, with owners and the exact as
 | B-13 | Contact is mailto/tel only | 🟢 Optional | A real form needs a delivery service and spam handling |
 | B-14 | No analytics or consent tooling installed | 🟢 Optional | Requires a property and a consent decision |
 
-Our-side follow-ups: upgrade Next 16.4.2 to 16.5.0 (security advisory), add `robots.ts`/`sitemap.ts`/`metadataBase`, commit `netlify.toml`, add redirects once B-8 is decided, and run the browser regression suite over the preschool routes.
+Our-side follow-ups: upgrade Next 16.4.2 to 16.5.0 (security advisory), add `robots.ts`/`sitemap.ts`/`metadataBase`, commit `netlify.toml`, add legacy redirects once the domain cutover is scheduled, and run the browser regression suite over the preschool routes.
 
 
 ## Confirmed missing public resources
