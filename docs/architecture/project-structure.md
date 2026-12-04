@@ -15,16 +15,18 @@ features/                         Page composition organized by navigation secti
   about/
   home/
   resources/
+  preschool/                      Church-styled preschool section
 components/                       Cross-feature reusable UI
   content/
-    CallToAction/
-    EditorialNode/                Semantic content and integration renderer
-    ContentSection/
-    Hero/
-    EditorialContent/
-    EditorialPage/                Shared modern page frame
-    PageHeader/
+    CallToAction/                 Shared button link
+    ContentNode/                  Captured node renderer
+    ContentSection/               Captured section frame
+    Hero/                         Captured hero block
+    MigratedPage/                 Church page frame
+    PageContent/                  Captured node list
+    PageHeader/                   Fallback heading for captured pages
   layout/
+    AnnouncementBanner/           Disabled until content is confirmed
     Footer/
     Header/
     StickyHeader/
@@ -42,9 +44,11 @@ types/content.ts                  Shared TypeScript content contracts
 styles/
   index.css                       Explicit stylesheet import order
   globals.css                     Reset, shared tokens and base typography
-  tailwind.css                    Prefixed utilities and shared theme
+  baseline.css                    Hand-authored fixes on top of the captured layout
+  preschool.css                   Preschool section presentation
   generated/                      Imported reference layout and font declarations
 public/assets/victory/            Captured local visitor-facing assets
+public/assets/preschool/          Preschool photos and PDFs
 tools/site-mirror/
   mirror.mts                      Public-only, rate-limited mirror entry point
   migration/                      Snapshot extraction and inventory generation
@@ -53,12 +57,13 @@ tools/site-mirror/
 docs/
   architecture/                   Component model and project conventions
   migration/                      Inventory, issues and validation evidence
+  preschool/                      Preschool source dispositions and cutover map
 mirror/                           Ignored raw reference captures
 ```
 
 Each component directory has `ComponentName.tsx` and `index.ts`, plus colocated CSS only when it is clearer for specialized behavior. Components do not share implementation files. Imports use the component's folder path. Static configuration is separate from rendering and browser behavior.
 
-Public layouts use TSX/Tailwind with page-owned config/content.ts for articles and informational pages. Shared EditorialPage, EditorialContent and EditorialNode components replace the legacy renderer. The cascade is globals, Tailwind and local fonts. Captured layout CSS is no longer shipped or regenerated. Global CSS retains tokens, resets and accessibility defaults; the homepage CSS Module retains coordinated fade timing.
+Church pages render the captured content tree and generated reference layout CSS, so their markup and class names are intentionally not hand-written. The preschool section is hand-authored TSX that reuses the church tokens. Tailwind remains installed for the homepage slideshow utilities and the staff editor preview only. Global CSS retains tokens, resets and accessibility defaults; the homepage CSS Module retains coordinated fade timing.
 
 The captured content is deliberately static for this baseline. Application code reads it through `lib/content`, keeping routes and shell components independent from the storage layout. No CMS, database or account system is introduced. A future content-layer change can replace these server-only accessors without moving every component.
 
@@ -71,7 +76,7 @@ The captured content is deliberately static for this baseline. Application code 
 5. Run `npm run lint`, `npm run build` and the relevant validation commands. Do not submit real forms or donations as tests.
 6. Keep production content fidelity distinct from future redesigns or backend work. Consult the issue register before domain cutover.
 
-No development branches were created or changed for this task; the baseline remains on `main`.
+Production tracks `main`; ongoing work happens on the `Development` branch and its Netlify site. Both branches render the church replica.
 
 ## Navigation-section ownership
 

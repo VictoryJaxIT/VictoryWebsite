@@ -2,27 +2,28 @@
 
 ## Current design standard
 
-The initial public mirror remains in `mirror/` for reference. The public application now uses the approved modern layout: shared photo heroes, alternating white/pale-blue sections, Petrona headings, Raleway body text, compact gold primary/blue secondary actions and rounded local imagery. No WordPress runtime or captured layout stylesheet is shipped.
+The public church pages are a faithful replica of <https://victorylutheran.org/>. They render the captured content tree with `MigratedPage` / `PageContent` / `ContentNode` and the generated stylesheet `styles/generated/reference-layout.css`, adapted by `styles/baseline.css`. The homepage replaces only the captured hero with `HeroSlideshow`; the rest of the homepage body is the captured markup. The announcement banner is disabled in `config/announcement.ts`.
+
+The `/preschool/` section lives inside the same site and uses the same visual vocabulary — church palette, Petrona headings, Raleway body, 1140px page width, the `.page-header` banner treatment and the `.button` style — without the captured `b-p*` node classes. It is hand-authored.
 
 ## Ownership
 
 - Every public route delegates to a named page folder under `features/<feature>/pages/<PageName>/`.
-- Home, Start Here, Next Steps, Worship Online and the principal Connect & Grow pages have dedicated section components in their own folders.
-- Contact Us has dedicated ContactOverview and StaffContacts sections with public contact data in its own config folder.
-- Informational pages, staff profiles, event articles, sermon episodes and archives use `components/content/EditorialPage`. Their section order and semantic copy live beside each page in `config/content.ts`.
-- `EditorialContent` renders node lists; `EditorialNode` owns rich text, local images, FAQ disclosures, provider embeds, calendar variants, documents and audio. Each component has its own folder.
+- Church pages read `content/generated/pages.json` through `lib/content/pages.ts` and render it with `components/content/MigratedPage`.
+- `ContentNode` maps captured blocks to the generated `b-<key>` classes; `PageContent` renders the node list; `Hero` and `ContentSection` handle captured hero and section blocks.
+- `PageHeader` is the fallback heading for captured pages without a hero. `CallToAction` is the shared button link.
+- `components/layout` (Header, Footer, StickyHeader), `components/navigation` and `components/media` are shared chrome for every route, church and preschool.
+- `features/preschool/components` holds the preschool page frame, section, grid, card, split, actions, subnav and contact block. Its presentation lives in `styles/preschool.css`.
 - The three sermon-library aliases share `features/worship/config/sermonLibrary.ts` to avoid content drift.
-- `PageHero`, `SectionHeading`, `SectionFrame`, `SectionPhoto`, `ActionLink` and `ActionGroup` define shared spacing, typography, framing and actions. Hero image choices live in `config/pageHeroes.ts`.
-- Header/navigation/mobile navigation and Footer remain shared layout components. The homepage retains its five-slide hero.
 
 ## Styling
 
-Use `tw:` Tailwind utilities directly in TSX. No page-specific stylesheet is needed for the modernized pages. Remaining global CSS is limited to resets, design tokens, local font faces, accessibility and the homepage slideshow transition. The obsolete generated reference stylesheet and renderer have been removed. Do not recreate captured `b-p*` selectors.
+- Church pages: keep the captured class names and the generated reference stylesheet. Put hand-authored visual corrections in `styles/baseline.css`, not in new design components.
+- Preschool pages: use the components in `features/preschool/components` and the classes in `styles/preschool.css`. Do not add `tw:` utilities or page-specific stylesheets.
+- Chrome components keep colocated CSS imported by `styles/index.css`, in its documented cascade order.
+- Tailwind remains installed for the homepage slideshow utilities and the staff editor preview. It is not the default for public pages.
+- CSS Modules are reserved for animations such as the homepage hero crossfade.
 
-## Content and integrations
+`migrate:extract` regenerates the captured content snapshot, local assets, fonts and `reference-layout.css` from `mirror/`. Do not hand-edit the generated stylesheet; the extraction rules live in `tools/site-mirror/migration/extract.mjs`. No database, authentication, CMS or admin portal is introduced.
 
-The page configs preserve semantic source content, links, files and provider URLs. Duplicate responsive copies of beliefs are consolidated. Empty layout wrappers and repeated large Contact Us panels are replaced by compact contact prompts. Portraits and posters remain uncropped. Calendar uses month view on desktop and agenda on mobile; media players retain playback speed, copy and download controls. External forms remain external and their migration limitations remain documented.
-
-`migrate:extract` updates the reference content snapshot, assets and local fonts only. It no longer generates legacy layout CSS or overwrites page configs. Reconcile new captures into page-owned configs deliberately. No database, authentication, CMS or admin portal is introduced.
-
-See `remaining-pages-modernization.json` for the pages moved to the shared editorial layouts. Use `npm run lint`, `npm run build`, `npm run check:organization`, `npm run check:content` and the browser validation scripts after shared changes.
+See `remaining-pages-modernization.json` for historical records of a retired redesign. Use `npm run lint`, `npm run build`, `npm run check:organization`, `npm run check:content` and the browser validation scripts after shared changes.

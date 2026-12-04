@@ -23,9 +23,9 @@ This feature owns the Victory Preschool section, rebuilt from victorypreschool.o
 | Address, phone, email, hours, social links, tour form URL | [config/program.ts](config/program.ts)                      |
 | Staff names, roles, portraits, bios                       | `team` export in [config/program.ts](config/program.ts)     |
 | Section menu labels and order                             | `preschoolRoutes` in [config/program.ts](config/program.ts) |
-| Page hero image                                           | [config/pageHeroes.ts](../../config/pageHeroes.ts)          |
+| Page banner title, eyebrow, intro and image               | The page component's `PreschoolPage` props                  |
 | One page's layout and copy                                | `pages/<PageName>/<PageName>.tsx`                           |
-| Section menu and contact block                            | [components/](components/)                                  |
+| Shared sections, cards, buttons, menu and contact block   | [components/](components/) and `styles/preschool.css`       |
 
 Shared facts belong in `config/program.ts`; do not copy phone numbers or addresses into individual pages. Source copy and the mapping from the old preschool URLs are recorded in [docs/preschool/source-content.md](../../docs/preschool/source-content.md), and the last validation run is recorded in [docs/validation/preschool/](../../docs/validation/preschool/README.md).
 
@@ -40,4 +40,11 @@ Shared facts belong in `config/program.ts`; do not copy phone numbers or address
 
 ## Editing rules
 
-Use `tw:` Tailwind utilities directly in TSX. Alternate `SectionFrame` tones, keep one `PageHero` plus `PreschoolSubnav` at the top of every page, and reuse `components/content` primitives for sections and actions. Do not add page-specific CSS files.
+The section must look like part of victorylutheran.org, not like a separate template. Every page starts with `PreschoolPage`, which renders the church-style banner, the section subnav, the page body and the shared contact block. Build the body from `PreschoolSection`, `PreschoolGrid`, `PreschoolCard`, `PreschoolSplit` and `PreschoolActions`; see [components/README.md](components/README.md).
+
+- Do not use `tw:` Tailwind utilities or add page-specific stylesheets. Shared presentation lives in `styles/preschool.css`.
+- Alternate white and gray section tones (`tone="gray"`); use `tone="blue"` sparingly.
+- Buttons come from `@/components/content/CallToAction`, which renders the church `.button` style.
+- Import facts and image paths from `config/program.ts`; never retype contact details.
+- Keep photos and PDFs local under `public/assets/preschool/`. Do not link to victorypreschool.org for content.
+- Check changes at desktop and 390px mobile widths; the section has no horizontal overflow at either size.

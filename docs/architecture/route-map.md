@@ -51,3 +51,23 @@ Next.js route groups organize code without changing URLs. These route files and 
 | /podcasts/victory-lutheran-church-sermons/                        | worship         | [PodcastsVictoryLutheranChurchSermonsPage](../../features/worship/pages/PodcastsVictoryLutheranChurchSermonsPage/PodcastsVictoryLutheranChurchSermonsPage.tsx)                                                 | [page.tsx](<../../app/(worship)/podcasts/victory-lutheran-church-sermons/page.tsx>)                        |
 | /author/admin/                                                    | calendar-events | [AuthorAdminPage](../../features/calendar-events/pages/AuthorAdminPage/AuthorAdminPage.tsx)                                                                                                                    | [page.tsx](<../../app/(calendar-events)/author/admin/page.tsx>)                                            |
 | /author/admin/page/2/                                             | calendar-events | [AuthorArchivePageTwo](../../features/calendar-events/pages/AuthorArchivePageTwo/AuthorArchivePageTwo.tsx)                                                                                                     | [page.tsx](<../../app/(calendar-events)/author/admin/page/2/page.tsx>)                                     |
+
+## Preschool routes
+
+The preschool section is hand-authored rather than captured. Every route lives under `app/(preschool)/preschool/<route>/page.tsx` and delegates to a page folder in `features/preschool/pages/`. See [the preschool feature README](../../features/preschool/README.md) for the full list and editing rules.
+
+| URL                          | Page component                                                                                                               |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| /preschool/                  | [PreschoolHomePage](../../features/preschool/pages/PreschoolHomePage/PreschoolHomePage.tsx)                                  |
+| /preschool/3s/               | [Preschool3sPage](../../features/preschool/pages/Preschool3sPage/Preschool3sPage.tsx)                                        |
+| /preschool/vpk/              | [PreschoolVpkPage](../../features/preschool/pages/PreschoolVpkPage/PreschoolVpkPage.tsx)                                     |
+| /preschool/curriculum/       | [PreschoolCurriculumPage](../../features/preschool/pages/PreschoolCurriculumPage/PreschoolCurriculumPage.tsx)                |
+| /preschool/tuition/          | [PreschoolTuitionPage](../../features/preschool/pages/PreschoolTuitionPage/PreschoolTuitionPage.tsx)                         |
+| /preschool/team/             | [PreschoolTeamPage](../../features/preschool/pages/PreschoolTeamPage/PreschoolTeamPage.tsx)                                  |
+| /preschool/tour/             | [PreschoolTourPage](../../features/preschool/pages/PreschoolTourPage/PreschoolTourPage.tsx)                                  |
+| /preschool/calendar/         | [PreschoolCalendarPage](../../features/preschool/pages/PreschoolCalendarPage/PreschoolCalendarPage.tsx)                      |
+| /preschool/family-resources/ | [PreschoolFamilyResourcesPage](../../features/preschool/pages/PreschoolFamilyResourcesPage/PreschoolFamilyResourcesPage.tsx) |
+| /preschool/handbook/         | [PreschoolHandbookPage](../../features/preschool/pages/PreschoolHandbookPage/PreschoolHandbookPage.tsx)                      |
+| /preschool/newsletter/       | [PreschoolNewsletterPage](../../features/preschool/pages/PreschoolNewsletterPage/PreschoolNewsletterPage.tsx)                |
+| /preschool/reviews/          | [PreschoolReviewsPage](../../features/preschool/pages/PreschoolReviewsPage/PreschoolReviewsPage.tsx)                         |
+| /preschool/contact/          | [PreschoolContactPage](../../features/preschool/pages/PreschoolContactPage/PreschoolContactPage.tsx)                         |

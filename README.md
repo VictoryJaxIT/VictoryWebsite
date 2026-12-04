@@ -10,19 +10,18 @@ Navigation sections own their page components under [features/](features/README.
 
 Before launch, review the [dependency and integration audit](docs/architecture/dependencies-and-integrations.md) for API requirements, provider ownership, registration/podcast gaps and dependency security findings. The current baseline requires no API keys.
 
-## Styling conventions: Tailwind going forward
+## Styling conventions: match the production site
 
-Keep Tailwind and its PostCSS integration as development dependencies. **Tailwind utilities in JSX are the default for new or substantially updated components**, including layout, spacing, typography, colors and responsive behavior. This keeps everyday presentation visible alongside the component structure.
+The public church pages are a faithful replica of <https://victorylutheran.org/>. They render the captured content tree through `MigratedPage` / `PageContent` / `ContentNode` and the generated stylesheet `styles/generated/reference-layout.css`, with hand-authored fixes in `styles/baseline.css`. **Do not restyle church pages with a new design system**: keep their class names, widths and palette, and put visual corrections in `styles/baseline.css` or the owning component's CSS.
 
-- Every component still owns its own folder. Tailwind does not change the project's feature/component organization, and a separate CSS file is optional.
-- Use colocated CSS Modules for complex animations, specialized selectors, or styling that is clearer in CSS. Avoid defining the same property in both utilities and a CSS Module on the same element.
-- Keep fonts, global resets and accessibility defaults shared. Captured migration layout CSS is no longer shipped; use the shared TSX/Tailwind components for public layouts.
-- Reuse the shared colors, fonts and spacing conventions. Existing design tokens live in `styles/globals.css`; connect Tailwind theme values to those shared tokens rather than maintaining a second, conflicting palette.
-- Check affected pages at desktop and mobile sizes when changing styling, especially where utilities meet existing unlayered migration CSS.
+- The `/preschool/` section is part of the same site and uses the same church palette, typography, 1140px page width and `.button` treatment. Its shared components live in `features/preschool/components/` and its single style layer is `styles/preschool.css`. Do not use `tw:` utilities there.
+- Reusable chrome (header, footer, navigation, responsive images, media player, `CallToAction`, `ContentSection`, `PageHeader`) keeps colocated CSS imported by `styles/index.css`.
+- Tailwind remains installed and imported for the homepage slideshow utilities and the staff editor preview only. It is not the default for new public pages.
+- Use CSS Modules for complex animations, such as the homepage hero crossfade.
+- Keep fonts, global resets and accessibility defaults shared in `styles/globals.css`.
+- Check affected pages at desktop and mobile sizes; both the church replica and the preschool section are audited at 1440px and 390px.
 
-**Current setup:** Tailwind is active through `styles/tailwind.css`, imported last by `styles/index.css`. Use prefixed utilities such as `tw:flex`, `tw:md:grid-cols-2`, and `tw:bg-victory-gold`. The theme reuses existing color and width tokens. Preflight is intentionally omitted to preserve the migrated pages. Utilities are unlayered so they can override the existing unlayered base rules through normal specificity; the `tw:` prefix avoids legacy class-name collisions. The homepage body uses Tailwind; the hero retains CSS Modules for its crossfade and specialized layout.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md#where-code-belongs) for folder conventions. PostCSS remains part of the CSS build tooling; it is not an alternative to colocated CSS or Tailwind.
+See [CONTRIBUTING.md](CONTRIBUTING.md#where-code-belongs) for folder conventions. PostCSS remains part of the CSS build tooling.
 
 ## Developer setup: first time
 
@@ -331,17 +330,19 @@ With the site running, `npm run check:browser` uses installed Microsoft Edge for
 
 This baseline preserves public content; it is not a production deployment. Resolve the documented legacy form fallbacks and podcast feed continuity before switching the live domain. The baseline was assembled on `main`; ongoing development takes place on each developer's own branch and reaches `main` through reviewed pull requests.
 
-### Site-wide Tailwind migration status
+### Design and rendering status
 
-Shared buttons, sections, accordions, tables, embeds, calendars, documents and media controls use Tailwind in TSX. The legacy renderer and generated reference layout CSS have been removed. EditorialPage owns page framing, EditorialContent owns lists, and EditorialNode owns semantic content and integrations. Fonts, global resets/accessibility and the coordinated slideshow crossfade remain CSS by design.
+Church pages render the captured markup and the generated reference stylesheet, so the public site matches <https://victorylutheran.org/>. Only the homepage hero is replaced: `HeroSlideshow` sits above the captured body. The announcement banner is disabled in `config/announcement.ts`. The regenerate command and the hand-authored adaptation layer are documented in `docs/architecture/component-map.md`.
 
-## Modern public-page editing
+## Public-page editing
 
-All public pages now use the shared TSX/Tailwind design. For a dedicated page, edit its named section folders. For an informational page, article or archive, edit `features/<feature>/pages/<PageName>/config/content.ts`; shared layout lives in `components/content/EditorialPage`, and semantic content/integration behavior in `EditorialNode`. Sermon-library aliases share `features/worship/config/sermonLibrary.ts`.
+Church pages are driven by `content/generated/pages.json` through `getPublicPage()` and `MigratedPage`. For an informational page, article or archive, edit the captured content or add a small page-owned override; do not hand-restyle the captured nodes. Sermon-library aliases share `features/worship/config/sermonLibrary.ts`.
 
-The mirror remains historical reference. `npm run migrate:extract` refreshes reference data/assets/fonts, not hand-authored page content or styling. Captured layout CSS is no longer shipped. Review dated events, staff details and legacy external form destinations before production cutover. See `docs/architecture/component-map.md` for the current ownership map.
+The `/preschool/` section is hand-authored from that same visual vocabulary. Edit `features/preschool/pages/<PageName>/` for copy and composition, and `features/preschool/config/program.ts` for hours, tuition, staff and contact facts.
 
-Run `npm run check:modernization` against a production preview on port 3001 (or set `SITE_URL`) to check all 47 routes, images, FAQ keyboard behavior, responsive calendar, audio controls and representative Firefox/WebKit layouts. External provider frames are fixtures; no submissions or meetings are triggered.
+The mirror remains historical reference. `npm run migrate:extract` refreshes reference data/assets/fonts and the generated layout CSS, not hand-authored page content or the preschool section. Review dated events, staff details and legacy external form destinations before production cutover. See `docs/architecture/component-map.md` for the current ownership map.
+
+Run `npm run check:modernization` against a production preview on port 3001 (or set `SITE_URL`) to check all 47 church routes, images, FAQ keyboard behavior, responsive calendar, audio controls and representative Firefox/WebKit layouts. External provider frames are fixtures; no submissions or meetings are triggered.
 
 ## Browser-only slideshow editor pilot
 

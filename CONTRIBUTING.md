@@ -30,9 +30,9 @@ components/<domain>/ExampleCard/
 
 Import through `@/components/<domain>/ExampleCard`. Keep private helpers in the component folder; promote them to a domain folder under `lib/` only when shared. Place future component tests alongside the component. New nested components also get their own folder. Next.js special files retain their required names and locations.
 
-Use Tailwind utilities in JSX by default for new or substantially updated components. Keep CSS Modules for complex animations, specialized selectors, or styles that are clearer separately; a CSS file is not required for every component. Follow the [README styling conventions and setup status](README.md#styling-conventions-tailwind-going-forward), using the active `tw:`-prefixed utilities and shared theme in `styles/tailwind.css`.
+Match the production church design. Church pages render the captured markup and the generated reference layout stylesheet; correct them in `styles/baseline.css` or the owning component's CSS rather than restyling them. Preschool pages use the shared components in `features/preschool/components` plus `styles/preschool.css`, never `tw:` utilities. Keep CSS Modules for complex animations and specialized selectors. Follow the [README styling conventions](README.md#styling-conventions-match-the-production-site).
 
-Shared migration components now use Tailwind in TSX. `styles/index.css` loads global defaults, Tailwind, then captured reference styles so page-specific declarations retain precedence. Keep the captured selector hooks until each page is deliberately migrated. Share design tokens across Tailwind and CSS, and avoid conflicting declarations on the same element. Keep server components as the default and add client boundaries only for browser interaction.
+`styles/index.css` documents the cascade: global defaults, component CSS, generated fonts and reference layout, then `styles/baseline.css` and `styles/preschool.css`. Keep the captured selector hooks intact. Share design tokens from `styles/globals.css` and avoid conflicting declarations on the same element. Tailwind is retained for the homepage slideshow utilities. Keep server components as the default and add client boundaries only for browser interaction.
 
 ## Avoiding overlapping changes
 
