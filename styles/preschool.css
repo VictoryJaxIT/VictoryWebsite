@@ -1,0 +1,226 @@
+/**
+ * @edit-guide
+ * Preschool section banner, page frame and shared block presentation. Uses the church tokens in
+ * styles/globals.css so the preschool pages read as part of victorylutheran.org. Page-level layout
+ * belongs in the page component; do not add page-specific rules here.
+ */
+.preschool-banner {
+  background-color: #526674;
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+  padding: 200px 20px 64px;
+  text-align: center;
+}
+.preschool-banner-inner {
+  width: min(100%, var(--page-width));
+  margin: auto;
+}
+.preschool-banner h1 {
+  color: #fff;
+  margin-bottom: 12px;
+}
+.preschool-eyebrow {
+  color: var(--gold);
+  font-family: Kanit, Montserrat, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+.preschool-intro {
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0 auto;
+  max-width: 760px;
+}
+
+.preschool-subnav {
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+}
+.preschool-subnav ul {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin: auto;
+  overflow-x: auto;
+  padding: 8px 20px;
+  width: min(100%, var(--page-width));
+}
+.preschool-subnav a {
+  align-items: center;
+  border-radius: 999px;
+  color: var(--blue);
+  display: inline-flex;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.preschool-subnav a:hover,
+.preschool-subnav a[aria-current="page"] {
+  background: var(--gray);
+  color: var(--ink);
+}
+
+.preschool-section {
+  padding: 64px 20px;
+}
+.preschool-section--gray {
+  background: var(--gray);
+}
+.preschool-section--blue {
+  background: var(--blue);
+  color: #fff;
+}
+.preschool-section--blue h2,
+.preschool-section--blue h3 {
+  color: #fff;
+}
+.preschool-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: auto;
+  width: min(100%, var(--page-width));
+}
+.preschool-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.preschool-heading h2 {
+  margin: 0;
+}
+.preschool-heading p {
+  margin: 0;
+}
+
+.preschool-grid {
+  display: grid;
+  gap: 24px;
+}
+.preschool-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.preschool-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.preschool-card {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.preschool-card img {
+  display: block;
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+.preschool-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 22px 24px;
+}
+.preschool-card-body h3 {
+  font-size: 24px;
+  margin: 0;
+}
+.preschool-card-body p {
+  margin: 0;
+}
+.preschool-card-body .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.preschool-split {
+  align-items: center;
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1.1fr 0.9fr;
+}
+.preschool-split-media img {
+  border-radius: 12px;
+  display: block;
+  width: 100%;
+}
+.preschool-split--reverse .preschool-split-media {
+  order: 2;
+}
+
+.preschool-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.preschool-contact {
+  background: var(--gray);
+  padding: 64px 20px;
+}
+.preschool-contact-inner {
+  align-items: start;
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1.1fr 0.9fr;
+  margin: auto;
+  width: min(100%, var(--page-width));
+}
+.preschool-contact-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px 26px;
+}
+.preschool-contact-card p {
+  margin-bottom: 10px;
+}
+.preschool-contact-card address {
+  font-style: normal;
+  margin-bottom: 14px;
+}
+
+.preschool-meta {
+  margin: 0;
+}
+.preschool-meta dt {
+  color: var(--ink);
+  font-weight: 700;
+}
+.preschool-meta dd {
+  margin: 0 0 12px;
+}
+
+@media (max-width: 900px) {
+  .preschool-banner {
+    padding: 160px 16px 48px;
+  }
+  .preschool-banner h1 {
+    font-size: 44px;
+  }
+  .preschool-section,
+  .preschool-contact {
+    padding: 48px 16px;
+  }
+  .preschool-grid--2,
+  .preschool-grid--3,
+  .preschool-split,
+  .preschool-contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .preschool-split--reverse .preschool-split-media {
+    order: 0;
+  }
+}

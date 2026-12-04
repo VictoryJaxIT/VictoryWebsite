@@ -1,4 +1,4 @@
-/** @edit-guide /preschool/team/ composition. Staff bios and contact facts live in ../../config/program.ts. */
+﻿/** @edit-guide /preschool/team/ composition. Staff bios and contact facts live in ../../config/program.ts. */
 import { PageHero } from "@/components/content/PageHero";
 import { SectionFrame } from "@/components/content/SectionFrame";
 import { SectionHeading } from "@/components/content/SectionHeading";
@@ -78,7 +78,7 @@ export function PreschoolTeamPage() {
         </div>
       </SectionFrame>
 
-      <PreschoolContact tone="mist" />
+      <PreschoolContact />
     </main>
   );
 }

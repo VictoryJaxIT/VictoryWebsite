@@ -1,4 +1,4 @@
-/** @edit-guide /preschool/calendar/ — school-year calendar image with download link and contact block. */
+﻿/** @edit-guide /preschool/calendar/ â€” school-year calendar image with download link and contact block. */
 import { PageHero } from "@/components/content/PageHero";
 import { SectionFrame } from "@/components/content/SectionFrame";
 import { SectionHeading } from "@/components/content/SectionHeading";
@@ -21,7 +21,7 @@ export function PreschoolCalendarPage() {
       <SectionFrame id="preschool-calendar-intro">
         <SectionHeading
           id="preschool-calendar-intro"
-          eyebrow="2025–2026 School Year"
+          eyebrow="2025â€“2026 School Year"
           title="Your year at a glance."
         >
           The current school-year calendar. Contact the director if you need a
@@ -37,7 +37,7 @@ export function PreschoolCalendarPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={images.calendar}
-              alt="Victory Lutheran Preschool 2025–2026 school calendar"
+              alt="Victory Lutheran Preschool 2025â€“2026 school calendar"
               className="tw:w-full tw:object-contain"
               loading="lazy"
             />
@@ -82,7 +82,7 @@ export function PreschoolCalendarPage() {
         </div>
       </SectionFrame>
 
-      <PreschoolContact tone="white" />
+      <PreschoolContact />
     </main>
   );
 }

@@ -1,4 +1,4 @@
-/** @edit-guide /preschool/handbook/ — handbook PDF document card with prominent open action and contact note. */
+﻿/** @edit-guide /preschool/handbook/ â€” handbook PDF document card with prominent open action and contact note. */
 import { PageHero } from "@/components/content/PageHero";
 import { SectionFrame } from "@/components/content/SectionFrame";
 import { SectionHeading } from "@/components/content/SectionHeading";
@@ -98,7 +98,7 @@ export function PreschoolHandbookPage() {
         />
       </SectionFrame>
 
-      <PreschoolContact tone="white" />
+      <PreschoolContact />
     </main>
   );
 }

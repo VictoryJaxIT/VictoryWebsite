@@ -1,4 +1,4 @@
-/** @edit-guide /preschool/family-resources/ — curated external links for parents in four groups. */
+﻿/** @edit-guide /preschool/family-resources/ â€” curated external links for parents in four groups. */
 import { PageHero } from "@/components/content/PageHero";
 import { SectionFrame } from "@/components/content/SectionFrame";
 import { SectionHeading } from "@/components/content/SectionHeading";
@@ -144,7 +144,7 @@ export function PreschoolFamilyResourcesPage() {
         </div>
       </SectionFrame>
 
-      <PreschoolContact tone="white" />
+      <PreschoolContact />
     </main>
   );
 }

@@ -1,55 +1,54 @@
-/** @edit-guide Shared preschool contact block: address, phone, email and tour action. Contact details live in features/preschool/config/program.ts. */
-import { SectionFrame } from "@/components/content/SectionFrame";
-import { SectionHeading } from "@/components/content/SectionHeading";
-import { ActionGroup } from "@/components/content/ActionGroup";
+/**
+ * @edit-guide
+ * Shared preschool contact block: address, phone, email and actions. Contact details live in
+ * features/preschool/config/program.ts; appearance in styles/preschool.css.
+ */
+import { CallToAction } from "@/components/content/CallToAction";
 import { SiteLink } from "@/components/navigation/SiteLink";
 import { preschool } from "../../config/program";
 
-export function PreschoolContact({ tone = "mist" }: { tone?: "white" | "mist" }) {
+export function PreschoolContact() {
   return (
-    <SectionFrame id="preschool-contact" tone={tone}>
-      <div className="tw:grid tw:gap-8 tw:md:grid-cols-2 tw:md:gap-12">
-        <SectionHeading
-          id="preschool-contact"
-          eyebrow="Visit or Ask a Question"
-          title="Come see our classrooms."
-        >
-          The best way to get to know Victory Preschool is to visit. Request a
-          tour, call the director, or send an email — we would love to meet your
-          family.
-        </SectionHeading>
-        <div className="tw:rounded-[28px] tw:bg-white tw:p-6 tw:md:p-8">
-          <p className="tw:mb-1 tw:font-label tw:text-xs tw:font-semibold tw:tracking-[0.16em] tw:text-victory-blue tw:uppercase">
-            Victory Lutheran Preschool
+    <section id="preschool-contact" className="preschool-contact">
+      <div className="preschool-contact-inner">
+        <div>
+          <p className="preschool-eyebrow">Visit or Ask a Question</p>
+          <h2>Come see our classrooms.</h2>
+          <p>
+            The best way to get to know Victory Preschool is to visit. Request a
+            tour, call the director, or send an email — we would love to meet
+            your family.
           </p>
-          <address className="tw:mb-4 tw:not-italic tw:leading-relaxed">
-            <SiteLink href={preschool.mapUrl} className="tw:underline">
+          <div className="preschool-actions">
+            <CallToAction href="/preschool/tour/">Request a Tour</CallToAction>
+          </div>
+        </div>
+        <div className="preschool-contact-card">
+          <p>
+            <strong>{preschool.name}</strong>
+          </p>
+          <address>
+            <SiteLink href={preschool.mapUrl}>
               {preschool.address.line1}
               <br />
               {preschool.address.line2}
             </SiteLink>
           </address>
-          <p className="tw:mb-1">
-            <span className="tw:font-medium tw:text-victory-ink">Phone:</span>{" "}
-            <SiteLink href={preschool.phoneHref} className="tw:underline">
-              {preschool.phone}
-            </SiteLink>
+          <p>
+            <strong>Phone:</strong>{" "}
+            <SiteLink href={preschool.phoneHref}>{preschool.phone}</SiteLink>
           </p>
-          <p className="tw:mb-5">
-            <span className="tw:font-medium tw:text-victory-ink">Email:</span>{" "}
-            <SiteLink href={preschool.emailHref} className="tw:underline">
-              {preschool.email}
-            </SiteLink>
+          <p>
+            <strong>Email:</strong>{" "}
+            <SiteLink href={preschool.emailHref}>{preschool.email}</SiteLink>
           </p>
-          <ActionGroup
-            primary={{ href: "/preschool/tour/", label: "Request a Tour" }}
-            supporting={[
-              { href: preschool.facebook, label: "Facebook" },
-              { href: preschool.instagram, label: "Instagram" },
-            ]}
-          />
+          <p>
+            <SiteLink href={preschool.facebook}>Facebook</SiteLink>
+            {" · "}
+            <SiteLink href={preschool.instagram}>Instagram</SiteLink>
+          </p>
         </div>
       </div>
-    </SectionFrame>
+    </section>
   );
 }

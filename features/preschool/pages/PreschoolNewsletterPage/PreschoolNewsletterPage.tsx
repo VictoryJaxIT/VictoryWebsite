@@ -1,4 +1,4 @@
-/** @edit-guide /preschool/newsletter/ — two sample newsletter pages in a responsive grid with contact note. */
+﻿/** @edit-guide /preschool/newsletter/ â€” two sample newsletter pages in a responsive grid with contact note. */
 import { PageHero } from "@/components/content/PageHero";
 import { SectionFrame } from "@/components/content/SectionFrame";
 import { SectionHeading } from "@/components/content/SectionHeading";
@@ -41,7 +41,7 @@ export function PreschoolNewsletterPage() {
               href={page.src}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`${page.alt} — open full size`}
+              aria-label={`${page.alt} â€” open full size`}
               className="tw:block tw:overflow-hidden tw:rounded-[28px] tw:border tw:border-[#dbe6f5] tw:bg-white tw:shadow-sm tw:transition tw:hover:shadow-md"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -77,7 +77,7 @@ export function PreschoolNewsletterPage() {
         </p>
       </SectionFrame>
 
-      <PreschoolContact tone="mist" />
+      <PreschoolContact />
     </main>
   );
 }

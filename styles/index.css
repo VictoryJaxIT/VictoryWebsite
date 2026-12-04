@@ -18,6 +18,7 @@
 @import "./generated/fonts.css";
 @import "./generated/reference-layout.css";
 @import "./baseline.css";
+@import "./preschool.css";
 
 /* Prefixed slideshow utilities; no reset changes to the legacy page layout. */
 @import "./tailwind.css";
