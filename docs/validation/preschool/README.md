@@ -21,18 +21,40 @@ against a local production build (`next build` + `next start`).
 
 ## Browser checks
 
-Playwright against the production server at 1366x1000:
+Playwright against the production server at 1440x1000 and 390x844:
 
+- All 13 preschool routes returned HTTP 200 with the church header, section
+  subnav (13 links), page banner and footer.
+- No horizontal overflow at either viewport on any route.
+- No broken images on any route; every photo and PDF is served from
+  `public/assets/preschool/`.
 - `/preschool/reviews`: the third-party review iframe mounted (1 frame matching
   `victorypreschoolreviews.com/Share`), published review text was present, no
   application errors.
-- `/preschool`: 8 images rendered, 0 broken, no horizontal overflow.
-- The landing page resolves the new program, gallery, WELS and state-VPK links.
+- Buttons render the church `.button` style (`#0366a5`, 30px radius,
+  Montserrat), headings use Petrona, and page content is constrained to the
+  1140px church width.
 
 Screenshots in this folder:
 
-- `landing.png` — full-page capture of `/preschool/`.
-- `reviews.png` — `/preschool/reviews/` with the live review widget loaded.
+- `landing.png` — full-page capture of `/preschool/` from the first pass.
+- `home-top.png` — `/preschool/` banner and welcome section after the church
+  design conversion.
+- `home-mobile.png` — `/preschool/` at 390px wide.
+- `3s-top.png`, `team-top.png` — program and staff pages in the church style.
+- `curriculum-top.png`, `curriculum-mid.png` — the reference composition.
+- `reviews.png`, `reviews-recent.png` — the live review widget and the quoted
+  reviews below it.
+
+## Design
+
+The section was rebuilt in the same visual language as the church site rather
+than a separate template. Shared pieces live in
+[`features/preschool/components`](../../../features/preschool/components/README.md)
+and the single style layer is `styles/preschool.css`: church palette, Petrona
+headings, Raleway body, 1140px page width, the same banner treatment as
+`.page-header`, and the same `.button` as church pages. No Tailwind utilities are
+used in the preschool feature.
 
 ## Content decisions worth knowing
 
