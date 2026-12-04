@@ -1,13 +1,13 @@
-/** @edit-guide /podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for undefined (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function PodcastLivingFreeInJesusFreeFromTheLoveOfMoneySermonPage() {
-  return (
-    <EditorialPage
-      route="/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/"
-      title="Living Free in Jesus: Free from the Love of Money"
-      sections={sections}
-      contact={true}
-    />
-  );
+  const page = getPublicPage(
+    "/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/",
+  )!;
+  return <MigratedPage page={page} />;
 }

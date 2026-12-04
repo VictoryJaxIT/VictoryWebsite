@@ -1,13 +1,11 @@
-/** @edit-guide /category/news-and-events/ composition. Page copy lives in config/content.ts; shared TSX/Tailwind presentation lives in components/content/EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for /category/news-and-events/ (feature: calendar-events). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function CategoryNewsAndEventsPage() {
-  return (
-    <EditorialPage
-      route="/category/news-and-events/"
-      title="News and Events Archives"
-      sections={sections}
-      contact={false}
-    />
-  );
+  const page = getPublicPage("/category/news-and-events/")!;
+  return <MigratedPage page={page} />;
 }

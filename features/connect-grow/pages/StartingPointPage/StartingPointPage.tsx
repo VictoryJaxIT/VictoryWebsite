@@ -1,17 +1,11 @@
-/** @edit-guide /starting-point/ composition. Edit the introduction and registration in their dedicated component folders. */
-import { PageHero } from "@/components/content/PageHero";
-import { pageHeroes } from "@/config/pageHeroes";
-import { ClassIntroduction } from "./components/ClassIntroduction";
-import { RegistrationSection } from "./components/RegistrationSection";
+/**
+ * @edit-guide
+ * Page composition for /starting-point/ (feature: connect-grow). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function StartingPointPage() {
-  return (
-    <main id="content">
-      <PageHero
-        title="Starting Point"
-        image={pageHeroes["/starting-point/"].image}
-      />
-      <ClassIntroduction />
-      <RegistrationSection />
-    </main>
-  );
+  const page = getPublicPage("/starting-point/")!;
+  return <MigratedPage page={page} />;
 }

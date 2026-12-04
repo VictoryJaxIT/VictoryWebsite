@@ -1,13 +1,11 @@
-/** @edit-guide /category/worship-series/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for /category/worship-series/ (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function CategoryWorshipSeriesPage() {
-  return (
-    <EditorialPage
-      route="/category/worship-series/"
-      title="Worship Series Archives"
-      sections={sections}
-      contact={false}
-    />
-  );
+  const page = getPublicPage("/category/worship-series/")!;
+  return <MigratedPage page={page} />;
 }

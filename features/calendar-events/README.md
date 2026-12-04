@@ -14,10 +14,6 @@ This feature owns the following pages and their composition. Each page has its o
 
 Place page-specific child components in `pages/<PageName>/components/<ComponentName>/`. Place components shared within this feature in `components/<ComponentName>/` when needed. Cross-feature primitives remain in root `components/`. Colocate styles and tests with their component.
 
-Public pages use hand-authored TSX/Tailwind sections or EditorialPage with page-owned config/content.ts. The original generated snapshot remains a reference; extraction does not overwrite developer page configs.
+The current page body uses the original migration snapshot through `getPublicPage`. This folder is the hand-authored composition entry point; extraction does not overwrite it. Do not copy shared shell or renderer components into this feature.
 
 - [AuthorArchivePageTwo](pages/AuthorArchivePageTwo/AuthorArchivePageTwo.tsx): `/author/admin/page/2/` (discovered via document-level pagination during the mirror audit).
-
-## Site-wide modern layouts
-
-Article, archive and informational pages use `components/content/EditorialPage` and own their copy in `pages/<PageName>/config/content.ts`. Keep page-specific content here and shared presentation in the shared component folders. Use TSX/Tailwind for new styling. The sermon-library aliases share `features/worship/config/sermonLibrary.ts`. Legacy captured CSS is no longer loaded or regenerated.

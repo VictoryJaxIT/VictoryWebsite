@@ -1,18 +1,11 @@
-/** @edit-guide Page composition for /start/. Edit section order here and each section in its own components folder. Preserve inbound anchors. */
-import { WelcomeSection } from "./components/WelcomeSection";
-import { VisitDetails } from "./components/VisitDetails";
-import { WhatToExpect } from "./components/WhatToExpect";
-import { VisitorQuestions } from "./components/VisitorQuestions";
-import { NextStepsSection } from "./components/NextStepsSection";
+/**
+ * @edit-guide
+ * Page composition for /start/ (feature: new-here). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
 
 export function StartHerePage() {
-  return (
-    <main id="content">
-      <WelcomeSection />
-      <WhatToExpect />
-      <VisitorQuestions />
-      <VisitDetails />
-      <NextStepsSection />
-    </main>
-  );
+  const page = getPublicPage("/start/")!;
+  return <MigratedPage page={page} />;
 }

@@ -1,18 +1,11 @@
-/** @edit-guide /next/ page composition. Each section owns its folder; shared hero imagery is configured in config/pageHeroes.ts. */
-import { PageHero } from "@/components/content/PageHero";
-import { pageHeroes } from "@/config/pageHeroes";
-import { NextStepsIntro } from "./components/NextStepsIntro";
-import { GroupsSection } from "./components/GroupsSection";
-import { ServiceSection } from "./components/ServiceSection";
-import { MembershipSection } from "./components/MembershipSection";
+/**
+ * @edit-guide
+ * Page composition for /next/ (feature: next-steps). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function NextStepsPage() {
-  return (
-    <main id="content">
-      <PageHero title="Next Steps" image={pageHeroes["/next/"].image} />
-      <NextStepsIntro />
-      <GroupsSection />
-      <ServiceSection />
-      <MembershipSection />
-    </main>
-  );
+  const page = getPublicPage("/next/")!;
+  return <MigratedPage page={page} />;
 }

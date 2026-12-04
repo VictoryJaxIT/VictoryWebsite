@@ -1,0 +1,116 @@
+/**
+ * @edit-guide
+ * Colocated presentation for ContentNode. Edit only this component's styles here; source-specific overrides are in styles/baseline.css.
+ */
+.reference-page > .content-section:not(.boxed) {
+  max-width: var(--page-width);
+  margin: auto;
+  padding: 40px 20px;
+}
+.reference-page > .block-content {
+  max-width: var(--page-width);
+  margin: auto;
+  padding: 35px 20px;
+}
+.reference-page .title {
+  margin: 0;
+}
+.block-heading,
+.block-content,
+.block-button,
+.block-image {
+  min-width: 0;
+}
+.block-image img {
+  margin: auto;
+}
+.block-button {
+  flex-shrink: 0;
+}
+.block-content:empty {
+  display: none;
+}
+.block-content span {
+  max-width: 100%;
+}
+.block-content table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.block-content td,
+.block-content th {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.block-content ul {
+  margin-top: 0;
+}
+.block-content li {
+  margin-bottom: 8px;
+}
+.block-content a {
+  overflow-wrap: anywhere;
+}
+.block-accordion details {
+  border-bottom: 1px solid #bbb;
+  padding: 18px 0;
+}
+.block-accordion summary {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.accordion-content {
+  padding: 20px 0;
+}
+.block-divider {
+  border: 0;
+  border-top: 1px solid #bfbfbf;
+  width: 100%;
+}
+.embed {
+  width: 100%;
+  margin: 16px 0;
+}
+.embed iframe {
+  min-height: 350px;
+  display: block;
+}
+.calendar-embed iframe {
+  min-height: 600px;
+}
+.embed-fallback {
+  display: block;
+  font-size: 14px;
+  margin-top: 8px;
+}
+.block-form-link {
+  background: var(--gray);
+  padding: 24px;
+  border-radius: 20px;
+}
+.block-content audio,
+.block-content video {
+  width: 100%;
+}
+@media (max-width: 767px) {
+  .block-content table {
+    display: block;
+    overflow: auto;
+  }
+}
+@media (max-width: 767px) {
+  .block-accordion summary {
+    font-size: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .embed iframe {
+    min-height: 240px;
+  }
+}
+@media (max-width: 767px) {
+  .calendar-embed iframe {
+    min-height: 600px;
+  }
+}

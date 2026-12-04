@@ -1,13 +1,11 @@
-/** @edit-guide /communion-questions/ composition. Copy lives in config/content.ts; shared TSX/Tailwind layout lives in EditorialPage. */
-import { EditorialPage } from "@/components/content/EditorialPage";
-import { sections } from "./config/content";
+/**
+ * @edit-guide
+ * Page composition for /communion-questions/ (feature: worship). Edit this page here; page-only children belong in components/<ComponentName>/ beside it. Captured body data comes through lib/content/pages.ts; do not edit generated JSON casually.
+ */
+import { getPublicPage } from "@/lib/content/pages";
+import { MigratedPage } from "@/components/content/MigratedPage";
+
 export function CommunionQuestionsPage() {
-  return (
-    <EditorialPage
-      route="/communion-questions/"
-      title="Questions for Communion Preparation"
-      sections={sections}
-      contact={true}
-    />
-  );
+  const page = getPublicPage("/communion-questions/")!;
+  return <MigratedPage page={page} />;
 }
