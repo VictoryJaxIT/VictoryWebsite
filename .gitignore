@@ -42,3 +42,7 @@ next-env.d.ts
 
 # Reproducible production reference; application assets and inventory are tracked.
 /mirror/
+
+# Local scratch output from audits and one-off scripts.
+.tmp-*
+*.tmp
