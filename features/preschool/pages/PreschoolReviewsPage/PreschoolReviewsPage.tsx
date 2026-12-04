@@ -1,13 +1,12 @@
 /** @edit-guide /preschool/reviews/ composition. Review widget URL and contact facts live in ../../config/program.ts. Reviews are third-party content owned by the preschool's review provider. */
-import { PageHero } from "@/components/content/PageHero";
-import { SectionFrame } from "@/components/content/SectionFrame";
-import { SectionHeading } from "@/components/content/SectionHeading";
-import { ActionGroup } from "@/components/content/ActionGroup";
+import { CallToAction } from "@/components/content/CallToAction";
 import { SiteLink } from "@/components/navigation/SiteLink";
-import { pageHeroes } from "@/config/pageHeroes";
-import { PreschoolSubnav } from "../../components/PreschoolSubnav";
-import { PreschoolContact } from "../../components/PreschoolContact";
-import { preschool } from "../../config/program";
+import { PreschoolPage } from "../../components/PreschoolPage";
+import { PreschoolSection } from "../../components/PreschoolSection";
+import { PreschoolGrid } from "../../components/PreschoolGrid";
+import { PreschoolCard } from "../../components/PreschoolCard";
+import { PreschoolActions } from "../../components/PreschoolActions";
+import { images, preschool } from "../../config/program";
 
 const recentReviews = [
   {
@@ -32,40 +31,30 @@ const recentReviews = [
 
 export function PreschoolReviewsPage() {
   return (
-    <main id="content">
-      <PageHero
-        title={pageHeroes["/preschool/reviews/"].title}
-        eyebrow={preschool.shortName}
-        image={pageHeroes["/preschool/reviews/"].image}
-      />
-      <PreschoolSubnav />
-
-      <SectionFrame id="preschool-reviews-intro" tone="white">
-        <SectionHeading
-          id="preschool-reviews-intro"
-          eyebrow="Parent Reviews"
-          title="What families say about Victory."
-        >
-          Victory Preschool families share their experiences through Google and
-          Yelp reviews. The full, live review list is shown below. It also
-          includes reviews for Victory Lutheran Church, because both share one
-          review page.
-        </SectionHeading>
-        <div className="tw:overflow-hidden tw:rounded-[28px] tw:border tw:border-[#dbe6f5] tw:bg-white">
-          <iframe
-            src={preschool.reviewsEmbedUrl}
-            title="Victory Lutheran Church and Preschool reviews"
-            loading="lazy"
-            className="tw:block tw:min-h-[1200px] tw:w-full tw:border-0"
-          />
-        </div>
-        <p className="tw:mt-4 tw:mb-0 tw:text-sm tw:text-victory-text">
+    <PreschoolPage
+      title="Parent Reviews"
+      eyebrow={preschool.shortName}
+      image={images.sign}
+    >
+      <PreschoolSection
+        id="preschool-reviews-intro"
+        tone="gray"
+        eyebrow="Parent Reviews"
+        title="What families say about Victory."
+        intro="Victory Preschool families share their experiences through Google and Yelp reviews. The full, live review list is shown below. It also includes reviews for Victory Lutheran Church, because both share one review page."
+      >
+        <iframe
+          src={preschool.reviewsEmbedUrl}
+          title="Victory Lutheran Church and Preschool reviews"
+          loading="lazy"
+          className="preschool-embed"
+        />
+        <p>
           Reviews are collected and displayed by{" "}
           <SiteLink
             href={preschool.reviewsSiteUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="tw:text-victory-blue tw:underline tw:underline-offset-4"
           >
             victorypreschoolreviews.com
           </SiteLink>
@@ -74,49 +63,32 @@ export function PreschoolReviewsPage() {
             href={preschool.reviewsSiteUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="tw:text-victory-blue tw:underline tw:underline-offset-4"
           >
             open it in a new tab
           </SiteLink>
           .
         </p>
-      </SectionFrame>
+      </PreschoolSection>
 
-      <SectionFrame id="preschool-reviews-recent" tone="mist">
-        <SectionHeading
-          id="preschool-reviews-recent"
-          eyebrow="Recent Reviews"
-          title="A few words from current families."
-        />
-        <div className="tw:grid tw:gap-6 tw:md:grid-cols-3">
+      <PreschoolSection
+        id="preschool-reviews-recent"
+        eyebrow="Recent Reviews"
+        title="A few words from current families."
+      >
+        <PreschoolGrid columns={3}>
           {recentReviews.map((review) => (
-            <figure
-              key={review.author}
-              className="tw:flex tw:h-full tw:flex-col tw:rounded-[28px] tw:bg-white tw:p-6"
-            >
-              <blockquote className="tw:mb-5 tw:flex-1 tw:leading-relaxed tw:text-victory-ink">
-                “{review.quote}”
-              </blockquote>
-              <figcaption className="tw:text-sm tw:text-victory-text">
-                <span className="tw:font-medium tw:text-victory-ink">
-                  {review.author}
-                </span>
-                <br />
-                {review.date}
-              </figcaption>
-            </figure>
+            <PreschoolCard key={review.author} title={review.author}>
+              <blockquote>“{review.quote}”</blockquote>
+              <p>{review.date}</p>
+            </PreschoolCard>
           ))}
-        </div>
-        <ActionGroup
-          primary={{ href: "/preschool/tour/", label: "Request a Tour" }}
-          secondary={[
-            { href: preschool.facebook, label: "Facebook" },
-            { href: "/preschool/contact/", label: "Contact" },
-          ]}
-        />
-      </SectionFrame>
-
-      <PreschoolContact />
-    </main>
+        </PreschoolGrid>
+        <PreschoolActions>
+          <CallToAction href="/preschool/tour/">Request a Tour</CallToAction>
+          <CallToAction href={preschool.facebook}>Facebook</CallToAction>
+          <CallToAction href="/preschool/contact/">Contact</CallToAction>
+        </PreschoolActions>
+      </PreschoolSection>
+    </PreschoolPage>
   );
 }

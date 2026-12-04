@@ -192,6 +192,132 @@
   margin-bottom: 14px;
 }
 
+.preschool-faq-grid {
+  display: grid;
+  gap: 40px 32px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.preschool-faq {
+  border-top: 2px solid #e6e6e6;
+  padding-top: 20px;
+}
+.preschool-faq--wide {
+  grid-column: 1 / -1;
+}
+.preschool-faq h3 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+.preschool-faq ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+.preschool-faq li {
+  margin-bottom: 4px;
+}
+.preschool-faq p:last-child {
+  margin-bottom: 0;
+}
+
+.preschool-schedule {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.preschool-schedule li {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 6.5rem 1fr;
+}
+.preschool-schedule li span:first-child {
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.preschool-highlight {
+  background: var(--gold);
+  border-radius: 8px;
+  color: var(--ink);
+  display: inline-block;
+  font-family: Petrona, Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 24px;
+  padding: 14px 24px;
+}
+
+.preschool-note {
+  background: var(--gray);
+  border-radius: 12px;
+  padding: 24px 26px;
+}
+.preschool-note p:last-child {
+  margin-bottom: 0;
+}
+
+.preschool-text-link {
+  font-weight: 700;
+}
+
+.preschool-link-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.preschool-link-list li {
+  margin-bottom: 12px;
+}
+.preschool-link-list li:last-child {
+  margin-bottom: 0;
+}
+
+.preschool-figure {
+  margin: 0;
+}
+.preschool-figure img {
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  display: block;
+  width: 100%;
+}
+
+.preschool-portrait {
+  border-radius: 50%;
+  display: block;
+  height: 96px;
+  object-fit: cover;
+  object-position: top;
+  width: 96px;
+}
+.preschool-member {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.preschool-member-role {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  margin: 0 0 4px;
+  text-transform: uppercase;
+}
+.preschool-member h3 {
+  margin: 0;
+}
+.preschool-embed {
+  background: #fff;
+  border: 0;
+  display: block;
+  min-height: 900px;
+  width: 100%;
+}
+
 .preschool-meta {
   margin: 0;
 }
@@ -216,8 +342,16 @@
   }
   .preschool-grid--2,
   .preschool-grid--3,
+  .preschool-faq-grid,
   .preschool-split,
   .preschool-contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .preschool-embed {
+    min-height: 760px;
+  }
+  .preschool-schedule li {
+    gap: 2px;
     grid-template-columns: minmax(0, 1fr);
   }
   .preschool-split--reverse .preschool-split-media {

@@ -1,10 +1,10 @@
-﻿/** @edit-guide /preschool/family-resources/ â€” curated external links for parents in four groups. */
-import { PageHero } from "@/components/content/PageHero";
-import { SectionFrame } from "@/components/content/SectionFrame";
-import { SectionHeading } from "@/components/content/SectionHeading";
-import { pageHeroes } from "@/config/pageHeroes";
-import { PreschoolSubnav } from "../../components/PreschoolSubnav";
-import { PreschoolContact } from "../../components/PreschoolContact";
+/** @edit-guide /preschool/family-resources/ — curated external links for parents in four groups. */
+import { SiteLink } from "@/components/navigation/SiteLink";
+import { PreschoolPage } from "../../components/PreschoolPage";
+import { PreschoolSection } from "../../components/PreschoolSection";
+import { PreschoolGrid } from "../../components/PreschoolGrid";
+import { PreschoolCard } from "../../components/PreschoolCard";
+import { preschool } from "../../config/program";
 
 type ResourceLink = { label: string; href: string };
 type ResourceGroup = { title: string; links: ResourceLink[] };
@@ -74,8 +74,7 @@ const resourceGroups: ResourceGroup[] = [
     title: "Recent Blog Posts from NAEYC",
     links: [
       {
-        label:
-          "Families, Lay Your Burdens Down: Supporting Your Children",
+        label: "Families, Lay Your Burdens Down: Supporting Your Children",
         href: "https://www.naeyc.org/resources/blog/families-lay-your-burdens-down",
       },
       {
@@ -83,8 +82,7 @@ const resourceGroups: ResourceGroup[] = [
         href: "https://www.naeyc.org/resources/blog/mistakes-now-benefits-later",
       },
       {
-        label:
-          "Playing, Exploring, and Discovering with Chores at Home",
+        label: "Playing, Exploring, and Discovering with Chores at Home",
         href: "https://www.naeyc.org/resources/blog/playing-exploring-and-discovering-chores-home",
       },
       {
@@ -98,53 +96,42 @@ const resourceGroups: ResourceGroup[] = [
 
 export function PreschoolFamilyResourcesPage() {
   return (
-    <main id="content">
-      <PageHero
-        title="Family Resources"
-        image={pageHeroes["/preschool/family-resources/"].image}
-      />
-      <PreschoolSubnav />
-
-      <SectionFrame id="preschool-resources-intro">
-        <SectionHeading
-          id="preschool-resources-intro"
-          eyebrow="For Parents"
-          title="Helpful links for families."
-        >
-          Helpful links for parents, curated by Victory Preschool.
-        </SectionHeading>
-      </SectionFrame>
-
-      <SectionFrame id="preschool-resources-groups" tone="mist">
-        <div className="tw:grid tw:gap-8 tw:md:grid-cols-2 tw:md:gap-10">
+    <PreschoolPage
+      title="Family Resources"
+      eyebrow={preschool.shortName}
+      intro="Helpful links for parents, curated by Victory Preschool."
+    >
+      <PreschoolSection
+        id="preschool-resources-groups"
+        eyebrow="For Parents"
+        title="Resources for families."
+      >
+        <PreschoolGrid columns={2}>
           {resourceGroups.map((group) => (
-            <div
-              key={group.title}
-              className="tw:rounded-[28px] tw:bg-white tw:p-6 tw:md:p-8"
-            >
-              <h2 className="tw:mb-4 tw:font-heading tw:text-2xl tw:text-victory-ink">
-                {group.title}
-              </h2>
-              <ul className="tw:space-y-3">
+            <PreschoolCard key={group.title} title={group.title}>
+              <ul className="preschool-link-list">
                 {group.links.map((link) => (
                   <li key={link.href}>
-                    <a
+                    <SiteLink
                       href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="tw:font-medium tw:text-victory-blue tw:underline tw:underline-offset-4 tw:hover:text-victory-ink tw:leading-snug"
+                      target={
+                        link.href.startsWith("http") ? "_blank" : undefined
+                      }
+                      rel={
+                        link.href.startsWith("http")
+                          ? "noopener noreferrer"
+                          : undefined
+                      }
                     >
                       {link.label}
-                    </a>
+                    </SiteLink>
                   </li>
                 ))}
               </ul>
-            </div>
+            </PreschoolCard>
           ))}
-        </div>
-      </SectionFrame>
-
-      <PreschoolContact />
-    </main>
+        </PreschoolGrid>
+      </PreschoolSection>
+    </PreschoolPage>
   );
 }

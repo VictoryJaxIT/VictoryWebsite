@@ -1,12 +1,11 @@
 /** @edit-guide /preschool/vpk/ program page. Copy lives in docs/preschool/source-content.md; shared facts live in ../../config/program.ts. */
 import type { ReactNode } from "react";
-import { PageHero } from "@/components/content/PageHero";
-import { SectionFrame } from "@/components/content/SectionFrame";
-import { SectionHeading } from "@/components/content/SectionHeading";
-import { ActionGroup } from "@/components/content/ActionGroup";
+import { CallToAction } from "@/components/content/CallToAction";
 import { SiteLink } from "@/components/navigation/SiteLink";
-import { pageHeroes } from "@/config/pageHeroes";
-import { PreschoolSubnav } from "../../components/PreschoolSubnav";
+import { PreschoolActions } from "../../components/PreschoolActions";
+import { PreschoolPage } from "../../components/PreschoolPage";
+import { PreschoolSection } from "../../components/PreschoolSection";
+import { PreschoolSplit } from "../../components/PreschoolSplit";
 import { images, preschool } from "../../config/program";
 
 const schedule = [
@@ -35,7 +34,7 @@ const learningGoals = [
   "Know God’s promises to them in Jesus Christ their Savior.",
 ] as const;
 
-function QaItem({
+function Faq({
   question,
   wide = false,
   children,
@@ -46,68 +45,42 @@ function QaItem({
 }) {
   return (
     <div
-      className={
-        "tw:border-t tw:border-[#dbe6f5] tw:pt-5" +
-        (wide ? " tw:md:col-span-2" : "")
-      }
+      className={`preschool-faq ${wide ? "preschool-faq--wide" : ""}`.trim()}
     >
-      <h3 className="tw:mb-3 tw:font-heading tw:text-2xl tw:leading-snug tw:text-victory-ink">
-        {question}
-      </h3>
-      <div className="tw:leading-relaxed">{children}</div>
+      <h3>{question}</h3>
+      {children}
     </div>
   );
 }
 
 export function PreschoolVpkPage() {
   return (
-    <main id="content">
-      <PageHero
-        title="VPK for 4-Year-Olds"
-        image={pageHeroes["/preschool/vpk/"].image}
-      />
-      <PreschoolSubnav />
-
-      <SectionFrame id="preschool-vpk-overview">
-        <div className="tw:mb-8 tw:rounded-[28px] tw:bg-victory-gold tw:px-6 tw:py-5 tw:text-center tw:md:px-8">
-          <p className="tw:mb-0 tw:font-label tw:text-lg tw:font-bold tw:tracking-[0.08em] tw:text-victory-ink tw:uppercase">
-            WE ACCEPT THE STATE VPK VOUCHER!
+    <PreschoolPage
+      title="VPK for 4-Year-Olds"
+      eyebrow="Florida Voluntary Pre-Kindergarten"
+      intro="Victory Preschool is a certified VPK Provider."
+      image={images.programVpk}
+    >
+      <PreschoolSection id="preschool-vpk-overview">
+        <p className="preschool-highlight">WE ACCEPT THE STATE VPK VOUCHER!</p>
+        <PreschoolSplit
+          image={images.vpk}
+          alt="VPK students exploring the garden at Victory Preschool"
+        >
+          <h2>What is VPK?</h2>
+          <p>
+            VPK stands for Voluntary Pre-Kindergarten, a program run by the
+            state of Florida. Through this program, all four-year-old children
+            in Florida have the privilege of attending 540 hours of preschool
+            within a school year for FREE. The state of Florida reimburses the
+            VPK provider for each student for the year. Only preschools that are
+            qualified and certified are allowed to offer VPK. Victory Preschool
+            is a certified VPK Provider.
           </p>
-        </div>
+        </PreschoolSplit>
 
-        <div className="tw:grid tw:items-center tw:gap-8 tw:md:grid-cols-2 tw:md:gap-12">
-          <SectionHeading
-            id="preschool-vpk-overview"
-            eyebrow="Florida Voluntary Pre-Kindergarten"
-            title="VPK for 4-Year-Olds"
-          >
-            Victory Preschool is a certified VPK Provider.
-          </SectionHeading>
-          <div className="tw:overflow-hidden tw:rounded-[28px]">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={images.vpk}
-              alt="VPK students exploring the garden at Victory Preschool"
-              className="tw:h-full tw:w-full tw:object-cover"
-              loading="lazy"
-            />
-          </div>
-        </div>
-
-        <div className="tw:mt-10 tw:grid tw:gap-x-10 tw:gap-y-8 tw:md:grid-cols-2">
-          <QaItem question="What is VPK?">
-            <p>
-              VPK stands for Voluntary Pre-Kindergarten, a program run by the
-              state of Florida. Through this program, all four-year-old children
-              in Florida have the privilege of attending 540 hours of preschool
-              within a school year for FREE. The state of Florida reimburses the
-              VPK provider for each student for the year. Only preschools that
-              are qualified and certified are allowed to offer VPK. Victory
-              Preschool is a certified VPK Provider.
-            </p>
-          </QaItem>
-
-          <QaItem question="Who is eligible for VPK?">
+        <div className="preschool-faq-grid">
+          <Faq question="Who is eligible for VPK?">
             <p>
               Children who turn four years old on or before September 1st are
               eligible. If a child turns four after September 1st, they wait
@@ -116,9 +89,9 @@ export function PreschoolVpkPage() {
               Learning Coalition of Duval County. The ELC issues a Certificate
               of Eligibility, submitted with enrollment forms.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="Why choose Victory Preschool?" wide>
+          <Faq question="Why choose Victory Preschool?" wide>
             <p>
               Victory is a place where you will find genuine love for children.
               The staff is passionate about caring for and educating children
@@ -129,27 +102,23 @@ export function PreschoolVpkPage() {
               stimulating. We desire for all children to be VICTORYous!
             </p>
             <p>
-              <SiteLink
-                href="/preschool/team/"
-                className="tw:font-medium tw:text-victory-blue tw:underline tw:underline-offset-4"
-              >
+              <SiteLink href="/preschool/team/" className="preschool-text-link">
                 Meet our VPK teachers on the Preschool Team page.
               </SiteLink>
             </p>
-          </QaItem>
+          </Faq>
         </div>
-      </SectionFrame>
+      </PreschoolSection>
 
-      <SectionFrame id="preschool-vpk-learning" tone="mist">
-        <SectionHeading
-          id="preschool-vpk-learning"
-          eyebrow="Kindergarten Readiness"
-          title="Ready for what comes next."
-        >
-          Victory uses the WEE Learn curriculum as a plan for teaching children.
-        </SectionHeading>
-        <div className="tw:grid tw:gap-x-10 tw:gap-y-8 tw:md:grid-cols-2">
-          <QaItem question="Why is VPK important?">
+      <PreschoolSection
+        id="preschool-vpk-learning"
+        tone="gray"
+        eyebrow="Kindergarten Readiness"
+        title="Ready for what comes next."
+        intro="Victory uses the WEE Learn curriculum as a plan for teaching children."
+      >
+        <div className="preschool-faq-grid">
+          <Faq question="Why is VPK important?">
             <p>
               VPK gives children a head start and prepares them for
               kindergarten: language, math, literacy, social/emotional, and
@@ -161,87 +130,79 @@ export function PreschoolVpkPage() {
               a teacher’s directions. VPK builds well-rounded children prepared
               for the next level.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="What will my child learn?" wide>
-            <ul className="tw:grid tw:list-disc tw:gap-x-8 tw:gap-y-1 tw:pl-5 tw:sm:grid-cols-2">
+          <Faq question="What will my child learn?" wide>
+            <ul>
               {learningGoals.map((goal) => (
                 <li key={goal}>{goal}</li>
               ))}
             </ul>
-          </QaItem>
+          </Faq>
         </div>
-      </SectionFrame>
+      </PreschoolSection>
 
-      <SectionFrame id="preschool-vpk-day">
-        <SectionHeading
-          id="preschool-vpk-day"
-          eyebrow="Daily Schedule"
-          title="A typical VPK class day."
-        >
-          {preschool.schoolHours}
-        </SectionHeading>
-        <div className="tw:grid tw:gap-x-10 tw:gap-y-8 tw:md:grid-cols-2">
-          <QaItem question="Costs">
+      <PreschoolSection
+        id="preschool-vpk-day"
+        eyebrow="Daily Schedule"
+        title="A typical VPK class day."
+        intro={preschool.schoolHours}
+      >
+        <div className="preschool-faq-grid">
+          <Faq question="Costs">
             <p>
               VPK education is FREE. By Florida law, VPK is provided without
               tuition or fees. A $20.00 late fee applies if a child is picked up
               later than 15 minutes after school closing, unless enrolled in
               extended day.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="Student-teacher ratio">
+          <Faq question="Student-teacher ratio">
             <p>
               Up to 1:10 in one classroom, with a lead VPK teacher and an
               assistant.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="Daily schedule" wide>
-            <ul className="tw:mb-0 tw:list-none tw:space-y-1 tw:p-0">
+          <Faq question="Daily schedule" wide>
+            <ul className="preschool-schedule">
               {schedule.map(([time, activity]) => (
-                <li
-                  key={time}
-                  className="tw:grid tw:gap-x-3 tw:sm:grid-cols-[6.5rem_1fr]"
-                >
-                  <span className="tw:font-label tw:text-sm tw:font-semibold tw:text-victory-blue">
-                    {time}
-                  </span>
+                <li key={time}>
+                  <span>{time}</span>
                   <span>{activity}</span>
                 </li>
               ))}
             </ul>
-          </QaItem>
+          </Faq>
         </div>
-      </SectionFrame>
+      </PreschoolSection>
 
-      <SectionFrame id="preschool-vpk-care" tone="mist">
-        <SectionHeading
-          id="preschool-vpk-care"
-          eyebrow="Care Beyond the Classroom"
-          title="Extended care and everyday details."
-        >
-          {preschool.extendedCare}
-        </SectionHeading>
-        <div className="tw:grid tw:gap-x-10 tw:gap-y-8 tw:md:grid-cols-2">
-          <QaItem question="Before/after care">
+      <PreschoolSection
+        id="preschool-vpk-care"
+        tone="gray"
+        eyebrow="Care Beyond the Classroom"
+        title="Extended care and everyday details."
+        intro={preschool.extendedCare}
+      >
+        <div className="preschool-faq-grid">
+          <Faq question="Before/after care">
             <p>
               Yes. Morning session (7–9 a.m.) and/or afternoon session (12:15–6
               p.m.) in addition to preschool hours. Contact the center for
               current rates.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="Summer program">
+          <Faq question="Summer program">
             <p>
               Victory intends to run a summer program for current and upcoming
               students, subject to staff and enrollment. VPK vouchers are not
               accepted for summer. Rates published each spring.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="Discipline">
+          <Faq question="Discipline">
             <p>
               Discipline is a very important part of preschool. As most children
               are moving away from their infant and toddler years, discipline is
@@ -257,9 +218,9 @@ export function PreschoolVpkPage() {
               “time-out” approach is used. The teacher will notify the parents
               of consistent behavioral problems.
             </p>
-          </QaItem>
+          </Faq>
 
-          <QaItem question="Snacks and lunch">
+          <Faq question="Snacks and lunch">
             <p>
               No. Many children are allergic to certain types of foods or drink.
               As many children tend to be particular concerning the foods they
@@ -269,21 +230,14 @@ export function PreschoolVpkPage() {
               every child’s birthday if families are unable to do so. All food
               will be prepackaged and nut free.
             </p>
-          </QaItem>
+          </Faq>
         </div>
 
-        <div className="tw:mt-10 tw:rounded-[28px] tw:bg-white tw:p-6 tw:md:p-8">
-          <h2 className="tw:mb-4 tw:font-heading tw:text-3xl tw:leading-tight tw:text-victory-ink">
-            Contact us to set up a visit to our campus!
-          </h2>
-          <ActionGroup
-            primary={{ href: "/preschool/tour/", label: "Request a Tour" }}
-            secondary={[
-              { href: "/preschool/tuition/", label: "Tuition Rates" },
-            ]}
-          />
-        </div>
-      </SectionFrame>
-    </main>
+        <PreschoolActions>
+          <CallToAction href="/preschool/tour/">Request a Tour</CallToAction>
+          <CallToAction href="/preschool/tuition/">Tuition Rates</CallToAction>
+        </PreschoolActions>
+      </PreschoolSection>
+    </PreschoolPage>
   );
 }
