@@ -1,0 +1,130 @@
+.guides,
+.topic ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guides {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.guides a {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  border-radius: 20px;
+  background: white;
+  padding: clamp(22px, 2.5vw, 32px);
+  box-shadow: var(--school-shadow);
+  color: var(--school-navy);
+  font:
+    700 clamp(23px, 2vw, 27px)/1.2 Petrona,
+    Georgia,
+    serif;
+  text-decoration: none;
+}
+.pdf,
+.open {
+  font:
+    700 16px/1.35 Raleway,
+    sans-serif;
+}
+.pdf {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  background: #ffedd1;
+  color: #904508;
+}
+.open {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--blue);
+}
+.guides a:is(:hover, :focus-visible) {
+  box-shadow:
+    inset 0 -4px var(--gold),
+    var(--school-shadow);
+}
+.guides a:hover .open {
+  text-decoration: underline;
+}
+.topic {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  padding-block: 32px;
+  border-top: 1px solid #dce8ee;
+}
+.topic:last-child {
+  padding-bottom: 0;
+}
+.topic h3 {
+  display: flex;
+  align-items: center;
+  align-self: start;
+  gap: 16px;
+  margin: 0;
+  font-size: 26px;
+}
+.topic a svg {
+  flex: none;
+}
+.topic h3 svg {
+  width: 54px;
+  height: 54px;
+  padding: 13px;
+  flex: none;
+  color: #7045a2;
+  background: #efe6fc;
+  border-radius: 50%;
+}
+.topic:nth-child(2) h3 svg {
+  color: #10745f;
+  background: #daf5e9;
+}
+.topic:nth-child(3) h3 svg {
+  color: var(--blue);
+  background: #e0f2ff;
+}
+.topic li + li {
+  border-top: 1px solid #e6eef3;
+}
+.topic a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 54px;
+  padding: 12px;
+  color: var(--blue);
+  font-weight: 600;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.topic a:is(:hover, :focus-visible) {
+  background: var(--school-mist);
+  text-decoration: underline;
+}
+@media (max-width: 850px) {
+  .guides,
+  .topic {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .topic {
+    padding-block: 24px;
+  }
+  .topic a {
+    padding-inline: 4px;
+  }
+  .guides a {
+    gap: 12px;
+  }
+}

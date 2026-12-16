@@ -83,6 +83,13 @@ export function PreschoolContactPage() {
             </p>
           </div>
         </div>
+        <iframe
+          className="preschool-map"
+          loading="lazy"
+          title="Map of Victory Lutheran Preschool in Jacksonville"
+          src={preschool.mapEmbedUrl}
+          referrerPolicy="no-referrer-when-downgrade"
+        />
       </PreschoolSection>
 
       <PreschoolSection

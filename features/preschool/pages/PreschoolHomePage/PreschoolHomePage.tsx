@@ -9,7 +9,24 @@ import { PreschoolSplit } from "../../components/PreschoolSplit";
 import { PreschoolActions } from "../../components/PreschoolActions";
 import { images, preschool } from "../../config/program";
 
-const domains = ["Academic", "Emotional", "Social", "Physical", "Spiritual"];
+import styles from "./growth.module.css";
+
+const domains = [
+  {
+    label: "Academic",
+    path: "M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14",
+  },
+  { label: "Emotional", path: "M12 21 3.8 13C-2 6 7 0 12 7c5-7 14-1 8.2 6Z" },
+  {
+    label: "Social",
+    path: "M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM1 21v-1a7 6 0 0 1 14 0v1M16 4a4 4 0 0 1 0 8m2 3q5 1 5 6",
+  },
+  {
+    label: "Physical",
+    path: "M17 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM4 10l4-3 5 1 4 4h4M13 8l-4 6 6 2 1 6M9 14l-3 5H2",
+  },
+  { label: "Spiritual", path: "M10 2h4v5h6v4h-6v11h-4V11H4V7h6Z" },
+];
 
 export function PreschoolHomePage() {
   return (
@@ -17,6 +34,14 @@ export function PreschoolHomePage() {
       title={preschool.name}
       eyebrow={preschool.tagline}
       image={images.hero}
+      heroAction={
+        <SiteLink
+          href="/preschool/tour/"
+          className="tw:inline-flex tw:items-center tw:gap-5 tw:px-[25px] tw:py-[13px] tw:rounded-[30px] tw:no-underline tw:text-[16px] tw:font-semibold tw:bg-victory-gold tw:text-[#172e3f] tw:hover:bg-[#ffd181] tw:hover:text-[#172e3f]"
+        >
+          Request a Tour <span aria-hidden="true">→</span>
+        </SiteLink>
+      }
     >
       <PreschoolSection
         id="preschool-welcome"
@@ -28,14 +53,30 @@ export function PreschoolHomePage() {
           image={images.program3s}
           alt="Preschool children learning together at Victory Lutheran Preschool"
         >
-          <p>{domains.join(" · ")}</p>
+          <ul className={styles.growth} aria-label="Five areas of growth">
+            {domains.map(({ label, path }) => (
+              <li key={label}>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d={path} />
+                </svg>
+                {label}
+              </li>
+            ))}
+          </ul>
           <p>
             Children learn through play, routine, and loving teachers who know
             each child by name. Every day includes Bible time and chapel,
             because the love of Jesus is the foundation of our entire program.
           </p>
           <PreschoolActions>
-            <CallToAction href="/preschool/tour/">Request a Tour</CallToAction>
             <CallToAction href="/preschool/tuition/">
               Tuition Rates
             </CallToAction>
@@ -71,8 +112,9 @@ export function PreschoolHomePage() {
       >
         <PreschoolGrid columns={2}>
           <PreschoolCard
+            badge="Ages 2 & 3"
             title="Preschool for 2 & 3-Year-Olds"
-            image={images.program3s}
+            image={images.science}
             alt="Preschool program for 2 and 3 year olds"
             href="/preschool/3s/"
             linkLabel="Explore 2 & 3 Year Olds"
@@ -83,15 +125,16 @@ export function PreschoolHomePage() {
             </p>
           </PreschoolCard>
           <PreschoolCard
-            title="VPK for 4-Year-Olds"
+            badge="Age 4"
+            title="Voluntary Pre-Kindergarten"
             image={images.programVpk}
             alt="VPK program for 4 year olds"
             href="/preschool/vpk/"
             linkLabel="Explore VPK"
           >
             <p>
-              Florida’s FREE Voluntary Pre-Kindergarten program for curious
-              pre-kindergartners, taught by certified VPK teachers.
+              Florida offers free VPK for four-year-olds. Certified VPK teachers
+              help children get ready for kindergarten.
             </p>
           </PreschoolCard>
         </PreschoolGrid>
@@ -135,18 +178,21 @@ export function PreschoolHomePage() {
             </PreschoolActions>
           </div>
 
-          <PreschoolCard title="Parent review">
+          <figure className={styles.quote}>
             <blockquote>
               “I am so grateful to the Victory Lutheran Preschool. My daughter
-              loves going to school, has learned so much, made new friends and
-              has grown so much over the last year. The teachers are absolutely
-              amazing.”
+              Evelyn loves going to school, has learned so much, made new
+              friends and has grown so much over the last year. The teachers are
+              absolutely amazing. So thankful this was our first school
+              experience and it has been so incredible.”
             </blockquote>
-            <p>Bethany Scott, Google review, August 2026</p>
+            <figcaption>
+              Bethany Scott &middot; Google review, August 2026
+            </figcaption>
             <p>
               <SiteLink href="/preschool/reviews/">Read our reviews</SiteLink>
             </p>
-          </PreschoolCard>
+          </figure>
         </PreschoolGrid>
       </PreschoolSection>
     </PreschoolPage>

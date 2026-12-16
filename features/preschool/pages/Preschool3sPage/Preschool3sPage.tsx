@@ -78,11 +78,11 @@ export function Preschool3sPage() {
         <div className="preschool-faq-grid">
           <Faq question="Who is eligible for the 2K/3K program?">
             <p>
-              Children who turn three years old on or before September 1st and
-              are fully toilet-trained are eligible to attend Victory
-              Preschool’s 3K program. 3-year-olds who are not yet toilet-trained
-              or 2-year-olds who turn 3 by December 31 are eligible for our
-              mixed-age 2/3K classroom.
+              {preschool.earlyEligibility}{" "}
+              <SiteLink href={preschool.phoneHref}>
+                Call {preschool.phone}
+              </SiteLink>
+              .
             </p>
           </Faq>
 
@@ -115,6 +115,11 @@ export function Preschool3sPage() {
       >
         <div className="preschool-faq-grid">
           <Faq question="Daily schedule">
+            <p>
+              This is a sample morning. The published times for free play and
+              Bible time overlap from 11:15 to 11:30. Ask your teacher about the
+              daily routine.
+            </p>
             <ul className="preschool-schedule">
               {schedule.map(([time, activity]) => (
                 <li key={time}>
@@ -209,11 +214,9 @@ export function Preschool3sPage() {
 
           <Faq question="Snacks and lunch">
             <p>
-              No. Many children are allergic to certain types of foods or drink.
-              As many children tend to be particular concerning the foods they
-              will eat, we believe it is best for parents to provide snacks
-              and/or lunch. However, if food or drink is ever forgotten, we have
-              extras on hand. Victory Preschool will provide a special treat for
+              Please pack a daily snack and a lunch if your child stays past
+              12:15 p.m. The preschool keeps extras on hand if you forget food
+              or a drink. Victory Preschool will provide a special treat for
               every child’s birthday if families are unable to do so. All food
               will be prepackaged and nut free.
             </p>

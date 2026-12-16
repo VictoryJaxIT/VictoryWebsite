@@ -6,7 +6,7 @@ import { PreschoolSplit } from "../../components/PreschoolSplit";
 import { images, preschool } from "../../config/program";
 
 const WEE_LEARN_FACT_SHEET = "/assets/preschool/wee-learn-fact-sheet.pdf";
-const HIGHSCOPE_APPROACH = "https://highscope.org/our-practice/our-approach/";
+const HIGHSCOPE_APPROACH = "https://highscope.org/curriculum/";
 
 export function PreschoolCurriculumPage() {
   return (
@@ -29,14 +29,17 @@ export function PreschoolCurriculumPage() {
             experiences and focuses on relationships, communication, and
             exploration of the environment.
           </p>
-          <p>
-            WEE Learn provides systematic learning opportunities in language and
-            early literacy, mathematics, science, social studies, the arts,
-            physical development, and personal and social development. It is
-            relevant to children’s everyday experiences and highlights the
-            family’s role in linking a child’s early experiences to the world
-            around them.
-          </p>
+          <details className="preschool-disclosure">
+            <summary>What children learn</summary>
+            <p>
+              WEE Learn provides systematic learning opportunities in language
+              and early literacy, mathematics, science, social studies, the
+              arts, physical development, and personal and social development.
+              It is relevant to children’s everyday experiences and highlights
+              the family’s role in linking a child’s early experiences to the
+              world around them.
+            </p>
+          </details>
           <p>
             <SiteLink
               href={WEE_LEARN_FACT_SHEET}
@@ -67,15 +70,19 @@ export function PreschoolCurriculumPage() {
             to explore, interact, and exercise their creative imagination
             through purposeful play.
           </p>
-          <p>
-            Well-prepared teachers support and extend each child’s learning
-            based on developmental levels, so children enter school ready and
-            eager to learn. Our goal is to ignite children’s interest in
-            learning by creating an environment that encourages them to explore
-            materials and interact with adults and peers. We support early
-            learners as they make decisions, build academic skills, develop
-            socially and emotionally, and become part of a classroom community.
-          </p>
+          <details className="preschool-disclosure">
+            <summary>How teachers guide play</summary>
+            <p>
+              Well-prepared teachers support and extend each child’s learning
+              based on developmental levels, so children enter school ready and
+              eager to learn. Our goal is to ignite children’s interest in
+              learning by creating an environment that encourages them to
+              explore materials and interact with adults and peers. We support
+              early learners as they make decisions, build academic skills,
+              develop socially and emotionally, and become part of a classroom
+              community.
+            </p>
+          </details>
           <p>
             <SiteLink
               href={HIGHSCOPE_APPROACH}

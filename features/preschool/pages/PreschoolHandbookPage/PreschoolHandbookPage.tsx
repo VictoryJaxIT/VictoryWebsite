@@ -4,33 +4,55 @@ import { SiteLink } from "@/components/navigation/SiteLink";
 import { PreschoolPage } from "../../components/PreschoolPage";
 import { PreschoolSection } from "../../components/PreschoolSection";
 import { PreschoolActions } from "../../components/PreschoolActions";
-import { preschool } from "../../config/program";
+import { images, preschool } from "../../config/program";
 
 const HANDBOOK_PDF = "/assets/preschool/preschool-handbook.pdf";
 
 export function PreschoolHandbookPage() {
   return (
     <PreschoolPage
+      image={images.building}
       title="Preschool Handbook"
       eyebrow={preschool.shortName}
-      intro="Everything you need to know. Our family handbook explains daily routines, health and safety policies, tuition and attendance expectations, and how we partner with parents."
+      intro="A guide to everyday life at Victory Preschool."
     >
       <PreschoolSection
         id="preschool-handbook-intro"
         eyebrow="Family Handbook"
         title="Victory Preschool Family Handbook"
       >
-        <p>
-          Our family handbook explains daily routines, health and safety
-          policies, tuition and attendance expectations, and how we partner with
-          parents. It covers enrollment, the daily schedule, health and safety
-          policies, fees and attendance requirements, behavior guidance,
-          communication channels, and our Christian mission.
+        <div className="preschool-grid preschool-grid--3">
+          <article className="preschool-note">
+            <h3>Getting started</h3>
+            <p>Enrollment, tuition, fees and attendance requirements.</p>
+          </article>
+          <article className="preschool-note">
+            <h3>In the classroom</h3>
+            <p>Daily routines, behavior guidance and our Christian mission.</p>
+          </article>
+          <article className="preschool-note">
+            <h3>Family support</h3>
+            <p>
+              Health and safety policies and how teachers communicate with
+              families.
+            </p>
+          </article>
+        </div>
+        <p className="preschool-note">
+          The handbook lists a previous director. For current staff and
+          questions about enrollment or toilet training,{" "}
+          <SiteLink href="/preschool/team/">
+            see our team and contact the director
+          </SiteLink>
+          .
         </p>
         <PreschoolActions>
           <CallToAction href={HANDBOOK_PDF}>
             Open the Preschool Handbook (PDF)
           </CallToAction>
+          <a className="button" href={HANDBOOK_PDF} download>
+            Download PDF
+          </a>
         </PreschoolActions>
       </PreschoolSection>
 

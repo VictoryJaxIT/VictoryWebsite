@@ -1,0 +1,85 @@
+.growth {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 4px;
+  padding: 0 0 24px;
+  margin: 0 0 22px;
+  border-bottom: 1px solid #dce6ed;
+  list-style: none;
+}
+
+.growth li {
+  flex: 1 0 84px;
+  max-width: 116px;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: #172e3f;
+  font-size: 14px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.growth svg {
+  width: 58px;
+  height: 58px;
+  padding: 14px;
+  border-radius: 50%;
+  color: #0366a5;
+  background: #e0f2ff;
+}
+
+.growth li:nth-child(2) svg {
+  color: #b63855;
+  background: #ffe6eb;
+}
+.growth li:nth-child(3) svg {
+  color: #10745f;
+  background: #daf5e9;
+}
+.growth li:nth-child(4) svg {
+  color: #a8530a;
+  background: #ffedd1;
+}
+.growth li:nth-child(5) svg {
+  color: #7045a2;
+  background: #efe6fc;
+}
+
+.growth {
+  container-type: inline-size;
+}
+@container (max-width: 439px) {
+  .growth li {
+    flex-basis: 30%;
+    max-width: none;
+    flex-grow: 0;
+  }
+}
+
+.quote {
+  margin: 0;
+  background: #fff5df;
+  color: #172e3f;
+  padding: clamp(24px, 4vw, 44px);
+  border-radius: 24px 64px 24px 24px;
+  align-self: center;
+}
+.quote blockquote {
+  border: 0;
+  padding: 0;
+  margin: 0 0 18px;
+  font:
+    600 clamp(22px, 2vw, 27px)/1.35 Petrona,
+    Georgia,
+    serif;
+}
+.quote figcaption {
+  font-size: 15px;
+  font-weight: 600;
+}
+.quote p {
+  margin: 16px 0 0;
+  font-weight: 700;
+}

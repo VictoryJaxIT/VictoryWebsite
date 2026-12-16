@@ -15,6 +15,17 @@ export function PreschoolTourPage() {
       image={images.building}
     >
       <PreschoolSection id="preschool-tour-form">
+        <p>
+          Prefer a separate window?{" "}
+          <SiteLink
+            href={preschool.tourEmbedUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open the tour request form
+          </SiteLink>
+          .
+        </p>
         <iframe
           src={preschool.tourEmbedUrl}
           title="Victory Preschool tour request form"

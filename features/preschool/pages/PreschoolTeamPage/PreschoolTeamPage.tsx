@@ -1,9 +1,9 @@
 ﻿/** @edit-guide /preschool/team/ composition. Staff bios and contact facts live in ../../config/program.ts. */
 import { SiteLink } from "@/components/navigation/SiteLink";
-import { PreschoolGrid } from "../../components/PreschoolGrid";
 import { PreschoolPage } from "../../components/PreschoolPage";
 import { PreschoolSection } from "../../components/PreschoolSection";
 import { images, preschool, team } from "../../config/program";
+import styles from "./PreschoolTeamPage.module.css";
 
 export function PreschoolTeamPage() {
   return (
@@ -30,26 +30,34 @@ export function PreschoolTeamPage() {
           </SiteLink>
         </p>
 
-        <PreschoolGrid columns={2}>
+        <div className={styles.grid}>
           {team.map((member) => (
-            <article key={member.name} className="preschool-note">
-              <div className="preschool-member">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={member.image}
-                  alt={member.name}
-                  loading="lazy"
-                  className="preschool-portrait"
-                />
-                <div>
-                  <p className="preschool-member-role">{member.role}</p>
-                  <h3>{member.name}</h3>
+            <article key={member.name} className={styles.card}>
+              <div className={styles.header}>
+                <div className={styles.portraitWrap}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={member.image}
+                    alt={`Portrait of ${member.name}`}
+                    loading="lazy"
+                    className={styles.portrait}
+                  />
+                </div>
+                <div className={styles.identity}>
+                  <p className={styles.role}>{member.role}</p>
+                  <h3 className={styles.name}>{member.name}</h3>
                 </div>
               </div>
-              <p>{member.bio}</p>
+
+              <details className={styles.bio}>
+                <summary className={styles.summary}>Read bio</summary>
+                <div className={styles.body}>
+                  <p>{member.bio}</p>
+                </div>
+              </details>
             </article>
           ))}
-        </PreschoolGrid>
+        </div>
       </PreschoolSection>
     </PreschoolPage>
   );

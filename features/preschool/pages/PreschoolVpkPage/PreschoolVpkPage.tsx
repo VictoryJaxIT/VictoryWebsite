@@ -222,11 +222,9 @@ export function PreschoolVpkPage() {
 
           <Faq question="Snacks and lunch">
             <p>
-              No. Many children are allergic to certain types of foods or drink.
-              As many children tend to be particular concerning the foods they
-              will eat, we believe it is best for parents to provide snacks
-              and/or lunch. However, if food or drink is ever forgotten, we have
-              extras on hand. Victory Preschool will provide a special treat for
+              Please pack a daily snack and a lunch if your child stays past
+              12:15 p.m. The preschool keeps extras on hand if you forget food
+              or a drink. Victory Preschool will provide a special treat for
               every child’s birthday if families are unable to do so. All food
               will be prepackaged and nut free.
             </p>
