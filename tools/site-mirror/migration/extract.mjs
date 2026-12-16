@@ -39,6 +39,24 @@ for (const [url, res] of Object.entries(manifest)) {
   await copyFile("mirror/" + res.file, "public/assets/victory/" + name);
   assetMap[url] = "/assets/victory/" + name;
 }
+// Keep imported church content on the same routes as the preschool navigation.
+const preschoolPaths = new Map([
+  ["/", "/preschool/"],
+  ["/3-year-old-preschool/", "/preschool/3s/"],
+  ["/4yearoldpreschool/", "/preschool/vpk/"],
+  ["/wee-learn/", "/preschool/curriculum/"],
+  ["/leadership/", "/preschool/team/"],
+  ["/request-a-tour/", "/preschool/tour/"],
+  ["/teaching/", "/preschool/tuition/"],
+  ["/calendar/", "/preschool/calendar/"],
+  ["/family-resources/", "/preschool/family-resources/"],
+  ["/media/", "/preschool/handbook/"],
+  ["/parentcorner/newsletter/", "/preschool/newsletter/"],
+  ["/testimonials/", "/preschool/reviews/"],
+  ["/contact-us/", "/preschool/contact/"],
+  ["/mornings-with-mommy/", "/mwm/"],
+  ["/what-we-believe/", "/beliefs/"],
+]);
 function local(raw, base = "https://victorylutheran.org/") {
   if (!raw || /^(?:mailto:|tel:|#)/i.test(raw)) return raw;
   try {
@@ -46,6 +64,10 @@ function local(raw, base = "https://victorylutheran.org/") {
     if (!["http:", "https:"].includes(u.protocol)) return "";
     const lookup = u.href;
     if (assetMap[lookup]) return assetMap[lookup];
+    if (/^(www\.)?victorypreschool\.org$/.test(u.hostname)) {
+      const route = preschoolPaths.get(u.pathname.replace(/\/?$/, "/"));
+      if (route) return route + u.search + u.hash;
+    }
     if (["victorylutheran.org", "www.victorylutheran.org"].includes(u.hostname))
       return u.pathname + u.search + u.hash;
     return u.href;

@@ -81,9 +81,9 @@ assert.equal(
   await page.locator(".utility-links a").last().getAttribute("href"),
   "https://app.sharefaith.com/App/Form/57e696b1-79e7-4087-aa03-9db257b02218",
 );
-assert.equal(
+assert.match(
   await page.locator(".utility-links a").first().getAttribute("href"),
-  "https://victorypreschool.org/",
+  /^\/preschool\/?$/,
 );
 if (!process.argv.includes("--screenshots-only")) {
   await page

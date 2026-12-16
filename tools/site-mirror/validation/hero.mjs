@@ -88,10 +88,7 @@ try {
   await expect(current()).toContainText("VPK at Victory Preschool");
   await expect(
     current().getByRole("link", { name: /Explore VPK/ }),
-  ).toHaveAttribute(
-    "href",
-    "https://www.victorypreschool.org/4yearoldpreschool/",
-  );
+  ).toHaveAttribute("href", /^\/preschool\/vpk\/?$/);
   await page.screenshot({ path: output + "/preschool-desktop.png" });
   await page.setViewportSize({ width: 390, height: 844 });
   for (let index = 0; index < 5; index++) {
