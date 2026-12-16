@@ -42,7 +42,7 @@ export const heroConfig = {
     imageAlt: "Victory Preschool children exploring a garden together",
     background: "/assets/victory/34a2118d8011-DSC_0159-2048x1365.jpg",
     showArtwork: false,
-    link: "https://www.victorypreschool.org/4yearoldpreschool/",
+    link: "/preschool/vpk/",
     linkLabel: "Explore VPK",
   },
 } as const;

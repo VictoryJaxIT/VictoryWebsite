@@ -31,7 +31,7 @@ export function Header() {
               ))}
             </div>
             <div className="utility-links">
-              <a href="https://victorypreschool.org/">Victory Preschool</a>
+              <SiteLink href="/preschool/">Victory Preschool</SiteLink>
               <a href={siteLinks.giving}>Give</a>
             </div>
           </div>

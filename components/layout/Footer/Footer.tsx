@@ -47,7 +47,7 @@ export function Footer() {
               ["Contact Us", "/contact/"],
               ["Calendar and Events", "/calendar/"],
               ["About Us", "/about/"],
-              ["Victory Preschool", "https://www.victorypreschool.org/"],
+              ["Victory Preschool", "/preschool/"],
             ].map(([label, href]) => (
               <li key={href}>
                 <SiteLink href={href}>{label}</SiteLink>

@@ -1138,7 +1138,7 @@
                                 "hiddenTablet": false,
                                 "hiddenMobile": false,
                                 "type": "button",
-                                "href": "https://www.victorypreschool.org/",
+                                "href": "/preschool/",
                                 "text": "Learn More"
                               },
                               {
@@ -1147,7 +1147,7 @@
                                 "hiddenTablet": false,
                                 "hiddenMobile": false,
                                 "type": "button",
-                                "href": "https://www.victorypreschool.org/request-a-tour/",
+                                "href": "/preschool/tour/",
                                 "text": "Schedule A Tour"
                               },
                               {
@@ -8567,7 +8567,7 @@
                                 "hiddenTablet": false,
                                 "hiddenMobile": false,
                                 "type": "button",
-                                "href": "https://www.victorypreschool.org/",
+                                "href": "/preschool/",
                                 "text": "Learn More"
                               },
                               {
@@ -8576,7 +8576,7 @@
                                 "hiddenTablet": false,
                                 "hiddenMobile": false,
                                 "type": "button",
-                                "href": "https://www.victorypreschool.org/request-a-tour/",
+                                "href": "/preschool/tour/",
                                 "text": "Schedule A Tour"
                               },
                               {
@@ -14634,7 +14634,7 @@
                                 "hiddenTablet": false,
                                 "hiddenMobile": false,
                                 "type": "button",
-                                "href": "https://victorypreschool.org/",
+                                "href": "/preschool/",
                                 "text": "Victory Preschool"
                               },
                               {
