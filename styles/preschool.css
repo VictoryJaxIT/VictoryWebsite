@@ -4,21 +4,67 @@
  * styles/globals.css so the preschool pages read as part of victorylutheran.org. Page-level layout
  * belongs in the page component; do not add page-specific rules here.
  */
-.preschool-banner {
-  background-color: #526674;
-  background-position: center;
-  background-size: cover;
-  color: #fff;
-  padding: 200px 20px 64px;
-  text-align: center;
+
+.preschool-page {
+  --school-navy: #172e3f;
+  --school-mist: #f1f7fb;
+  --school-shadow: 0 12px 36px #173e5810;
+  color: #364f60;
+  font-size: clamp(17px, 1.35vw, 19px);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 }
-.preschool-banner-inner {
-  width: min(100%, var(--page-width));
-  margin: auto;
+.preschool-page :is(h2, h3) {
+  color: var(--school-navy);
+  text-wrap: balance;
+  line-height: 1.1;
 }
-.preschool-banner h1 {
-  color: #fff;
-  margin-bottom: 12px;
+.preschool-page h2 {
+  font-size: clamp(32px, 3.5vw, 48px);
+}
+.preschool-page a {
+  text-underline-offset: 0.2em;
+}
+.preschool-page .button {
+  border: 1px solid transparent;
+  padding: 14px 23px;
+  min-height: 48px;
+  font:
+    700 16px/1.3 Raleway,
+    sans-serif;
+  text-transform: none;
+}
+.preschool-page .button:hover {
+  background: var(--school-navy);
+  color: white;
+}
+.preschool-page .preschool-actions .button:not(:first-child) {
+  background: white;
+  border-color: #a6cada;
+  color: var(--blue);
+}
+.preschool-page .preschool-actions .button:not(:first-child):hover {
+  background: #e1f1fb;
+}
+.preschool-page
+  :is(.preschool-inner, .preschool-grid, .preschool-split, .preschool-faq-grid)
+  > * {
+  min-width: 0;
+}
+.preschool-section .preschool-eyebrow {
+  color: var(--blue);
+}
+.preschool-heading .preschool-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.preschool-heading .preschool-eyebrow::before {
+  content: "";
+  width: 36px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--gold);
 }
 .preschool-eyebrow {
   color: var(--gold);
@@ -35,42 +81,138 @@
   max-width: 760px;
 }
 
+/* Match the homepage welcome slide, including clearance for the overlaid header. */
+.preschool-banner {
+  background-color: #526674;
+  background-size: cover;
+  color: #fff;
+  text-align: center;
+  display: grid;
+  align-items: center;
+  min-height: 660px;
+  padding: 150px 22px 100px;
+  background-position: center 35%;
+}
+.preschool-banner-inner {
+  width: min(100%, var(--page-width));
+  margin: auto;
+  padding-block: 45px;
+  text-wrap: balance;
+}
+.preschool-banner h1 {
+  color: #fff;
+  font-size: clamp(36px, 11vw, 48px);
+  line-height: 1.08;
+  margin: 0 0 26px;
+  text-shadow: 0 2px 12px #0005;
+}
+@media (min-width: 48rem) {
+  .preschool-banner {
+    min-height: clamp(675px, 50vw, 960px);
+    padding: 185px 60px 100px;
+  }
+  .preschool-banner h1 {
+    font-size: clamp(40px, 4.5vw, 64px);
+  }
+}
+
 .preschool-subnav {
   background: #fff;
   border-bottom: 1px solid #e6e6e6;
 }
 .preschool-subnav ul {
-  display: flex;
-  gap: 4px;
   list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.preschool-subnav > ul {
+  display: flex;
+  justify-content: space-evenly;
   margin: auto;
-  overflow-x: auto;
-  padding: 8px 20px;
+  padding: 8px 12px;
   width: min(100%, var(--page-width));
 }
-.preschool-subnav a {
+.preschool-subnav details {
+  position: relative;
+}
+.preschool-subnav :is(a, summary) {
   align-items: center;
-  border-radius: 999px;
-  color: var(--blue);
-  display: inline-flex;
+  justify-content: center;
+  gap: 10px;
+  color: #172e3f;
+  display: flex;
+  cursor: pointer;
   font-size: 15px;
   font-weight: 600;
   min-height: 44px;
-  padding: 0 14px;
+  padding: 0 12px;
   text-decoration: none;
-  white-space: nowrap;
 }
-.preschool-subnav a:hover,
-.preschool-subnav a[aria-current="page"] {
-  background: var(--gray);
-  color: var(--ink);
+.preschool-subnav summary::-webkit-details-marker {
+  display: none;
+}
+.preschool-subnav summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.preschool-subnav [open] summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+.preschool-subnav :is(a:hover, summary:hover, [open] summary, [aria-current]),
+.preschool-subnav details:has([aria-current]) summary {
+  color: var(--blue);
+  box-shadow: inset 0 -3px var(--gold);
+}
+.preschool-subnav details ul {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(100% + 6px);
+  width: min(230px, 90vw);
+  padding: 8px;
+  background: white;
+  border: 1px solid #dce6ed;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px #172e3f24;
+}
+.preschool-subnav details a {
+  justify-content: flex-start;
+  border-radius: 6px;
+}
+.preschool-subnav details a:is(:hover, [aria-current]) {
+  background: #eff6fa;
+  box-shadow: none;
+}
+@media (max-width: 820px) {
+  .preschool-subnav > ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .preschool-subnav :is(a, summary) {
+    font-size: 14px;
+    padding: 0 6px;
+  }
+  .preschool-subnav details ul {
+    left: 0;
+    transform: none;
+  }
+  .preschool-subnav li:nth-child(even) details ul {
+    left: auto;
+    right: 0;
+  }
 }
 
 .preschool-section {
   padding: 64px 20px;
 }
 .preschool-section--gray {
-  background: var(--gray);
+  background: var(--school-mist);
 }
 .preschool-section--blue {
   background: var(--blue);
@@ -90,8 +232,9 @@
 .preschool-heading {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  margin-bottom: 12px;
+  gap: 14px;
+  max-width: 810px;
+  margin-bottom: 14px;
 }
 .preschool-heading h2 {
   margin: 0;
@@ -111,10 +254,31 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.preschool-age {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: #daf5e9;
+  color: #145944;
+  border-radius: 24px;
+  padding: 6px 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.preschool-card:nth-child(even) .preschool-age {
+  background: #efe6fc;
+  color: #593081;
+}
+.preschool-card:has(.preschool-age) img {
+  height: clamp(210px, 22vw, 300px);
+  object-position: center 35%;
+}
 .preschool-card {
+  position: relative;
   background: #fff;
-  border: 1px solid #e6e6e6;
-  border-radius: 12px;
+  border: 1px solid #dce8ee;
+  border-radius: 22px;
+  box-shadow: var(--school-shadow);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -129,8 +293,8 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: 10px;
-  padding: 20px 22px 24px;
+  gap: 18px;
+  padding: clamp(22px, 3vw, 36px);
 }
 .preschool-card-body h3 {
   font-size: 24px;
@@ -147,11 +311,12 @@
 .preschool-split {
   align-items: center;
   display: grid;
-  gap: 32px;
-  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(28px, 4vw, 56px);
+  grid-template-columns: 1.05fr 1fr;
 }
 .preschool-split-media img {
-  border-radius: 12px;
+  border-radius: 24px;
+  box-shadow: var(--school-shadow);
   display: block;
   width: 100%;
 }
@@ -168,11 +333,25 @@
 }
 
 .preschool-contact {
-  background: var(--gray);
+  background:
+    radial-gradient(ellipse at 90% 100%, #165679, transparent 70%),
+    var(--school-navy);
+  color: #eaf6fc;
   padding: 64px 20px;
 }
+.preschool-page .preschool-contact h2 {
+  color: white;
+}
+.preschool-page .preschool-contact .button {
+  background: var(--gold);
+  color: var(--school-navy);
+}
+.preschool-page .preschool-contact .button:hover {
+  background: #ffda93;
+  color: var(--school-navy);
+}
 .preschool-contact-inner {
-  align-items: start;
+  align-items: center;
   display: grid;
   gap: 32px;
   grid-template-columns: 1.1fr 0.9fr;
@@ -180,9 +359,13 @@
   width: min(100%, var(--page-width));
 }
 .preschool-contact-card {
-  background: #fff;
-  border-radius: 12px;
-  padding: 24px 26px;
+  color: var(--school-navy);
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #dce8ee;
+  border-top: 5px solid var(--gold);
+  box-shadow: var(--school-shadow);
+  padding: clamp(20px, 3vw, 36px);
 }
 .preschool-contact-card p {
   margin-bottom: 10px;
@@ -194,12 +377,15 @@
 
 .preschool-faq-grid {
   display: grid;
-  gap: 40px 32px;
+  gap: 24px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .preschool-faq {
-  border-top: 2px solid #e6e6e6;
-  padding-top: 20px;
+  background: white;
+  border: 1px solid #dce8ee;
+  border-radius: 20px;
+  padding: clamp(20px, 3vw, 32px);
+  box-shadow: var(--school-shadow);
 }
 .preschool-faq--wide {
   grid-column: 1 / -1;
@@ -229,6 +415,9 @@
 .preschool-schedule li {
   display: grid;
   gap: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--school-mist);
   grid-template-columns: 6.5rem 1fr;
 }
 .preschool-schedule li span:first-child {
@@ -251,9 +440,15 @@
 }
 
 .preschool-note {
-  background: var(--gray);
-  border-radius: 12px;
+  background: #fff6e5;
+  border-radius: 20px;
   padding: 24px 26px;
+}
+.preschool-grid > .preschool-note:nth-child(2) {
+  background: #e2f5ed;
+}
+.preschool-grid > .preschool-note:nth-child(3) {
+  background: #f1ebfb;
 }
 .preschool-note p:last-child {
   margin-bottom: 0;
@@ -268,8 +463,10 @@
   margin: 0;
   padding: 0;
 }
-.preschool-link-list li {
-  margin-bottom: 12px;
+.preschool-link-list li + li {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #dce8ee;
 }
 .preschool-link-list li:last-child {
   margin-bottom: 0;
@@ -280,7 +477,8 @@
 }
 .preschool-figure img {
   border: 1px solid #e6e6e6;
-  border-radius: 12px;
+  border-radius: 18px;
+  box-shadow: var(--school-shadow);
   display: block;
   width: 100%;
 }
@@ -315,9 +513,40 @@
   border: 0;
   display: block;
   min-height: 900px;
+  border: 1px solid #dce8ee;
+  border-radius: 20px;
+  box-shadow: var(--school-shadow);
   width: 100%;
 }
 
+.preschool-map {
+  display: block;
+  height: clamp(280px, 32vw, 400px);
+  border-radius: 20px;
+}
+.preschool-disclosure {
+  border-block: 1px solid #ccdee8;
+  padding-block: 14px;
+  margin-bottom: 20px;
+}
+.preschool-disclosure summary {
+  font-weight: 700;
+  color: var(--blue);
+}
+.preschool-disclosure p {
+  margin: 16px 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .preschool-card:has(.button) {
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .preschool-card:has(.button):is(:hover, :focus-within) {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px #173e5820;
+  }
+}
 .preschool-meta {
   margin: 0;
 }
@@ -330,12 +559,6 @@
 }
 
 @media (max-width: 900px) {
-  .preschool-banner {
-    padding: 160px 16px 48px;
-  }
-  .preschool-banner h1 {
-    font-size: 44px;
-  }
   .preschool-section,
   .preschool-contact {
     padding: 48px 16px;

@@ -1,6 +1,9 @@
 /**
  * @edit-guide Preschool facts, contact details, section navigation and local images. Confirm hours, tuition and staff details with the preschool director before publishing.
  */
+// The church and preschool share the listing linked by the reviews widget.
+const googlePlaceId = "ChIJk8Cv971K5IgRR28pX8On2e8";
+
 export const preschool = {
   name: "Victory Lutheran Preschool",
   shortName: "Victory Preschool",
@@ -12,6 +15,8 @@ export const preschool = {
     line2: "Jacksonville, FL 32224",
   },
   addressLine: "4651 Kernan Blvd S, Jacksonville, FL 32224",
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=4651+Kernan+Blvd+S+Jacksonville+FL+32224&output=embed",
   mapUrl:
     "https://www.google.com/maps/search/?api=1&query=4651+Kernan+Blvd+S+Jacksonville+FL+32224",
   phone: "(904) 955-1926",
@@ -19,6 +24,8 @@ export const preschool = {
   email: "director@victorypreschool.org",
   emailHref: "mailto:director@victorypreschool.org",
   churchEmail: "director@victorylutheran.org",
+  earlyEligibility:
+    "For the 3K-only classroom, children must turn 3 by September 1 and be fully toilet-trained. For the mixed-age 2K/3K classroom, please confirm age and toilet-training requirements with the director before enrolling.",
   schoolHours: "Preschool day: 9:00 a.m. – 12:15 p.m.",
   extendedCare:
     "Extended care available 7:00 a.m. – 6:00 p.m. for enrolled students.",
@@ -26,7 +33,8 @@ export const preschool = {
     "https://forms.ministryforms.net/embed.aspx?formId=f74a5d84-2c7b-4e85-aa63-65a873538414&set-page-title=false&use-default-theme=true",
   reviewsEmbedUrl:
     "https://victorypreschoolreviews.com/Share?d=7DC93CCBDE6546F588F579772B968561",
-  reviewsSiteUrl: "https://victorypreschoolreviews.com/",
+  googleListingUrl: `https://www.google.com/maps/search/?api=1&query=Victory+Lutheran+Church+Jacksonville+FL&query_place_id=${googlePlaceId}`,
+  googleReviewUrl: `https://search.google.com/local/writereview?placeid=${googlePlaceId}`,
   welsUrl: "https://www.wels.net",
   vpkStateUrl: "https://familyservices.floridaearlylearning.com/",
   facebook: "https://www.facebook.com/VictoryLutheranPreschool",
@@ -37,17 +45,37 @@ export const preschool = {
 
 export const preschoolRoutes = [
   { label: "Overview", href: "/preschool/" },
-  { label: "2 & 3 Year Olds", href: "/preschool/3s/" },
-  { label: "VPK (4s)", href: "/preschool/vpk/" },
-  { label: "Curriculum", href: "/preschool/curriculum/" },
-  { label: "Tuition", href: "/preschool/tuition/" },
-  { label: "Meet Our Team", href: "/preschool/team/" },
-  { label: "Request a Tour", href: "/preschool/tour/" },
-  { label: "Calendar", href: "/preschool/calendar/" },
-  { label: "Family Resources", href: "/preschool/family-resources/" },
-  { label: "Handbook", href: "/preschool/handbook/" },
-  { label: "Newsletter", href: "/preschool/newsletter/" },
-  { label: "Reviews", href: "/preschool/reviews/" },
+  {
+    label: "Programs",
+    children: [
+      { label: "2 & 3 Year Olds", href: "/preschool/3s/" },
+      { label: "VPK (4s)", href: "/preschool/vpk/" },
+      { label: "Curriculum", href: "/preschool/curriculum/" },
+    ],
+  },
+  {
+    label: "Admissions",
+    children: [
+      { label: "Tuition", href: "/preschool/tuition/" },
+      { label: "Request a Tour", href: "/preschool/tour/" },
+    ],
+  },
+  {
+    label: "For Families",
+    children: [
+      { label: "Calendar", href: "/preschool/calendar/" },
+      { label: "Family Resources", href: "/preschool/family-resources/" },
+      { label: "Handbook", href: "/preschool/handbook/" },
+      { label: "Newsletter", href: "/preschool/newsletter/" },
+    ],
+  },
+  {
+    label: "About Us",
+    children: [
+      { label: "Meet Our Team", href: "/preschool/team/" },
+      { label: "Reviews", href: "/preschool/reviews/" },
+    ],
+  },
   { label: "Contact", href: "/preschool/contact/" },
 ] as const;
 
@@ -82,7 +110,7 @@ export const team = [
     bio: "Mrs. Katie strives to create a loving, nurturing, and educational environment built on the foundation that Jesus died for all. She earned her B.S. in Early Childhood and Elementary Education from Martin Luther College in 2016 and her Master’s in Educational Leadership and Innovation from Wisconsin Lutheran College in 2020. She taught at Atonement Lutheran School in Milwaukee from 2016 to 2022 and served as Lead 3s Teacher and Assistant Director at a child care center in Virginia from 2022 to 2024 before moving to Jacksonville.",
   },
   {
-    name: "Anne Grotefend",
+    name: "Anne Grotefend (Marquardt)",
     role: "Lead 3K Teacher",
     image: "/assets/preschool/team-anne.png",
     bio: "Mrs. Grotefend’s goal is to introduce students to the love of their Savior, Jesus, meet each child at their level, and build a close-knit family of students, parents, and staff in Christ. She earned her B.S. in Early Childhood and Elementary Education from Martin Luther College in 2005 and completed her Master’s in Early Childhood Education Curriculum and Instruction through Concordia University in 2015. She has taught in Houston, Texas; Belmont, California; and Jacksonville since 2020.",

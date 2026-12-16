@@ -12,6 +12,7 @@ export function PreschoolPage({
   eyebrow,
   intro,
   image,
+  heroAction,
   children,
   contact = true,
 }: {
@@ -19,6 +20,7 @@ export function PreschoolPage({
   eyebrow?: string;
   intro?: string;
   image?: string;
+  heroAction?: ReactNode;
   children: ReactNode;
   contact?: boolean;
 }) {
@@ -38,6 +40,7 @@ export function PreschoolPage({
           {eyebrow ? <p className="preschool-eyebrow">{eyebrow}</p> : null}
           <h1>{title}</h1>
           {intro ? <p className="preschool-intro">{intro}</p> : null}
+          {heroAction}
         </div>
       </header>
       <PreschoolSubnav />
