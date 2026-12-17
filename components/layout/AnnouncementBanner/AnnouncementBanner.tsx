@@ -1,7 +1,8 @@
-/** @edit-guide Optional site-wide announcement. Edit config/announcement.ts; hidden banners reserve no space. */
-import { announcement } from "@/config/announcement";
+/** @edit-guide Optional site-wide announcement. Staff edit it at /admin/announcement (defaults: config/announcement.ts); hidden banners reserve no space. */
+import { getPublishedContent } from "@/lib/site-content/store";
 import { SiteLink } from "@/components/navigation/SiteLink";
-export function AnnouncementBanner() {
+export async function AnnouncementBanner() {
+  const announcement = await getPublishedContent("announcement");
   if (!announcement.enabled || !announcement.text.trim()) return null;
   return (
     <aside className="announcement" aria-label="Church announcement">
