@@ -29,7 +29,7 @@ export const heroConfig = {
       "Christmas Eve 4pm & 7pm · Christmas Day 9:15am · New Year's Eve 5pm",
     image: "/assets/victory/a797efea251a-2.avif",
     imageAlt: "Christmas Eve worship at Victory Lutheran Church",
-    background: "/assets/victory/34a2118d8011-DSC_0159-2048x1365.jpg",
+    background: "/assets/victory/a797efea251a-2.avif",
     link: "/holiday-worship-2026/",
     linkLabel: "Worship Details",
     secondaryLink: "/calendar/",
