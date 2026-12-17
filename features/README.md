@@ -2,7 +2,7 @@
 
 Use the [developer index](../docs/README.md) for all section owners and common editing tasks.
 
-Features follow the public navigation: `new-here`, `next-steps`, `worship`, `connect-grow`, `calendar-events`, and `about`. `home` and `resources` own the remaining standalone pages.
+Features follow the public navigation: `new-here`, `next-steps`, `worship`, `connect-grow`, `calendar-events`, and `about`. `home` and `resources` own the remaining standalone pages. `admin` owns the sign-in-only staff dashboard at `/admin`.
 
 Each feature owns its page composition and section-specific components. The same worship page linked from two menus has one owner: `worship`. Preschool remains an external website. News/event archives belong to `calendar-events`; youth articles belong to `connect-grow`; sermon and worship-series archives belong to `worship`.
 

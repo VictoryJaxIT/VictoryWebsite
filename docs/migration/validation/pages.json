@@ -2,329 +2,329 @@
   "results": [
     {
       "route": "/",
-      "textLength": 2534,
+      "textLength": 3062,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/trunk-or-treat-2026/",
-      "textLength": 638,
+      "textLength": 735,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/start/",
-      "textLength": 2560,
+      "textLength": 3995,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/next/",
-      "textLength": 1369,
+      "textLength": 2349,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/worship/",
-      "textLength": 877,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/starting-point/",
-      "textLength": 720,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/connect/",
-      "textLength": 2783,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/study/",
-      "textLength": 1346,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/mwm/",
-      "textLength": 1224,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/youth/",
-      "textLength": 1347,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/sermons/",
-      "textLength": 625,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/calendar/",
-      "textLength": 408,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/beliefs/",
-      "textLength": 2903,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/about/",
-      "textLength": 2388,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/staff/",
-      "textLength": 3169,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/contact/",
-      "textLength": 999,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/unexpected-truths-worship-series/",
-      "textLength": 1847,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/worship-series-exactly-what-i-need/",
-      "textLength": 1009,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/resources/",
-      "textLength": 206,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/privacy/",
-      "textLength": 3553,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/event-recap-youth-group-game-night/",
-      "textLength": 41,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/teen-bible-study-opportunity/",
-      "textLength": 1072,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/youth-can-earn-support-for-camp-south-attendance-fees/",
-      "textLength": 1786,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/communion-questions/",
-      "textLength": 1923,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/worship-series-living-free-in-jesus/",
-      "textLength": 777,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/2026-easter-festival/",
-      "textLength": 631,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/holy-week-worship/",
-      "textLength": 550,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/victory-golf-tournament-2026/",
-      "textLength": 856,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/vbs-2026/",
-      "textLength": 1145,
-      "headings": 1,
-      "width": 1440,
-      "mobileWidth": 390
-    },
-    {
-      "route": "/worship-series-what-makes-christians-different/",
       "textLength": 1200,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
-      "route": "/victory-beach-cleanup/",
-      "textLength": 821,
+      "route": "/starting-point/",
+      "textLength": 800,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
+      "route": "/connect/",
+      "textLength": 6818,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/study/",
+      "textLength": 1742,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/mwm/",
+      "textLength": 1214,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/youth/",
+      "textLength": 918,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/sermons/",
+      "textLength": 702,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/calendar/",
+      "textLength": 503,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/beliefs/",
+      "textLength": 2967,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/about/",
+      "textLength": 2459,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/staff/",
+      "textLength": 3242,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/contact/",
+      "textLength": 991,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/unexpected-truths-worship-series/",
+      "textLength": 1941,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/worship-series-exactly-what-i-need/",
+      "textLength": 1109,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/resources/",
+      "textLength": 278,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/privacy/",
+      "textLength": 3630,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/event-recap-youth-group-game-night/",
+      "textLength": 36,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/teen-bible-study-opportunity/",
+      "textLength": 1152,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/youth-can-earn-support-for-camp-south-attendance-fees/",
+      "textLength": 1871,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/communion-questions/",
+      "textLength": 1087,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/worship-series-living-free-in-jesus/",
+      "textLength": 874,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/2026-easter-festival/",
+      "textLength": 728,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/holy-week-worship/",
+      "textLength": 629,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/victory-golf-tournament-2026/",
+      "textLength": 961,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/vbs-2026/",
+      "textLength": 1221,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/worship-series-what-makes-christians-different/",
+      "textLength": 1308,
+      "headings": 1,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
+      "route": "/victory-beach-cleanup/",
+      "textLength": 920,
+      "headings": 2,
+      "width": 1440,
+      "mobileWidth": 390
+    },
+    {
       "route": "/podcast/",
-      "textLength": 625,
+      "textLength": 702,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/continue-to-confess-jesus-as-lord-sermon/",
-      "textLength": 1791,
+      "textLength": 1868,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/living-free-in-jesus-free-from-the-love-of-money-sermon/",
-      "textLength": 853,
+      "textLength": 930,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/your-suffering-is-not-for-naught-sermon/",
-      "textLength": 839,
+      "textLength": 916,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/living-free-in-jesus-free-from-self-will-sermon/",
-      "textLength": 603,
+      "textLength": 680,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/god-be-praised-you-can-see-sermon/",
-      "textLength": 583,
+      "textLength": 660,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/living-free-in-jesus-free-from-loneliness-sermon/",
-      "textLength": 606,
+      "textLength": 683,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/dont-doubt-the-lord-is-among-us-sermon/",
-      "textLength": 666,
+      "textLength": 743,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcast/living-free-in-jesus-free-from-fear/",
-      "textLength": 597,
+      "textLength": 674,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/category/news-and-events/",
-      "textLength": 1094,
+      "textLength": 1081,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/category/uncategorized/",
-      "textLength": 214,
+      "textLength": 201,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/category/worship-series/",
-      "textLength": 903,
+      "textLength": 890,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/category/youth-group/",
-      "textLength": 1457,
+      "textLength": 1444,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/podcasts/victory-lutheran-church-sermons/",
-      "textLength": 625,
+      "textLength": 702,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/author/admin/",
-      "textLength": 2146,
+      "textLength": 2133,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390
     },
     {
       "route": "/author/admin/page/2/",
-      "textLength": 1491,
+      "textLength": 1478,
       "headings": 1,
       "width": 1440,
       "mobileWidth": 390

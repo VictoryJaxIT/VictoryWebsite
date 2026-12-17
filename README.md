@@ -315,7 +315,7 @@ npm run migration:docs
 npm run check:content
 ```
 
-Those commands overwrite reference content and font files, not hand-authored page configs or layouts. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
+Those commands overwrite generated content/layout files. Normal development does not require them. Local assets include sermon MP3s, so the repository's asset folder is approximately 464 MB. Byte-identical download/player aliases share files.
 
 ## Review and validation
 

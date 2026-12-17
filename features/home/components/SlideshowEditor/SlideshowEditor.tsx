@@ -447,8 +447,7 @@ export function SlideshowEditor({ initial }: { initial: Slideshow }) {
             </div>
             <HeroSlideshow
               key={view}
-              slideshow={preview}
-              initialSlideId={selected}
+              content={preview as unknown as import("@/types/site-content").HeroContent}
             />
           </>
         )}

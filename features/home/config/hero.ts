@@ -1,50 +1,89 @@
 /**
  * @edit-guide
- * Local slideshow imagery, fixed service times, video destinations and featured content.
+ * Default homepage slideshow. Staff change the live slideshow from the dashboard at /admin/homepage;
+ * these values are only used until the first save there (or if the database is unreachable).
  * Keep times aligned with /start/ and /worship/. Streaming setup: ../streaming.md.
  */
-export const heroConfig = {
-  welcome: {
-    image: "/assets/victory/7a60334e3bfb-PXL_20260904_194247530-scaled.jpg",
-    link: "/start/#planYourVisit",
-  },
-  worship: {
-    image:
-      "/assets/victory/76e4e3178508-297780743_2218018161692521_8479771850967803450_n-1024x768.jpg",
-    times: ["8:00am", "10:30am"],
-    classes: "Bible Class & Sunday School at 9:15am",
-    location: "4651 Kernan Blvd S · Jacksonville, FL",
-    link: "/start/#planYourVisit",
-  },
-  online: {
-    poster: "/assets/victory/f8c2154e3978-DSC_0367-scaled.jpg",
-    playlistId: "PLWhbVdxtdjlJ_LuVDNlJVJKvp6P9cWEaH",
-    channelUrl: "https://www.youtube.com/@victorylutheranjax/streams",
-  },
-  // FEATURED EVENT: update this selection when the church promotes another event.
-  event: {
-    title: "Holiday Worship 2026",
-    eyebrow: "Featured event",
-    description:
-      "Christmas Eve 4pm & 7pm · Christmas Day 9:15am · New Year's Eve 5pm",
-    image: "/assets/victory/a797efea251a-2.avif",
-    imageAlt: "Christmas Eve worship at Victory Lutheran Church",
-    showArtwork: false,
-    background: "/assets/victory/a797efea251a-2.avif",
-    link: "/holiday-worship-2026/",
-    linkLabel: "Worship Details",
-    secondaryLink: "/calendar/",
-    secondaryLabel: "View Calendar",
-  },
-  preschool: {
-    title: "VPK at Victory Preschool",
-    eyebrow: "For four-year-olds",
-    description: "Prepare for kindergarten in a caring Christian classroom.",
-    image: "/assets/victory/vpk-garden.jpeg",
-    imageAlt: "Victory Preschool children exploring a garden together",
-    background: "/assets/victory/34a2118d8011-DSC_0159-2048x1365.jpg",
-    showArtwork: false,
-    link: "/preschool/vpk/",
-    linkLabel: "Explore VPK",
-  },
-} as const;
+import type { HeroContent } from "@/types/site-content";
+
+export const defaultHeroContent: HeroContent = {
+  intervalSeconds: 8,
+  slides: [
+    {
+      id: "welcome",
+      kind: "welcome",
+      enabled: true,
+      title: "Welcome To Victory",
+      image: "/assets/victory/7a60334e3bfb-PXL_20260904_194247530-scaled.jpg",
+      imageFocus: "center",
+      buttonLabel: "Plan Your Visit",
+      link: "/start/#planYourVisit",
+    },
+    {
+      id: "worship",
+      kind: "worship",
+      enabled: true,
+      eyebrow: "Sundays at Victory",
+      title: "Worship With us",
+      image:
+        "/assets/victory/76e4e3178508-297780743_2218018161692521_8479771850967803450_n-1024x768.jpg",
+      imageFocus: "center",
+      times: ["8:00am", "10:30am"],
+      classes: "Bible Class & Sunday School at 9:15am",
+      location: "4651 Kernan Blvd S · Jacksonville, FL",
+      buttonLabel: "Plan your visit",
+      link: "/start/#planYourVisit",
+    },
+    {
+      id: "online",
+      kind: "online",
+      enabled: true,
+      eyebrow: "Wherever you are",
+      title: "Worship Online",
+      image: "/assets/victory/f8c2154e3978-DSC_0367-scaled.jpg",
+      imageFocus: "center",
+      poster: "/assets/victory/f8c2154e3978-DSC_0367-scaled.jpg",
+      playlistId: "PLWhbVdxtdjlJ_LuVDNlJVJKvp6P9cWEaH",
+      channelUrl: "https://www.youtube.com/@victorylutheranjax/streams",
+      schedule:
+        "Join us live Sundays at 10:30am, or watch a recorded service anytime.",
+    },
+    {
+      id: "event",
+      kind: "promotion",
+      enabled: true,
+      title: "Holiday Worship 2026",
+      eyebrow: "Featured event",
+      description: "Saturday, October 24 · 10am–1pm",
+      detail: "",
+      image: "/assets/victory/a797efea251a-2.avif",
+      imageFocus: "center",
+      showArtwork: false,
+      artwork: "/assets/victory/a797efea251a-2.avif",
+      artworkAlt:
+        "Victory Lutheran Church Trunk or Treat, October 24, 10am–1pm",
+      link: "/holiday-worship-2026/",
+      linkLabel: "Worship Details",
+      secondaryLink: "/calendar/",
+      secondaryLabel: "View Calendar",
+    },
+    {
+      id: "preschool",
+      kind: "promotion",
+      enabled: true,
+      title: "VPK at Victory Preschool",
+      eyebrow: "For four-year-olds",
+      description: "Prepare for kindergarten in a caring Christian classroom.",
+      detail: "",
+      image: "/assets/victory/34a2118d8011-DSC_0159-2048x1365.jpg",
+      imageFocus: "bottom",
+      showArtwork: false,
+      artwork: "/assets/victory/vpk-garden.jpeg",
+      artworkAlt: "Victory Preschool children exploring a garden together",
+      link: "/preschool/",
+      linkLabel: "Explore VPK",
+      secondaryLink: "",
+      secondaryLabel: "",
+    },
+  ],
+};

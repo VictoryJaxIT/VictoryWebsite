@@ -61,7 +61,7 @@ docs/
 mirror/                           Ignored raw reference captures
 ```
 
-Each component directory has `ComponentName.tsx` and `index.ts`, plus colocated CSS only when it is clearer for specialized behavior. Components do not share implementation files. Imports use the component's folder path. Static configuration is separate from rendering and browser behavior.
+Each component directory has `ComponentName.tsx` and `index.ts`, plus colocated CSS when it owns styling. Components do not share implementation files. Imports use the component's folder path. Static configuration is separate from rendering and browser behavior.
 
 Church pages render the captured content tree and generated reference layout CSS, so their markup and class names are intentionally not hand-written. The preschool section is hand-authored TSX that reuses the church tokens. Tailwind remains installed for the homepage slideshow utilities and the staff editor preview only. Global CSS retains tokens, resets and accessibility defaults; the homepage CSS Module retains coordinated fade timing.
 
