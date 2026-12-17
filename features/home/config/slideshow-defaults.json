@@ -43,14 +43,14 @@
     },
     {
       "id": "event",
-      "heading": "Trunk or Treat",
+      "heading": "Holiday Worship 2026",
       "eyebrow": "Featured event",
-      "description": "Saturday, October 24 · 10am–1pm",
+      "description": "Christmas Eve 4pm & 7pm · Christmas Day 9:15am · New Year's Eve 5pm",
       "image": null,
       "imageAlt": "",
       "focal": "default",
-      "buttonLabel": "Event Details",
-      "buttonHref": "/trunk-or-treat-2026/",
+      "buttonLabel": "Worship Details",
+      "buttonHref": "/holiday-worship-2026/",
       "order": 4,
       "visible": true
     },

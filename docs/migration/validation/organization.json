@@ -1,6 +1,6 @@
 {
   "pages": 50,
-  "routes": 64,
+  "routes": 65,
   "features": {
     "home": 1,
     "calendar-events": 11,
@@ -11,6 +11,6 @@
     "about": 5,
     "resources": 1
   },
-  "commentedCodeFiles": 303,
+  "commentedCodeFiles": 312,
   "failures": []
 }

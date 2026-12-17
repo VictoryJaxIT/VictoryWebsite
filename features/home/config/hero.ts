@@ -23,14 +23,15 @@ export const heroConfig = {
   },
   // FEATURED EVENT: update this selection when the church promotes another event.
   event: {
-    title: "Trunk or Treat",
+    title: "Holiday Worship 2026",
     eyebrow: "Featured event",
-    description: "Saturday, October 24 · 10am–1pm",
-    image: "/assets/victory/c25ced3e7640-trunk_or_treat_2026-1024x538.png",
-    imageAlt: "Victory Lutheran Church Trunk or Treat, October 24, 10am–1pm",
-    background: "/assets/victory/81e3c0b74c93-DSC_0971-scaled-1-1024x683.jpeg",
-    link: "/trunk-or-treat-2026/",
-    linkLabel: "Event Details",
+    description:
+      "Christmas Eve 4pm & 7pm · Christmas Day 9:15am · New Year's Eve 5pm",
+    image: "/assets/victory/a797efea251a-2.avif",
+    imageAlt: "Christmas Eve worship at Victory Lutheran Church",
+    background: "/assets/victory/34a2118d8011-DSC_0159-2048x1365.jpg",
+    link: "/holiday-worship-2026/",
+    linkLabel: "Worship Details",
     secondaryLink: "/calendar/",
     secondaryLabel: "View Calendar",
   },

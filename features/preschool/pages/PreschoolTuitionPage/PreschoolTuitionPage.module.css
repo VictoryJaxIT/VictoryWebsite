@@ -1,4 +1,5 @@
 ﻿/* Tuition comparison */
+/** @edit-guide Tuition comparison cards for the preschool admissions page. */
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

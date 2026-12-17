@@ -11,6 +11,7 @@ This feature owns the following pages and their composition. Each page has its o
 - [HolyWeekWorshipPage](pages/HolyWeekWorshipPage/HolyWeekWorshipPage.tsx): `/holy-week-worship/`
 - [WorshipSeriesWhatMakesChristiansDifferentPage](pages/WorshipSeriesWhatMakesChristiansDifferentPage/WorshipSeriesWhatMakesChristiansDifferentPage.tsx): `/worship-series-what-makes-christians-different/`
 - [Abc2026Page](pages/Abc2026Page/Abc2026Page.tsx): `/abc-2026/`
+- [HolidayWorship2026Page](pages/HolidayWorship2026Page/HolidayWorship2026Page.tsx): `/holiday-worship-2026/`
 - [TheBeginningOfTheEndWorshipSeriesPage](pages/TheBeginningOfTheEndWorshipSeriesPage/TheBeginningOfTheEndWorshipSeriesPage.tsx): `/the-beginning-of-the-end-worship-series/`
 - [PodcastPage](pages/PodcastPage/PodcastPage.tsx): `/podcast/`
 - [PodcastContinueToConfessJesusAsLordSermonPage](pages/PodcastContinueToConfessJesusAsLordSermonPage/PodcastContinueToConfessJesusAsLordSermonPage.tsx): `/podcast/continue-to-confess-jesus-as-lord-sermon/`
