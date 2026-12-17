@@ -7,11 +7,16 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { heroConfig } from "@/features/home/config/hero";
+import type { OnlineSlide } from "@/types/site-content";
 
-export function WorshipOnlinePreview({ onPlay }: { onPlay: () => void }) {
+export function WorshipOnlinePreview({
+  slide: online,
+  onPlay,
+}: {
+  slide: OnlineSlide;
+  onPlay: () => void;
+}) {
   const [playing, setPlaying] = useState(false);
-  const { online } = heroConfig;
   return (
     <div className="tw:min-w-0 tw:w-full">
       {playing ? (
@@ -35,7 +40,7 @@ export function WorshipOnlinePreview({ onPlay }: { onPlay: () => void }) {
         >
           <Image
             className="tw:object-cover tw:brightness-[0.68]"
-            src={online.poster}
+            src={online.poster || online.image}
             alt=""
             fill
             unoptimized
@@ -52,12 +57,14 @@ export function WorshipOnlinePreview({ onPlay }: { onPlay: () => void }) {
           </span>
         </button>
       )}
-      <a
-        className="tw:mt-3 tw:block tw:text-center tw:text-[13px] tw:text-white tw:underline-offset-4 tw:hover:text-victory-gold"
-        href={online.channelUrl}
-      >
-        Open live & recent services on YouTube ↗
-      </a>
+      {online.channelUrl && (
+        <a
+          className="tw:mt-3 tw:block tw:text-center tw:text-[13px] tw:text-white tw:underline-offset-4 tw:hover:text-victory-gold"
+          href={online.channelUrl}
+        >
+          Open live & recent services on YouTube ↗
+        </a>
+      )}
     </div>
   );
 }

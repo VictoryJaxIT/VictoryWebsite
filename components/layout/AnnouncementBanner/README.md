@@ -1,7 +1,5 @@
 # Announcement banner
 
-Edit `config/announcement.ts` to set `enabled`, `text`, `linkLabel`, and `href`.
+Staff turn the banner on and off, and change its text and link, from the dashboard at `/admin/announcement`. Changes appear on every page within moments, without a deployment.
 
-The expired Trunk or Treat announcement is disabled by default. When disabled (or text is empty), the component renders nothing and leaves no blank strip. Set fresh copy and a destination before enabling it again.
-
-These are source-code settings requiring a deployment. They are not connected to the browser-only staff editor, shared publishing or automatic expiration. The homepage slideshow is independent.
+`config/announcement.ts` holds the default used until the first save from the dashboard (or if the database can't be reached). The expired Trunk or Treat announcement is disabled by default. When disabled (or text is empty), the component renders nothing and leaves no blank strip.

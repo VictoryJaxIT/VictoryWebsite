@@ -10,6 +10,6 @@ The current page body uses the original migration snapshot through `getPublicPag
 
 ## Public homepage slideshow
 
-The five-slide carousel replaces only the first captured hero. The rest of the migrated homepage body remains unchanged. Edit slideshow copy, imagery, timing and destinations in `config/hero.ts`. See [streaming behavior](streaming.md) for the click-to-play YouTube playlist fallback.
+The carousel replaces only the first captured hero. The rest of the migrated homepage body remains unchanged. Staff edit slideshow copy, photos, timing, order and visibility (and add event slides) in the staff dashboard at `/admin/homepage`; see [the admin feature](../admin/README.md). `config/hero.ts` holds the original five slides, used until the first publish from the dashboard. See [streaming behavior](streaming.md) for the click-to-play YouTube playlist fallback.
 
-Run `node tools/site-mirror/validation/hero.mjs` against a running site (`SITE_URL`). Set `HERO_SCREENSHOT_DIR` outside the checkout to avoid modifying reference screenshots. Staff editors and browser-storage publishing are not part of this main-branch feature.
+Run `node tools/site-mirror/validation/hero.mjs` against a running site (`SITE_URL`). Set `HERO_SCREENSHOT_DIR` outside the checkout to avoid modifying reference screenshots.

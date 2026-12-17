@@ -1,0 +1,15 @@
+/** @edit-guide Hides the public site header, announcement and footer while the staff dashboard is open. Layout uses Tailwind in AdminShell.tsx. */
+:global(body):has(.shell) {
+  background: #f6f4ef;
+  font-size: 15px;
+}
+:global(body):has(.shell) :global(.skip-link),
+:global(body):has(.shell) :global(.announcement),
+:global(body):has(.shell) :global(.site-header),
+:global(body):has(.shell) :global(.site-footer) {
+  display: none;
+}
+/* Same weight as the site's base `p` rule, so Tailwind spacing utilities still win. */
+:where(.shell) :global(p) {
+  margin: 0;
+}
